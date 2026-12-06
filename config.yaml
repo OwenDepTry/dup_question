@@ -1,0 +1,63 @@
+# Cấu hình chung cho toàn bộ project. Mọi đường dẫn tương đối tính từ thư mục chứa file này.
+seed: 42
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  quora_csv: data/raw/train.csv          # file train.csv của Kaggle Quora Question Pairs
+  vi_faq_file: data/raw/faq_vi.csv       # [ĐƯỜNG_DẪN_FAQ] – hỗ trợ .csv hoặc .xlsx
+  models_dir: models
+  results_dir: results
+  vi_w2v_pretrained: null                # đường dẫn vector tiếng Việt có sẵn (.bin/.txt/.vec/.kv); null = tự huấn luyện
+
+quora:
+  sample_size: null                      # ví dụ 50000 để chạy nhanh; null = dùng toàn bộ
+  val_ratio: 0.1
+  test_ratio: 0.1
+  kaggle_competition: quora-question-pairs
+
+vi_faq:
+  question_col: question                 # [CỘT_CÂU_HỎI]
+  intent_col: intent                     # [CỘT_Ý_ĐỊNH]
+  val_ratio: 0.1                         # tỉ lệ số NHÓM Ý ĐỊNH (không phải số câu)
+  test_ratio: 0.1
+  neg_per_pos: 2.0                       # tỉ lệ dương:âm = 1:neg_per_pos
+  hard_neg_ratio: 0.5                    # tỉ lệ hard negative trong tổng số cặp âm
+  hard_neg_top_k: 5                      # số láng giềng TF-IDF gần nhất (khác ý định) xét cho mỗi câu
+  max_pos_per_intent: 50                 # giới hạn số cặp dương mỗi ý định, tránh ý định lớn áp đảo
+
+preprocessing:
+  vi_tokenizer: pyvi                     # pyvi | underthesea (cái còn lại là dự phòng)
+  min_freq: 1                            # tần suất tối thiểu để từ vào vocabulary
+  max_vocab_size: null
+
+tfidf:
+  ngram_range: [1, 2]
+  min_df: 1
+  max_df: 1.0
+  sublinear_tf: true
+
+w2v:
+  en_pretrained_name: word2vec-google-news-300
+  vi_vector_size: 100
+  vi_window: 5
+  vi_min_count: 1
+  vi_epochs: 50
+  vi_sg: 1                               # 1 = skip-gram, 0 = CBOW
+  vi_workers: 1                          # 1 worker để kết quả lặp lại được
+
+malstm:
+  hidden_size: 50
+  max_len: 30
+  freeze_embedding: false
+  oov_init_std: 0.1                      # độ lệch chuẩn khởi tạo ngẫu nhiên cho từ không có trong Word2Vec
+  swap_augment: true
+  batch_size: 64
+  lr: 0.001
+  epochs: 20
+  patience: 3
+  grad_clip: 1.25
+  num_workers: 0
+
+evaluate:
+  n_error_examples: 5

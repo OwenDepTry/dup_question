@@ -7,10 +7,11 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Dữ liệu: Quora không được phân phối lại theo luật cuộc thi Kaggle;
-# PhoATIS/PhoW2V cấm phân phối lại; FAQ tiếng Việt đăng riêng trên Hugging Face.
+# PhoATIS/PhoW2V cấm phân phối lại. Riêng data/raw/faq_vi.csv (FAQ tự xây dựng) được giữ lại.
 data/raw/*
 data/processed/*
 !data/raw/.gitkeep
+!data/raw/faq_vi.csv
 !data/processed/.gitkeep
 
 # Mô hình và kết quả trung gian (dung lượng lớn, tái tạo được bằng notebook)

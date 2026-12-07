@@ -10,6 +10,16 @@ Cho hai câu hỏi, dự đoán chúng có cùng ý định không (nhãn 0/1). 
 | `w2v_tfidf` | Trung bình Word2Vec có trọng số TF-IDF + cosine |
 | `malstm` | Siamese LSTM, similarity = exp(-‖h1 − h2‖₁) |
 
+## Dữ liệu
+
+- **Quora Question Pairs** (tiếng Anh): **không kèm trong repo** vì luật cuộc thi Kaggle không cho phân phối lại.
+  Tải `train.csv` từ trang cuộc thi *Quora Question Pairs* trên Kaggle (cần đăng nhập và chấp nhận luật cuộc thi)
+  rồi đặt vào `data/raw/train.csv`.
+- **FAQ tiếng Việt**: có sẵn ở `data/raw/faq_vi.csv`, gồm 1.800 câu hỏi thuộc 120 ý định trong 6 lĩnh vực
+  (giáo dục đại học, ngân hàng, viễn thông, thương mại điện tử, dịch vụ công, y tế), mỗi ý định 15 cách hỏi.
+  Câu hỏi được tạo bằng mô hình ngôn ngữ lớn, nên đây là dữ liệu tổng hợp, không phải câu hỏi thật của người dùng.
+  Các cột: `id`, `question`, `intent`, `domain`, `has_diacritics` (project dùng `question` và `intent`).
+
 ## Cấu trúc
 
 ```
@@ -75,6 +85,18 @@ chỉ được fit trên tập train.
   Với MaLSTM, từ ngoài vocab được ánh xạ thành `<unk>`.
 
 ## Kết quả
+
+Kết quả trên tập test (ngưỡng chọn theo F1 cao nhất trên validation). Báo cáo đầy đủ: [`reports/bao_cao_dup_question.pdf`](reports/bao_cao_dup_question.pdf).
+
+| Phương pháp | F1 Quora | ROC-AUC Quora | F1 FAQ | ROC-AUC FAQ |
+|---|---|---|---|---|
+| TF-IDF | 0,621 | 0,696 | 0,500 | 0,557 |
+| W2V mean | 0,627 | 0,724 | 0,500 | 0,487 |
+| W2V TF-IDF | 0,625 | 0,728 | 0,499 | 0,510 |
+| **MaLSTM** | **0,778** | **0,901** | **0,583** | **0,695** |
+
+Trên FAQ tiếng Việt, ba baseline gần mức ngẫu nhiên do dữ liệu nhỏ, cách chia theo ý định và Word2Vec tự huấn
+luyện trên khoảng 1.400 câu; xem phần thảo luận trong báo cáo.
 
 - `results/summary.csv`: Accuracy, Precision, Recall, F1, ROC-AUC trên test, kèm ngưỡng và F1 trên val.
 - Notebook 04 in 5 FP và 5 FN cho mỗi phương pháp/bộ dữ liệu, kèm một câu nhận xét tự động dựa trên độ trùng

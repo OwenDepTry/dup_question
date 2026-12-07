@@ -1,0 +1,1801 @@
+id,question,intent,domain,has_diacritics
+q0001,Làm sao để đăng ký học phần trên cổng thông tin?,dang_ky_hoc_phan,giao_duc,True
+q0002,cho e hỏi đăng ký môn học kỳ này ở đâu ạ,dang_ky_hoc_phan,giao_duc,True
+q0003,Khi nào trường mở đợt đăng ký học phần học kỳ tới?,dang_ky_hoc_phan,giao_duc,True
+q0004,"Em là tân sinh viên, chưa biết cách đăng ký tín chỉ",dang_ky_hoc_phan,giao_duc,True
+q0005,Mỗi kỳ được đăng ký tối đa bao nhiêu tín chỉ?,dang_ky_hoc_phan,giao_duc,True
+q0006,dang ky hoc phan bi loi khong vao duoc trang thi lam sao,dang_ky_hoc_phan,giao_duc,False
+q0007,Hướng dẫn giúp em các bước chọn môn và xếp thời khóa biểu với ạ,dang_ky_hoc_phan,giao_duc,True
+q0008,Ad ơi lớp đầy rồi thì còn đăng ký thêm được không?,dang_ky_hoc_phan,giao_duc,True
+q0009,Có phải chờ cố vấn học tập duyệt rồi mới đăng ký môn được không?,dang_ky_hoc_phan,giao_duc,True
+q0010,tối nay mấy giờ mở cổng đăng ký môn vậy mọi người,dang_ky_hoc_phan,giao_duc,True
+q0011,Năm hai rồi mà em vẫn chưa rành cách chọn môn trên hệ thống,dang_ky_hoc_phan,giao_duc,True
+q0012,Đăng ký môn tự chọn khác gì đăng ký môn bắt buộc ạ?,dang_ky_hoc_phan,giao_duc,True
+q0013,dk hp ky nay bat dau tu ngay nao,dang_ky_hoc_phan,giao_duc,False
+q0014,"Trang đăng ký cứ quay vòng mãi, có cách nào đăng ký nhanh hơn không?",dang_ky_hoc_phan,giao_duc,True
+q0015,"Mình muốn học trước một môn của năm sau, hệ thống có cho đăng ký không?",dang_ky_hoc_phan,giao_duc,True
+q0016,Em muốn hủy một môn đã đăng ký thì làm thế nào?,huy_hoc_phan,giao_duc,True
+q0017,Có được rút bớt học phần sau khi đã đăng ký xong không?,huy_hoc_phan,giao_duc,True
+q0018,Hạn chót hủy học phần là ngày nào ạ?,huy_hoc_phan,giao_duc,True
+q0019,huy mon tren cong sinh vien o muc nao vay ad,huy_hoc_phan,giao_duc,False
+q0020,"Lỡ đăng ký nhầm môn, giờ bỏ môn đó đi được không?",huy_hoc_phan,giao_duc,True
+q0021,Rút môn giữa kỳ có bị ghi điểm F không?,huy_hoc_phan,giao_duc,True
+q0022,"Em đăng ký dư tín chỉ, muốn bỏ bớt một môn",huy_hoc_phan,giao_duc,True
+q0023,cho mình hỏi thủ tục xin rút học phần,huy_hoc_phan,giao_duc,True
+q0024,Đã đăng ký môn rồi nhưng muốn bỏ thì còn kịp không ạ?,huy_hoc_phan,giao_duc,True
+q0025,Rút học phần có ảnh hưởng đến điểm trung bình không?,huy_hoc_phan,giao_duc,True
+q0026,huy dang ky mon co mat phi khong,huy_hoc_phan,giao_duc,False
+q0027,"Em lỡ tay đăng ký trùng hai môn, muốn hủy một môn",huy_hoc_phan,giao_duc,True
+q0028,Hết đợt điều chỉnh rồi có xin rút môn được nữa không?,huy_hoc_phan,giao_duc,True
+q0029,"Mình đăng ký quá sức, giờ muốn giảm số môn kỳ này",huy_hoc_phan,giao_duc,True
+q0030,Nút hủy học phần bị mờ không bấm được,huy_hoc_phan,giao_duc,True
+q0031,"Môn đã qua nhưng điểm thấp, em có được học lại để cải thiện không?",hoc_cai_thien,giao_duc,True
+q0032,"Học cải thiện thì điểm nào được tính, điểm cũ hay điểm mới?",hoc_cai_thien,giao_duc,True
+q0033,"Em bị rớt môn, đăng ký học lại như thế nào ạ?",hoc_cai_thien,giao_duc,True
+q0034,dang ky hoc lai mon bi F o dau vay,hoc_cai_thien,giao_duc,False
+q0035,Có giới hạn số lần học cải thiện một môn không?,hoc_cai_thien,giao_duc,True
+q0036,Môn học lại có được học chung với lớp khóa dưới không?,hoc_cai_thien,giao_duc,True
+q0037,Mình muốn nâng điểm trung bình bằng cách học lại vài môn,hoc_cai_thien,giao_duc,True
+q0038,Rớt môn bắt buộc thì kỳ sau phải đăng ký lại hả ad,hoc_cai_thien,giao_duc,True
+q0039,Môn đạt điểm D có được đăng ký học lại để nâng điểm không?,hoc_cai_thien,giao_duc,True
+q0040,hoc cai thien co duoc tinh vao xep loai tot nghiep khong,hoc_cai_thien,giao_duc,False
+q0041,Học lại một môn mà điểm mới thấp hơn điểm cũ thì sao?,hoc_cai_thien,giao_duc,True
+q0042,Rớt môn tiên quyết thì có được học các môn tiếp theo không?,hoc_cai_thien,giao_duc,True
+q0043,"Em rớt môn thể dục, kỳ sau đăng ký học lại ở đâu?",hoc_cai_thien,giao_duc,True
+q0044,Có lớp học lại riêng cho sinh viên rớt môn không ạ?,hoc_cai_thien,giao_duc,True
+q0045,Mình muốn học cải thiện môn toán cao cấp vào kỳ tới,hoc_cai_thien,giao_duc,True
+q0046,Lịch thi cuối kỳ xem ở đâu ạ?,xem_lich_thi,giao_duc,True
+q0047,Khi nào trường công bố lịch thi học kỳ này?,xem_lich_thi,giao_duc,True
+q0048,cho e hỏi phòng thi môn triết của em ở đâu,xem_lich_thi,giao_duc,True
+q0049,Làm sao biết ngày giờ thi của từng môn?,xem_lich_thi,giao_duc,True
+q0050,Lịch thi giữa kỳ có đăng trên cổng sinh viên không?,xem_lich_thi,giao_duc,True
+q0051,xem lich thi o muc nao tren web truong,xem_lich_thi,giao_duc,False
+q0052,"Em chưa thấy lịch thi môn tự chọn, có phải chưa có không?",xem_lich_thi,giao_duc,True
+q0053,Số báo danh và phòng thi tra cứu ở đâu vậy?,xem_lich_thi,giao_duc,True
+q0054,Lịch thi đã có chưa ad?,xem_lich_thi,giao_duc,True
+q0055,Em muốn in lịch thi cá nhân thì làm sao?,xem_lich_thi,giao_duc,True
+q0056,lich thi lai co thong bao chung voi lich thi chinh khong,xem_lich_thi,giao_duc,False
+q0057,Thi cuối kỳ môn tiếng Anh ở cơ sở nào vậy?,xem_lich_thi,giao_duc,True
+q0058,Có thông báo nhắc lịch thi qua email không?,xem_lich_thi,giao_duc,True
+q0059,Mình học hai chương trình thì lịch thi xem ở đâu cho đủ?,xem_lich_thi,giao_duc,True
+q0060,Ca thi buổi chiều bắt đầu lúc mấy giờ?,xem_lich_thi,giao_duc,True
+q0061,Em bị ốm đúng ngày thi thì có được thi bù không?,hoan_thi,giao_duc,True
+q0062,Thủ tục xin hoãn thi gồm những giấy tờ gì?,hoan_thi,giao_duc,True
+q0063,Trùng lịch thi hai môn thì xử lý thế nào ạ?,hoan_thi,giao_duc,True
+q0064,"Nhà có việc gấp không đi thi được, em phải làm sao?",hoan_thi,giao_duc,True
+q0065,xin hoan thi can giay xac nhan cua benh vien khong,hoan_thi,giao_duc,False
+q0066,Vắng thi có lý do thì có bị tính điểm 0 không?,hoan_thi,giao_duc,True
+q0067,Khi nào thi lại cho những bạn được hoãn thi?,hoan_thi,giao_duc,True
+q0068,"Mình bị tai nạn trước kỳ thi, muốn dời ngày thi sang đợt sau",hoan_thi,giao_duc,True
+q0069,"Em sốt cao không đi thi được, cần nộp đơn trong bao lâu?",hoan_thi,giao_duc,True
+q0070,Đi thi đấu thể thao trùng ngày thi có được hoãn thi không?,hoan_thi,giao_duc,True
+q0071,hoan thi xong thi bu vao luc nao,hoan_thi,giao_duc,False
+q0072,Đơn xin vắng thi nộp cho khoa hay phòng khảo thí?,hoan_thi,giao_duc,True
+q0073,"Mình trùng ca thi với một môn khác, có được chuyển ca không?",hoan_thi,giao_duc,True
+q0074,Sinh con đúng dịp thi thì thủ tục hoãn thi như thế nào?,hoan_thi,giao_duc,True
+q0075,Không đến thi mà không báo trước thì có được thi lại không?,hoan_thi,giao_duc,True
+q0076,"Em thấy điểm thi bị chấm sai, muốn phúc khảo thì làm sao?",phuc_khao,giao_duc,True
+q0077,Hạn nộp đơn phúc khảo là bao lâu sau khi có điểm?,phuc_khao,giao_duc,True
+q0078,Phúc khảo bài thi có mất phí không ạ?,phuc_khao,giao_duc,True
+q0079,phuc khao diem o dau vay ad,phuc_khao,giao_duc,False
+q0080,Xin xem lại bài thi cuối kỳ được không?,phuc_khao,giao_duc,True
+q0081,Sau khi phúc khảo bao lâu thì có kết quả?,phuc_khao,giao_duc,True
+q0082,"Điểm thi thấp bất thường, em muốn yêu cầu chấm lại",phuc_khao,giao_duc,True
+q0083,Mẫu đơn đề nghị phúc khảo lấy ở đâu?,phuc_khao,giao_duc,True
+q0084,Em nghĩ bài tự luận của mình bị cộng điểm thiếu,phuc_khao,giao_duc,True
+q0085,Phúc khảo xong điểm có thể bị giảm không ạ?,phuc_khao,giao_duc,True
+q0086,don phuc khao nop online hay truc tiep,phuc_khao,giao_duc,False
+q0087,Có được phúc khảo điểm giữa kỳ không?,phuc_khao,giao_duc,True
+q0088,Mình muốn khiếu nại điểm cuối kỳ môn kinh tế lượng,phuc_khao,giao_duc,True
+q0089,Phúc khảo bài trắc nghiệm có được không hay chỉ tự luận?,phuc_khao,giao_duc,True
+q0090,Kết quả phúc khảo được thông báo qua đâu?,phuc_khao,giao_duc,True
+q0091,Xem điểm các môn học kỳ trước ở đâu ạ?,xem_diem,giao_duc,True
+q0092,Làm sao tra cứu điểm trung bình tích lũy?,xem_diem,giao_duc,True
+q0093,cho e hỏi cách xem điểm trên app sinh viên,xem_diem,giao_duc,True
+q0094,Muốn biết GPA hiện tại của mình thì vào mục nào?,xem_diem,giao_duc,True
+q0095,xem diem thi cuoi ky o dau,xem_diem,giao_duc,False
+q0096,Bảng điểm chi tiết từng thành phần xem ở mục nào?,xem_diem,giao_duc,True
+q0097,Em muốn kiểm tra mình đã tích lũy được bao nhiêu tín chỉ,xem_diem,giao_duc,True
+q0098,Có xem được điểm của từng học kỳ riêng không?,xem_diem,giao_duc,True
+q0099,Điểm tổng kết môn xem chỗ nào trên trang sinh viên?,xem_diem,giao_duc,True
+q0100,em muốn tải bảng điểm tạm thời trên web về máy,xem_diem,giao_duc,True
+q0101,Điểm thang 4 và thang 10 xem ở đâu?,xem_diem,giao_duc,True
+q0102,xem diem trung binh hoc ky,xem_diem,giao_duc,False
+q0103,Làm sao biết mình đang xếp loại học lực gì?,xem_diem,giao_duc,True
+q0104,Điểm từng môn có xem trên điện thoại được không?,xem_diem,giao_duc,True
+q0105,Mình muốn xem điểm chi tiết giữa kỳ và cuối kỳ của môn này,xem_diem,giao_duc,True
+q0106,Thi xong lâu rồi mà điểm vẫn chưa lên hệ thống,diem_chua_cap_nhat,giao_duc,True
+q0107,Môn em học có điểm nhưng trên cổng sinh viên vẫn trống,diem_chua_cap_nhat,giao_duc,True
+q0108,diem mon nay chua duoc cap nhat thi hoi ai,diem_chua_cap_nhat,giao_duc,False
+q0109,Giảng viên báo đã nhập điểm nhưng em vẫn chưa thấy,diem_chua_cap_nhat,giao_duc,True
+q0110,Điểm hiển thị sai so với điểm thầy công bố trên lớp,diem_chua_cap_nhat,giao_duc,True
+q0111,Bao lâu sau khi thi thì điểm được cập nhật lên web?,diem_chua_cap_nhat,giao_duc,True
+q0112,Em bị thiếu điểm một môn trong bảng điểm,diem_chua_cap_nhat,giao_duc,True
+q0113,Điểm quá trình chưa có trên hệ thống thì liên hệ phòng nào?,diem_chua_cap_nhat,giao_duc,True
+q0114,Đã hai tuần mà môn em vẫn chưa có điểm,diem_chua_cap_nhat,giao_duc,True
+q0115,Điểm cuối kỳ bị thiếu cột thi thì báo ai?,diem_chua_cap_nhat,giao_duc,True
+q0116,diem bi nhap nham voi ban khac thi sao,diem_chua_cap_nhat,giao_duc,False
+q0117,Trên hệ thống ghi em vắng thi nhưng em có đi thi,diem_chua_cap_nhat,giao_duc,True
+q0118,Điểm thực hành chưa được nhập vào tổng kết,diem_chua_cap_nhat,giao_duc,True
+q0119,Môn đã học xong nhưng không hiện trong danh sách điểm,diem_chua_cap_nhat,giao_duc,True
+q0120,Thầy nói đã gửi điểm lên phòng đào tạo mà sao vẫn chưa thấy,diem_chua_cap_nhat,giao_duc,True
+q0121,Em muốn bảo lưu kết quả học tập một năm,bao_luu,giao_duc,True
+q0122,Thủ tục xin nghỉ học tạm thời gồm những gì ạ?,bao_luu,giao_duc,True
+q0123,Đi nghĩa vụ quân sự thì có được bảo lưu không?,bao_luu,giao_duc,True
+q0124,bao luu thi co phai dong hoc phi trong thoi gian nghi khong,bao_luu,giao_duc,False
+q0125,Được bảo lưu tối đa bao nhiêu học kỳ?,bao_luu,giao_duc,True
+q0126,Hết thời gian bảo lưu thì quay lại học như thế nào?,bao_luu,giao_duc,True
+q0127,Em đi làm một thời gian rồi mới học tiếp được không?,bao_luu,giao_duc,True
+q0128,Nghỉ một kỳ vì lý do sức khỏe có cần làm đơn không?,bao_luu,giao_duc,True
+q0129,Muốn tạm dừng việc học để đi làm kiếm tiền thì có được không?,bao_luu,giao_duc,True
+q0130,Bảo lưu ngay năm nhất có được không ạ?,bao_luu,giao_duc,True
+q0131,don bao luu nop o dau,bao_luu,giao_duc,False
+q0132,Đang bảo lưu thì có giữ tư cách sinh viên không?,bao_luu,giao_duc,True
+q0133,Xin nghỉ một học kỳ vì gia đình khó khăn,bao_luu,giao_duc,True
+q0134,Bảo lưu xong quay lại có phải học theo chương trình mới không?,bao_luu,giao_duc,True
+q0135,"Mình đang mang thai, muốn tạm nghỉ học một năm",bao_luu,giao_duc,True
+q0136,Em muốn xin thôi học hẳn thì cần làm gì?,thoi_hoc,giao_duc,True
+q0137,Thủ tục rút hồ sơ khỏi trường như thế nào ạ?,thoi_hoc,giao_duc,True
+q0138,Nghỉ học luôn thì có phải hoàn trả gì cho trường không?,thoi_hoc,giao_duc,True
+q0139,xin thoi hoc de chuyen truong khac,thoi_hoc,giao_duc,False
+q0140,Đơn xin thôi học nộp ở phòng nào?,thoi_hoc,giao_duc,True
+q0141,"Mình không muốn học tiếp nữa, rút tên khỏi trường được không?",thoi_hoc,giao_duc,True
+q0142,Làm thủ tục nghỉ học vĩnh viễn mất bao lâu?,thoi_hoc,giao_duc,True
+q0143,"Em đã đi du học, muốn chấm dứt việc học ở trường",thoi_hoc,giao_duc,True
+q0144,Em muốn rút hồ sơ để thi lại đại học trường khác,thoi_hoc,giao_duc,True
+q0145,xin thoi hoc thi co lay lai hoc ba khong,thoi_hoc,giao_duc,False
+q0146,Thôi học tự nguyện thì có được cấp giấy chứng nhận đã học không?,thoi_hoc,giao_duc,True
+q0147,Thủ tục chấm dứt học tập tại trường mất bao nhiêu ngày?,thoi_hoc,giao_duc,True
+q0148,"Gia đình muốn em nghỉ học để đi làm, em phải làm giấy tờ gì?",thoi_hoc,giao_duc,True
+q0149,Có cần chữ ký phụ huynh khi xin thôi học không?,thoi_hoc,giao_duc,True
+q0150,"Mình muốn nghỉ hẳn, cần hoàn tất những khoản gì trước?",thoi_hoc,giao_duc,True
+q0151,Em muốn chuyển sang ngành khác trong trường được không?,chuyen_nganh,giao_duc,True
+q0152,Điều kiện để đổi ngành học là gì ạ?,chuyen_nganh,giao_duc,True
+q0153,chuyen nganh thi cac mon da hoc co duoc cong nhan khong,chuyen_nganh,giao_duc,False
+q0154,"Học năm nhất rồi mới thấy không hợp ngành, có đổi được không?",chuyen_nganh,giao_duc,True
+q0155,Thời gian nộp đơn chuyển ngành là khi nào?,chuyen_nganh,giao_duc,True
+q0156,Chuyển từ ngành sư phạm sang ngoài sư phạm có được không?,chuyen_nganh,giao_duc,True
+q0157,Mình muốn đổi qua ngành công nghệ thông tin,chuyen_nganh,giao_duc,True
+q0158,Chuyển ngành có phải thi lại không ạ?,chuyen_nganh,giao_duc,True
+q0159,Chuyển ngành có cần điểm trung bình cao không?,chuyen_nganh,giao_duc,True
+q0160,em muon doi tu nganh ke toan sang quan tri kinh doanh,chuyen_nganh,giao_duc,False
+q0161,Mỗi năm trường cho chuyển ngành mấy đợt?,chuyen_nganh,giao_duc,True
+q0162,Ngành mới có còn chỉ tiêu nhận sinh viên chuyển sang không?,chuyen_nganh,giao_duc,True
+q0163,Chuyển ngành thì mã số sinh viên có thay đổi không?,chuyen_nganh,giao_duc,True
+q0164,Đã học hai năm rồi còn chuyển ngành được nữa không?,chuyen_nganh,giao_duc,True
+q0165,"Mình học sai ngành, muốn chuyển sang ngành khác cùng khoa",chuyen_nganh,giao_duc,True
+q0166,Cần những điều kiện gì để được tốt nghiệp?,dieu_kien_tot_nghiep,giao_duc,True
+q0167,Phải tích lũy đủ bao nhiêu tín chỉ mới ra trường?,dieu_kien_tot_nghiep,giao_duc,True
+q0168,GPA tối thiểu để tốt nghiệp là bao nhiêu ạ?,dieu_kien_tot_nghiep,giao_duc,True
+q0169,dieu kien ra truong gom nhung gi,dieu_kien_tot_nghiep,giao_duc,False
+q0170,Còn nợ môn thì có được xét tốt nghiệp không?,dieu_kien_tot_nghiep,giao_duc,True
+q0171,"Em sắp học xong, cần kiểm tra mình đã đủ điều kiện ra trường chưa",dieu_kien_tot_nghiep,giao_duc,True
+q0172,Tốt nghiệp loại giỏi thì cần điểm bao nhiêu?,dieu_kien_tot_nghiep,giao_duc,True
+q0173,Có cần hoàn thành giáo dục thể chất và quốc phòng mới được tốt nghiệp không?,dieu_kien_tot_nghiep,giao_duc,True
+q0174,Muốn ra trường thì cần hoàn thành những gì ạ?,dieu_kien_tot_nghiep,giao_duc,True
+q0175,dieu kien xet tot nghiep loai kha,dieu_kien_tot_nghiep,giao_duc,False
+q0176,Bị kỷ luật có ảnh hưởng đến việc tốt nghiệp không?,dieu_kien_tot_nghiep,giao_duc,True
+q0177,Còn thiếu 3 tín chỉ thì có được tốt nghiệp không?,dieu_kien_tot_nghiep,giao_duc,True
+q0178,Thời gian học tối đa để được cấp bằng là bao nhiêu năm?,dieu_kien_tot_nghiep,giao_duc,True
+q0179,Sinh viên liên thông có cùng điều kiện tốt nghiệp với chính quy không?,dieu_kien_tot_nghiep,giao_duc,True
+q0180,Mình muốn biết điều kiện để tốt nghiệp loại xuất sắc,dieu_kien_tot_nghiep,giao_duc,True
+q0181,Chuẩn đầu ra tiếng Anh của trường là bao nhiêu điểm?,chuan_dau_ra_tieng_anh,giao_duc,True
+q0182,"Em có chứng chỉ IELTS 5.5, có được miễn học tiếng Anh không?",chuan_dau_ra_tieng_anh,giao_duc,True
+q0183,Nộp chứng chỉ TOEIC để xét chuẩn đầu ra ở đâu?,chuan_dau_ra_tieng_anh,giao_duc,True
+q0184,chuan dau ra ngoai ngu can bang B1 hay B2,chuan_dau_ra_tieng_anh,giao_duc,False
+q0185,Chưa đạt chuẩn tiếng Anh thì có ra trường được không?,chuan_dau_ra_tieng_anh,giao_duc,True
+q0186,Trường có tổ chức thi đánh giá năng lực tiếng Anh không ạ?,chuan_dau_ra_tieng_anh,giao_duc,True
+q0187,Chứng chỉ VSTEP có được công nhận làm chuẩn đầu ra không?,chuan_dau_ra_tieng_anh,giao_duc,True
+q0188,Mình học ngành tiếng Anh thì chuẩn ngoại ngữ thứ hai là gì?,chuan_dau_ra_tieng_anh,giao_duc,True
+q0189,Bằng TOEIC bao nhiêu điểm thì đạt chuẩn ra trường?,chuan_dau_ra_tieng_anh,giao_duc,True
+q0190,chung chi tieng anh het han co duoc nop khong,chuan_dau_ra_tieng_anh,giao_duc,False
+q0191,Em học tiếng Anh ở trung tâm ngoài có được công nhận không?,chuan_dau_ra_tieng_anh,giao_duc,True
+q0192,Trường có miễn chuẩn ngoại ngữ cho sinh viên khuyết tật không?,chuan_dau_ra_tieng_anh,giao_duc,True
+q0193,Thi chuẩn đầu ra tiếng Anh ở trường bao nhiêu tiền?,chuan_dau_ra_tieng_anh,giao_duc,True
+q0194,"Mình chỉ có chứng chỉ A2, có đủ để tốt nghiệp không?",chuan_dau_ra_tieng_anh,giao_duc,True
+q0195,Nộp bản sao hay bản gốc chứng chỉ ngoại ngữ?,chuan_dau_ra_tieng_anh,giao_duc,True
+q0196,Đợt xét tốt nghiệp tiếp theo là khi nào ạ?,dang_ky_xet_tot_nghiep,giao_duc,True
+q0197,"Em đủ tín chỉ rồi, nộp hồ sơ xét tốt nghiệp ở đâu?",dang_ky_xet_tot_nghiep,giao_duc,True
+q0198,Đăng ký xét tốt nghiệp trên cổng sinh viên như thế nào?,dang_ky_xet_tot_nghiep,giao_duc,True
+q0199,ho so xet tot nghiep gom nhung giay to gi,dang_ky_xet_tot_nghiep,giao_duc,False
+q0200,Lỡ hạn đăng ký xét tốt nghiệp đợt này thì sao?,dang_ky_xet_tot_nghiep,giao_duc,True
+q0201,Bao giờ có danh sách sinh viên được công nhận tốt nghiệp?,dang_ky_xet_tot_nghiep,giao_duc,True
+q0202,"Mình muốn ra trường sớm một kỳ, đăng ký xét tốt nghiệp sớm được không?",dang_ky_xet_tot_nghiep,giao_duc,True
+q0203,Có phải làm đơn đề nghị xét tốt nghiệp không?,dang_ky_xet_tot_nghiep,giao_duc,True
+q0204,Hồ sơ xét tốt nghiệp nộp online được không?,dang_ky_xet_tot_nghiep,giao_duc,True
+q0205,dang ky xet tot nghiep dot thang 6,dang_ky_xet_tot_nghiep,giao_duc,False
+q0206,"Em đã nộp đơn xét tốt nghiệp, làm sao biết đã được duyệt chưa?",dang_ky_xet_tot_nghiep,giao_duc,True
+q0207,Trường xét tốt nghiệp mấy đợt một năm?,dang_ky_xet_tot_nghiep,giao_duc,True
+q0208,Cần chụp ảnh thẻ để làm hồ sơ tốt nghiệp không?,dang_ky_xet_tot_nghiep,giao_duc,True
+q0209,Kiểm tra tên mình trong danh sách dự kiến tốt nghiệp ở đâu?,dang_ky_xet_tot_nghiep,giao_duc,True
+q0210,"Mình còn nợ một môn đang học lại, có đăng ký xét đợt này được không?",dang_ky_xet_tot_nghiep,giao_duc,True
+q0211,Em cần xin bảng điểm có đóng dấu để nộp hồ sơ,xin_bang_diem,giao_duc,True
+q0212,Làm sao để xin bảng điểm tiếng Anh?,xin_bang_diem,giao_duc,True
+q0213,xin bang diem mat bao lau,xin_bang_diem,giao_duc,False
+q0214,Bảng điểm toàn khóa đăng ký nhận ở phòng nào?,xin_bang_diem,giao_duc,True
+q0215,Có xin được nhiều bản bảng điểm cùng lúc không ạ?,xin_bang_diem,giao_duc,True
+q0216,"Mình đã ra trường, giờ muốn xin lại bảng điểm",xin_bang_diem,giao_duc,True
+q0217,Phí cấp bảng điểm là bao nhiêu?,xin_bang_diem,giao_duc,True
+q0218,Đăng ký cấp bảng điểm online được không?,xin_bang_diem,giao_duc,True
+q0219,Em cần bảng điểm bản tiếng Việt có xác nhận của trường,xin_bang_diem,giao_duc,True
+q0220,bang diem du hoc can dich cong chung khong,xin_bang_diem,giao_duc,False
+q0221,Đi xin việc cần bảng điểm thì làm đơn ở đâu?,xin_bang_diem,giao_duc,True
+q0222,Nhận bảng điểm qua bưu điện được không?,xin_bang_diem,giao_duc,True
+q0223,Bảng điểm cấp cho sinh viên có ghi điểm trung bình tích lũy không ạ?,xin_bang_diem,giao_duc,True
+q0224,Mình cần ba bản bảng điểm để nộp hồ sơ học bổng,xin_bang_diem,giao_duc,True
+q0225,Đăng ký xin bảng điểm hôm nay thì bao giờ lấy?,xin_bang_diem,giao_duc,True
+q0226,Em cần giấy xác nhận đang là sinh viên để nộp cho địa phương,giay_xac_nhan_sinh_vien,giao_duc,True
+q0227,Xin giấy xác nhận sinh viên ở đâu ạ?,giay_xac_nhan_sinh_vien,giao_duc,True
+q0228,giay xac nhan sv de lam ho chieu thi lam sao,giay_xac_nhan_sinh_vien,giao_duc,False
+q0229,Bao lâu thì nhận được giấy xác nhận sinh viên?,giay_xac_nhan_sinh_vien,giao_duc,True
+q0230,Đăng ký giấy xác nhận sinh viên online trên cổng được không?,giay_xac_nhan_sinh_vien,giao_duc,True
+q0231,Mình cần giấy chứng nhận đang học tại trường để mua vé xe giá ưu đãi,giay_xac_nhan_sinh_vien,giao_duc,True
+q0232,Giấy xác nhận sinh viên có ghi rõ học kỳ đang học không?,giay_xac_nhan_sinh_vien,giao_duc,True
+q0233,Gia đình cần giấy xác nhận em đang theo học để làm thủ tục,giay_xac_nhan_sinh_vien,giao_duc,True
+q0234,Làm giấy xác nhận sinh viên cần mang thẻ sinh viên không?,giay_xac_nhan_sinh_vien,giao_duc,True
+q0235,giay xac nhan dang hoc de xin visa,giay_xac_nhan_sinh_vien,giao_duc,False
+q0236,Mẫu giấy xác nhận sinh viên lấy ở đâu?,giay_xac_nhan_sinh_vien,giao_duc,True
+q0237,Em cần xác nhận đang học để làm thủ tục nhận trợ cấp,giay_xac_nhan_sinh_vien,giao_duc,True
+q0238,Giấy xác nhận sinh viên có thời hạn bao lâu?,giay_xac_nhan_sinh_vien,giao_duc,True
+q0239,Một lần được xin mấy bản giấy xác nhận sinh viên?,giay_xac_nhan_sinh_vien,giao_duc,True
+q0240,"Mình học năm cuối, xin giấy xác nhận đang học được không?",giay_xac_nhan_sinh_vien,giao_duc,True
+q0241,"Em bị cảnh báo học vụ, như vậy có nghiêm trọng không?",canh_bao_hoc_vu,giao_duc,True
+q0242,Điểm trung bình bao nhiêu thì bị cảnh báo học tập?,canh_bao_hoc_vu,giao_duc,True
+q0243,Bị cảnh báo học vụ mấy lần thì bị buộc thôi học?,canh_bao_hoc_vu,giao_duc,True
+q0244,canh bao hoc vu co bi bao ve gia dinh khong,canh_bao_hoc_vu,giao_duc,False
+q0245,Làm sao để thoát khỏi diện cảnh báo học tập?,canh_bao_hoc_vu,giao_duc,True
+q0246,"Em vừa nhận thông báo cảnh báo kết quả học tập, giờ phải làm gì?",canh_bao_hoc_vu,giao_duc,True
+q0247,Bị cảnh báo học vụ có được đăng ký nhiều tín chỉ không?,canh_bao_hoc_vu,giao_duc,True
+q0248,Kết quả học tập kém thì trường xử lý như thế nào?,canh_bao_hoc_vu,giao_duc,True
+q0249,Cảnh báo học vụ có ghi vào bảng điểm không?,canh_bao_hoc_vu,giao_duc,True
+q0250,em bi canh bao lan 2 roi phai lam sao,canh_bao_hoc_vu,giao_duc,False
+q0251,Bị cảnh báo học tập thì có được gỡ cảnh báo kỳ sau không?,canh_bao_hoc_vu,giao_duc,True
+q0252,Danh sách cảnh báo học vụ công bố ở đâu?,canh_bao_hoc_vu,giao_duc,True
+q0253,Học lực yếu liên tiếp hai kỳ thì bị gì?,canh_bao_hoc_vu,giao_duc,True
+q0254,Cố vấn học tập có hỗ trợ sinh viên bị cảnh báo không?,canh_bao_hoc_vu,giao_duc,True
+q0255,"Mình học kém kỳ vừa rồi, sợ bị đuổi học",canh_bao_hoc_vu,giao_duc,True
+q0256,Khi nào sinh viên được đi thực tập ạ?,thuc_tap,giao_duc,True
+q0257,Trường có giới thiệu chỗ thực tập không hay phải tự tìm?,thuc_tap,giao_duc,True
+q0258,Giấy giới thiệu thực tập xin ở đâu?,thuc_tap,giao_duc,True
+q0259,thuc tap tot nghiep can bao nhieu tuan,thuc_tap,giao_duc,False
+q0260,"Em tự tìm được công ty, cần thủ tục gì để được công nhận thực tập?",thuc_tap,giao_duc,True
+q0261,Báo cáo thực tập nộp cho ai và hạn nộp khi nào?,thuc_tap,giao_duc,True
+q0262,Thực tập có được tính tín chỉ không?,thuc_tap,giao_duc,True
+q0263,"Mình đang đi làm, có được dùng chỗ làm hiện tại để thực tập không?",thuc_tap,giao_duc,True
+q0264,Thực tập tốt nghiệp bắt đầu vào học kỳ mấy?,thuc_tap,giao_duc,True
+q0265,em can mau nhan xet thuc tap cua cong ty,thuc_tap,giao_duc,False
+q0266,Thực tập ở nước ngoài có được công nhận không?,thuc_tap,giao_duc,True
+q0267,Ai là người chấm điểm thực tập?,thuc_tap,giao_duc,True
+q0268,Đi thực tập có được trả lương không ạ?,thuc_tap,giao_duc,True
+q0269,Danh sách doanh nghiệp nhận sinh viên thực tập xem ở đâu?,thuc_tap,giao_duc,True
+q0270,Mình muốn đổi nơi thực tập giữa chừng,thuc_tap,giao_duc,True
+q0271,Điều kiện để được làm khóa luận tốt nghiệp là gì?,khoa_luan,giao_duc,True
+q0272,Đăng ký đề tài khóa luận như thế nào ạ?,khoa_luan,giao_duc,True
+q0273,GPA bao nhiêu thì được làm khóa luận thay vì học môn thay thế?,khoa_luan,giao_duc,True
+q0274,khoa luan tot nghiep chon giang vien huong dan the nao,khoa_luan,giao_duc,False
+q0275,Hạn nộp khóa luận là khi nào?,khoa_luan,giao_duc,True
+q0276,Bảo vệ khóa luận diễn ra theo hình thức nào?,khoa_luan,giao_duc,True
+q0277,Không đủ điều kiện làm khóa luận thì phải học gì?,khoa_luan,giao_duc,True
+q0278,Em muốn đổi đề tài khóa luận đã đăng ký,khoa_luan,giao_duc,True
+q0279,Khóa luận tốt nghiệp dài bao nhiêu trang?,khoa_luan,giao_duc,True
+q0280,mau trinh bay khoa luan lay o dau,khoa_luan,giao_duc,False
+q0281,Có được làm khóa luận theo nhóm không?,khoa_luan,giao_duc,True
+q0282,Hội đồng bảo vệ khóa luận gồm những ai?,khoa_luan,giao_duc,True
+q0283,Khóa luận bị phát hiện đạo văn thì xử lý thế nào?,khoa_luan,giao_duc,True
+q0284,Em muốn làm khóa luận nhưng chưa có giảng viên hướng dẫn,khoa_luan,giao_duc,True
+q0285,Nộp khóa luận bản cứng hay bản mềm ạ?,khoa_luan,giao_duc,True
+q0286,Trường có tổ chức học kỳ hè không ạ?,hoc_he,giao_duc,True
+q0287,Học hè thì đăng ký môn như thế nào?,hoc_he,giao_duc,True
+q0288,hoc ky he co bat buoc khong,hoc_he,giao_duc,False
+q0289,Học hè có được học môn mới hay chỉ học lại?,hoc_he,giao_duc,True
+q0290,Lịch học kỳ hè năm nay bắt đầu khi nào?,hoc_he,giao_duc,True
+q0291,Mình muốn học vượt trong hè để ra trường sớm,hoc_he,giao_duc,True
+q0292,Lớp hè cần bao nhiêu sinh viên mới được mở?,hoc_he,giao_duc,True
+q0293,Học phí học kỳ hè có khác học kỳ chính không?,hoc_he,giao_duc,True
+q0294,Kỳ hè có lớp môn triết học không?,hoc_he,giao_duc,True
+q0295,hoc he co duoc dang ky nhieu mon khong,hoc_he,giao_duc,False
+q0296,Đăng ký học hè trễ hạn có được không?,hoc_he,giao_duc,True
+q0297,Học hè có tính vào điểm trung bình năm không?,hoc_he,giao_duc,True
+q0298,Môn nào được mở trong học kỳ hè năm nay?,hoc_he,giao_duc,True
+q0299,Sinh viên năm nhất có được học hè không ạ?,hoc_he,giao_duc,True
+q0300,Mình muốn học hè nhưng sợ trùng lịch đi làm,hoc_he,giao_duc,True
+q0301,Đóng học phí bằng cách nào ạ?,dong_hoc_phi,giao_duc,True
+q0302,Em có thể chuyển khoản học phí qua app ngân hàng không?,dong_hoc_phi,giao_duc,True
+q0303,dong hoc phi qua vi dien tu duoc khong,dong_hoc_phi,giao_duc,False
+q0304,Số tài khoản để nộp học phí là gì?,dong_hoc_phi,giao_duc,True
+q0305,Nộp học phí trực tiếp ở trường thì đến phòng nào?,dong_hoc_phi,giao_duc,True
+q0306,Chuyển khoản học phí thì ghi nội dung như thế nào?,dong_hoc_phi,giao_duc,True
+q0307,Mình đóng tiền rồi mà hệ thống vẫn báo chưa đóng,dong_hoc_phi,giao_duc,True
+q0308,Có đóng học phí bằng thẻ tín dụng được không?,dong_hoc_phi,giao_duc,True
+q0309,Nộp tiền học qua ngân hàng nào được miễn phí?,dong_hoc_phi,giao_duc,True
+q0310,em dong hoc phi bang momo duoc khong,dong_hoc_phi,giao_duc,False
+q0311,Phụ huynh đóng học phí giúp thì ghi thông tin gì?,dong_hoc_phi,giao_duc,True
+q0312,Đóng học phí bằng mã QR như thế nào?,dong_hoc_phi,giao_duc,True
+q0313,Có thể đóng học phí tại quầy giao dịch ngân hàng không?,dong_hoc_phi,giao_duc,True
+q0314,Tra cứu số tiền học phí cần đóng ở đâu?,dong_hoc_phi,giao_duc,True
+q0315,"Mình chuyển khoản nhầm nội dung, tiền học phí có được ghi nhận không?",dong_hoc_phi,giao_duc,True
+q0316,Hạn chót đóng học phí học kỳ này là ngày nào?,han_dong_hoc_phi,giao_duc,True
+q0317,Đóng học phí trễ hạn thì có bị phạt không?,han_dong_hoc_phi,giao_duc,True
+q0318,"Em chưa có tiền, xin gia hạn đóng học phí được không?",han_dong_hoc_phi,giao_duc,True
+q0319,han dong hoc phi ki 2 la khi nao vay,han_dong_hoc_phi,giao_duc,False
+q0320,Quá hạn học phí có bị hủy kết quả đăng ký môn không?,han_dong_hoc_phi,giao_duc,True
+q0321,Bao giờ trường thông báo thời gian thu học phí?,han_dong_hoc_phi,giao_duc,True
+q0322,"Mình lỡ quên đóng học phí đúng hạn, giờ phải làm sao?",han_dong_hoc_phi,giao_duc,True
+q0323,Được chia học phí ra đóng thành nhiều đợt không ạ?,han_dong_hoc_phi,giao_duc,True
+q0324,Em có thể đóng học phí chậm vài tuần được không?,han_dong_hoc_phi,giao_duc,True
+q0325,dong hoc phi tre co bi cam thi khong,han_dong_hoc_phi,giao_duc,False
+q0326,Thời hạn nộp học phí học kỳ hè là khi nào?,han_dong_hoc_phi,giao_duc,True
+q0327,Nếu không đóng học phí đúng hạn thì có bị xóa tên không?,han_dong_hoc_phi,giao_duc,True
+q0328,Trường có gửi thông báo nhắc hạn đóng học phí không?,han_dong_hoc_phi,giao_duc,True
+q0329,"Gia đình khó khăn, có được hoãn đóng học phí đến cuối kỳ không?",han_dong_hoc_phi,giao_duc,True
+q0330,Mình nộp học phí sau hạn một ngày thì có sao không?,han_dong_hoc_phi,giao_duc,True
+q0331,Học phí một tín chỉ là bao nhiêu tiền?,muc_hoc_phi,giao_duc,True
+q0332,Học phí ngành công nghệ thông tin một năm khoảng bao nhiêu?,muc_hoc_phi,giao_duc,True
+q0333,muc hoc phi nam nay co tang khong,muc_hoc_phi,giao_duc,False
+q0334,Sinh viên sư phạm có phải đóng học phí không?,muc_hoc_phi,giao_duc,True
+q0335,Tổng học phí một học kỳ được tính như thế nào?,muc_hoc_phi,giao_duc,True
+q0336,Học phí giữa các ngành có khác nhau không ạ?,muc_hoc_phi,giao_duc,True
+q0337,Mình đăng ký 20 tín chỉ thì phải đóng bao nhiêu?,muc_hoc_phi,giao_duc,True
+q0338,Môn thực hành có tính học phí cao hơn môn lý thuyết không?,muc_hoc_phi,giao_duc,True
+q0339,Học phí năm nay bao nhiêu một tín chỉ ạ?,muc_hoc_phi,giao_duc,True
+q0340,hoc phi chuong trinh chat luong cao bao nhieu,muc_hoc_phi,giao_duc,False
+q0341,Học phí có thay đổi theo từng năm học không?,muc_hoc_phi,giao_duc,True
+q0342,Sinh viên năm nhất đóng học phí bao nhiêu?,muc_hoc_phi,giao_duc,True
+q0343,Học phí học lại có bằng học phí học lần đầu không?,muc_hoc_phi,giao_duc,True
+q0344,Một năm học tốn khoảng bao nhiêu tiền học phí?,muc_hoc_phi,giao_duc,True
+q0345,Mình muốn ước tính học phí cả khóa học,muc_hoc_phi,giao_duc,True
+q0346,Đối tượng nào được miễn giảm học phí ạ?,mien_giam_hoc_phi,giao_duc,True
+q0347,"Em là con hộ nghèo, có được giảm học phí không?",mien_giam_hoc_phi,giao_duc,True
+q0348,ho so mien giam hoc phi gom nhung gi,mien_giam_hoc_phi,giao_duc,False
+q0349,Thời gian nộp hồ sơ miễn giảm học phí là khi nào?,mien_giam_hoc_phi,giao_duc,True
+q0350,Sinh viên dân tộc thiểu số có được miễn học phí không?,mien_giam_hoc_phi,giao_duc,True
+q0351,Con thương binh thì được giảm bao nhiêu phần trăm học phí?,mien_giam_hoc_phi,giao_duc,True
+q0352,"Mình mồ côi, muốn làm hồ sơ xin miễn học phí",mien_giam_hoc_phi,giao_duc,True
+q0353,Được giảm học phí rồi thì có cần làm lại hồ sơ mỗi năm không?,mien_giam_hoc_phi,giao_duc,True
+q0354,Sinh viên khuyết tật có được miễn học phí không?,mien_giam_hoc_phi,giao_duc,True
+q0355,mien giam hoc phi cho con cua nguoi co cong,mien_giam_hoc_phi,giao_duc,False
+q0356,Hồ sơ miễn giảm học phí nộp cho phòng nào?,mien_giam_hoc_phi,giao_duc,True
+q0357,Gia đình cận nghèo được giảm bao nhiêu học phí?,mien_giam_hoc_phi,giao_duc,True
+q0358,Khi nào biết kết quả xét miễn giảm học phí?,mien_giam_hoc_phi,giao_duc,True
+q0359,Sinh viên ở vùng đặc biệt khó khăn có được hỗ trợ học phí không?,mien_giam_hoc_phi,giao_duc,True
+q0360,"Mình nộp thiếu giấy tờ miễn giảm, giờ bổ sung được không?",mien_giam_hoc_phi,giao_duc,True
+q0361,Điều kiện xét học bổng khuyến khích học tập là gì?,hoc_bong_khuyen_khich,giao_duc,True
+q0362,GPA bao nhiêu thì được học bổng ạ?,hoc_bong_khuyen_khich,giao_duc,True
+q0363,hoc bong ki nay khi nao co danh sach,hoc_bong_khuyen_khich,giao_duc,False
+q0364,Học bổng có cần làm hồ sơ đăng ký không hay trường tự xét?,hoc_bong_khuyen_khich,giao_duc,True
+q0365,Điểm rèn luyện có ảnh hưởng đến việc xét học bổng không?,hoc_bong_khuyen_khich,giao_duc,True
+q0366,Học bổng được chuyển vào tài khoản khi nào?,hoc_bong_khuyen_khich,giao_duc,True
+q0367,Ngoài học bổng của trường còn học bổng doanh nghiệp nào không?,hoc_bong_khuyen_khich,giao_duc,True
+q0368,Mình học lại một môn thì có bị mất học bổng không?,hoc_bong_khuyen_khich,giao_duc,True
+q0369,Học bổng một kỳ được bao nhiêu tiền?,hoc_bong_khuyen_khich,giao_duc,True
+q0370,hoc bong co xet cho sinh vien nam nhat khong,hoc_bong_khuyen_khich,giao_duc,False
+q0371,Sinh viên có môn thi lại có được xét học bổng không?,hoc_bong_khuyen_khich,giao_duc,True
+q0372,Danh sách học bổng công bố ở đâu ạ?,hoc_bong_khuyen_khich,giao_duc,True
+q0373,Học bổng loại giỏi và loại xuất sắc khác nhau thế nào?,hoc_bong_khuyen_khich,giao_duc,True
+q0374,Phải đăng ký đủ bao nhiêu tín chỉ mới được xét học bổng?,hoc_bong_khuyen_khich,giao_duc,True
+q0375,Mình được học bổng nhưng chưa nhận được tiền,hoc_bong_khuyen_khich,giao_duc,True
+q0376,Sinh viên vay vốn ngân hàng chính sách xã hội như thế nào?,vay_von,giao_duc,True
+q0377,Thủ tục vay vốn đi học cần giấy tờ gì ạ?,vay_von,giao_duc,True
+q0378,vay von sinh vien duoc vay toi da bao nhieu,vay_von,giao_duc,False
+q0379,Lãi suất vay vốn cho sinh viên hiện nay là bao nhiêu?,vay_von,giao_duc,True
+q0380,Gia đình không thuộc hộ nghèo có được vay vốn học tập không?,vay_von,giao_duc,True
+q0381,Khi nào phải bắt đầu trả nợ vay sinh viên?,vay_von,giao_duc,True
+q0382,"Mình muốn vay tiền để trang trải việc học, có chương trình hỗ trợ nào không?",vay_von,giao_duc,True
+q0383,Vay vốn học tập nộp hồ sơ ở địa phương hay ở trường?,vay_von,giao_duc,True
+q0384,Mức cho vay sinh viên một tháng là bao nhiêu?,vay_von,giao_duc,True
+q0385,vay von hoc tap co can the chap khong,vay_von,giao_duc,False
+q0386,Sinh viên năm cuối có được vay vốn không?,vay_von,giao_duc,True
+q0387,Đã vay vốn rồi có được vay thêm cho năm sau không?,vay_von,giao_duc,True
+q0388,Ra trường chưa có việc làm thì có được gia hạn trả nợ không?,vay_von,giao_duc,True
+q0389,"Ai đứng tên vay vốn, sinh viên hay phụ huynh?",vay_von,giao_duc,True
+q0390,"Mình ở trọ, gia đình ở tỉnh, muốn vay vốn thì làm thế nào?",vay_von,giao_duc,True
+q0391,"Em đóng dư học phí, xin hoàn lại được không?",hoan_hoc_phi,giao_duc,True
+q0392,Hủy môn sau khi đã đóng tiền thì có được trả lại tiền không?,hoan_hoc_phi,giao_duc,True
+q0393,hoan tien hoc phi mat bao lau,hoan_hoc_phi,giao_duc,False
+q0394,Bảo lưu thì học phí đã đóng có được hoàn không?,hoan_hoc_phi,giao_duc,True
+q0395,"Đóng học phí hai lần do lỗi, làm sao lấy lại?",hoan_hoc_phi,giao_duc,True
+q0396,Thủ tục xin hoàn trả học phí gồm những gì?,hoan_hoc_phi,giao_duc,True
+q0397,Lớp học phần bị hủy do không đủ sinh viên thì tiền đã đóng xử lý sao?,hoan_hoc_phi,giao_duc,True
+q0398,Tiền hoàn học phí được trả bằng tiền mặt hay chuyển khoản?,hoan_hoc_phi,giao_duc,True
+q0399,"Em rút học phần trong thời hạn, tiền có được hoàn không?",hoan_hoc_phi,giao_duc,True
+q0400,hoan hoc phi chuyen ve tai khoan nao,hoan_hoc_phi,giao_duc,False
+q0401,Thôi học giữa kỳ thì học phí còn lại có được trả không?,hoan_hoc_phi,giao_duc,True
+q0402,Đóng thừa học phí có được chuyển sang kỳ sau không?,hoan_hoc_phi,giao_duc,True
+q0403,Đơn đề nghị hoàn học phí nộp ở đâu ạ?,hoan_hoc_phi,giao_duc,True
+q0404,Bao lâu sau khi duyệt thì nhận được tiền hoàn học phí?,hoan_hoc_phi,giao_duc,True
+q0405,Mình được miễn học phí nhưng đã lỡ đóng tiền rồi,hoan_hoc_phi,giao_duc,True
+q0406,Sinh viên có bắt buộc mua bảo hiểm y tế không?,bao_hiem_y_te,giao_duc,True
+q0407,"Em đã có bảo hiểm y tế ở địa phương, có phải mua ở trường nữa không?",bao_hiem_y_te,giao_duc,True
+q0408,bhyt sinh vien nam nay bao nhieu tien,bao_hiem_y_te,giao_duc,False
+q0409,Thẻ bảo hiểm y tế nhận ở đâu ạ?,bao_hiem_y_te,giao_duc,True
+q0410,Mất thẻ bảo hiểm y tế thì xin cấp lại thế nào?,bao_hiem_y_te,giao_duc,True
+q0411,Đóng bảo hiểm y tế ở trường vào thời gian nào?,bao_hiem_y_te,giao_duc,True
+q0412,Sinh viên đóng bảo hiểm y tế qua trường có rẻ hơn tự mua không?,bao_hiem_y_te,giao_duc,True
+q0413,"Mình quên đóng bảo hiểm, giờ đóng bổ sung được không?",bao_hiem_y_te,giao_duc,True
+q0414,Bảo hiểm y tế sinh viên có hiệu lực từ khi nào?,bao_hiem_y_te,giao_duc,True
+q0415,the bhyt sinh vien co dung o tinh khac duoc khong,bao_hiem_y_te,giao_duc,False
+q0416,Mua bảo hiểm y tế cho sinh viên ở đâu?,bao_hiem_y_te,giao_duc,True
+q0417,"Em có thẻ bảo hiểm hộ nghèo, có phải mua thêm ở trường không?",bao_hiem_y_te,giao_duc,True
+q0418,Mức đóng bảo hiểm y tế sinh viên năm nay là bao nhiêu?,bao_hiem_y_te,giao_duc,True
+q0419,Sinh viên năm cuối có phải đóng bảo hiểm y tế cả năm không?,bao_hiem_y_te,giao_duc,True
+q0420,Mình đã đóng bảo hiểm ở trường nhưng chưa có thẻ,bao_hiem_y_te,giao_duc,True
+q0421,Đăng ký ở ký túc xá như thế nào ạ?,dang_ky_ky_tuc_xa,giao_duc,True
+q0422,"Ký túc xá còn chỗ không, em muốn vào ở?",dang_ky_ky_tuc_xa,giao_duc,True
+q0423,ktx truong gia bao nhieu mot thang,dang_ky_ky_tuc_xa,giao_duc,False
+q0424,Tân sinh viên đăng ký ký túc xá khi nào?,dang_ky_ky_tuc_xa,giao_duc,True
+q0425,Hồ sơ vào ở ký túc xá cần những gì?,dang_ky_ky_tuc_xa,giao_duc,True
+q0426,Ký túc xá có ưu tiên cho sinh viên ở tỉnh xa không?,dang_ky_ky_tuc_xa,giao_duc,True
+q0427,"Phòng ký túc xá có máy lạnh không, mấy người một phòng?",dang_ky_ky_tuc_xa,giao_duc,True
+q0428,Mình muốn đăng ký ở nội trú học kỳ tới,dang_ky_ky_tuc_xa,giao_duc,True
+q0429,Ký túc xá có cho sinh viên năm cuối ở không?,dang_ky_ky_tuc_xa,giao_duc,True
+q0430,dang ky ktx online o dau,dang_ky_ky_tuc_xa,giao_duc,False
+q0431,Ở ký túc xá có cần đặt cọc không ạ?,dang_ky_ky_tuc_xa,giao_duc,True
+q0432,Khi nào có kết quả xét duyệt vào ký túc xá?,dang_ky_ky_tuc_xa,giao_duc,True
+q0433,Ký túc xá có khu riêng cho nam và nữ không?,dang_ky_ky_tuc_xa,giao_duc,True
+q0434,Có ký túc xá cho sinh viên có hoàn cảnh khó khăn không?,dang_ky_ky_tuc_xa,giao_duc,True
+q0435,"Mình muốn ở ký túc xá cùng bạn thân, có đăng ký chung phòng được không?",dang_ky_ky_tuc_xa,giao_duc,True
+q0436,"Em làm mất thẻ sinh viên, xin cấp lại ở đâu?",cap_lai_the_sinh_vien,giao_duc,True
+q0437,Thẻ sinh viên bị gãy thì đổi thẻ mới thế nào?,cap_lai_the_sinh_vien,giao_duc,True
+q0438,cap lai the sv mat phi khong,cap_lai_the_sinh_vien,giao_duc,False
+q0439,Bao lâu thì nhận được thẻ sinh viên cấp lại?,cap_lai_the_sinh_vien,giao_duc,True
+q0440,"Thẻ sinh viên in sai thông tin, muốn làm lại",cap_lai_the_sinh_vien,giao_duc,True
+q0441,Làm lại thẻ sinh viên cần mang theo giấy tờ gì?,cap_lai_the_sinh_vien,giao_duc,True
+q0442,Mình bị trộm ví mất luôn thẻ sinh viên,cap_lai_the_sinh_vien,giao_duc,True
+q0443,Thẻ sinh viên tích hợp ngân hàng bị khóa thì xử lý sao?,cap_lai_the_sinh_vien,giao_duc,True
+q0444,"Thẻ sinh viên bị mờ ảnh, đổi thẻ mới được không?",cap_lai_the_sinh_vien,giao_duc,True
+q0445,lam lai the sinh vien o phong nao,cap_lai_the_sinh_vien,giao_duc,False
+q0446,Chưa nhận thẻ sinh viên khóa mới thì làm sao?,cap_lai_the_sinh_vien,giao_duc,True
+q0447,Đăng ký làm lại thẻ sinh viên online được không?,cap_lai_the_sinh_vien,giao_duc,True
+q0448,Thẻ sinh viên hết hạn thì gia hạn thế nào?,cap_lai_the_sinh_vien,giao_duc,True
+q0449,"Em đổi tên trên giấy khai sinh, muốn làm lại thẻ sinh viên",cap_lai_the_sinh_vien,giao_duc,True
+q0450,"Mình mất thẻ hôm qua, trong lúc chờ có dùng giấy tờ gì thay được không?",cap_lai_the_sinh_vien,giao_duc,True
+q0451,Sinh viên mượn sách thư viện như thế nào?,muon_sach_thu_vien,giao_duc,True
+q0452,Mỗi lần được mượn tối đa mấy cuốn sách?,muon_sach_thu_vien,giao_duc,True
+q0453,muon sach ve nha duoc bao nhieu ngay,muon_sach_thu_vien,giao_duc,False
+q0454,Tìm sách trong thư viện bằng cách nào?,muon_sach_thu_vien,giao_duc,True
+q0455,Thư viện có giáo trình môn kinh tế vĩ mô không?,muon_sach_thu_vien,giao_duc,True
+q0456,Mượn sách có cần thẻ thư viện riêng không ạ?,muon_sach_thu_vien,giao_duc,True
+q0457,Mình muốn mượn luận văn của khóa trước để tham khảo,muon_sach_thu_vien,giao_duc,True
+q0458,Thư viện có cho mượn tài liệu điện tử không?,muon_sach_thu_vien,giao_duc,True
+q0459,Thư viện cho sinh viên mượn sách tối đa bao lâu?,muon_sach_thu_vien,giao_duc,True
+q0460,muon sach thu vien can mang gi,muon_sach_thu_vien,giao_duc,False
+q0461,Sách tham khảo có được mượn về nhà không?,muon_sach_thu_vien,giao_duc,True
+q0462,Tra cứu sách còn hay đã hết ở đâu?,muon_sach_thu_vien,giao_duc,True
+q0463,Sinh viên năm nhất có được mượn sách ngay không?,muon_sach_thu_vien,giao_duc,True
+q0464,Thư viện có sách tiếng Anh chuyên ngành không?,muon_sach_thu_vien,giao_duc,True
+q0465,Mình muốn đặt trước một cuốn sách đang có người mượn,muon_sach_thu_vien,giao_duc,True
+q0466,Thư viện mở cửa từ mấy giờ đến mấy giờ?,gio_mo_cua_thu_vien,giao_duc,True
+q0467,Cuối tuần thư viện có mở không ạ?,gio_mo_cua_thu_vien,giao_duc,True
+q0468,thu vien mo cua toi muon nhat may gio,gio_mo_cua_thu_vien,giao_duc,False
+q0469,Mùa thi thư viện có kéo dài giờ mở cửa không?,gio_mo_cua_thu_vien,giao_duc,True
+q0470,Ngày lễ thư viện có hoạt động không?,gio_mo_cua_thu_vien,giao_duc,True
+q0471,Phòng tự học của thư viện mở vào giờ nào?,gio_mo_cua_thu_vien,giao_duc,True
+q0472,Trưa thư viện có nghỉ không ad?,gio_mo_cua_thu_vien,giao_duc,True
+q0473,"Mình muốn lên thư viện học buổi tối, có mở không?",gio_mo_cua_thu_vien,giao_duc,True
+q0474,Thư viện đóng cửa lúc mấy giờ chiều?,gio_mo_cua_thu_vien,giao_duc,True
+q0475,thu vien co mo chu nhat khong,gio_mo_cua_thu_vien,giao_duc,False
+q0476,Dịp Tết thư viện nghỉ từ ngày nào?,gio_mo_cua_thu_vien,giao_duc,True
+q0477,Sáng thứ bảy thư viện có làm việc không?,gio_mo_cua_thu_vien,giao_duc,True
+q0478,Giờ làm việc của thư viện trong kỳ nghỉ hè như thế nào?,gio_mo_cua_thu_vien,giao_duc,True
+q0479,Thư viện mở cửa sớm nhất lúc mấy giờ?,gio_mo_cua_thu_vien,giao_duc,True
+q0480,Mình có thể ở lại thư viện đến 9 giờ tối không?,gio_mo_cua_thu_vien,giao_duc,True
+q0481,Mật khẩu wifi của trường là gì ạ?,wifi_truong,giao_duc,True
+q0482,Sinh viên đăng nhập wifi trường bằng tài khoản nào?,wifi_truong,giao_duc,True
+q0483,"wifi truong yeu qua, khong vao mang duoc",wifi_truong,giao_duc,False
+q0484,Điện thoại em không kết nối được mạng của trường,wifi_truong,giao_duc,True
+q0485,Wifi ở ký túc xá có miễn phí không?,wifi_truong,giao_duc,True
+q0486,Mỗi tài khoản được dùng wifi trên mấy thiết bị?,wifi_truong,giao_duc,True
+q0487,Laptop báo đã kết nối wifi nhưng không vào được internet,wifi_truong,giao_duc,True
+q0488,Khu thư viện có wifi riêng không?,wifi_truong,giao_duc,True
+q0489,Wifi trường cứ bị ngắt kết nối liên tục,wifi_truong,giao_duc,True
+q0490,tai khoan wifi sinh vien lay o dau,wifi_truong,giao_duc,False
+q0491,Đổi mật khẩu wifi của tài khoản sinh viên thế nào?,wifi_truong,giao_duc,True
+q0492,Phòng học tầng 5 không bắt được wifi,wifi_truong,giao_duc,True
+q0493,Wifi trường có chặn trang web nào không?,wifi_truong,giao_duc,True
+q0494,Mạng trường chậm quá không học online được,wifi_truong,giao_duc,True
+q0495,Mình không đăng nhập được wifi bằng mã số sinh viên,wifi_truong,giao_duc,True
+q0496,Em quên mật khẩu cổng thông tin sinh viên,quen_mat_khau_cong_sv,giao_duc,True
+q0497,Làm sao đặt lại mật khẩu tài khoản sinh viên?,quen_mat_khau_cong_sv,giao_duc,True
+q0498,quen pass trang dang ky mon hoc thi lam sao,quen_mat_khau_cong_sv,giao_duc,False
+q0499,Tài khoản sinh viên bị khóa do nhập sai mật khẩu nhiều lần,quen_mat_khau_cong_sv,giao_duc,True
+q0500,Mật khẩu mặc định ban đầu của cổng sinh viên là gì?,quen_mat_khau_cong_sv,giao_duc,True
+q0501,Muốn đổi mật khẩu đăng nhập hệ thống thì vào đâu?,quen_mat_khau_cong_sv,giao_duc,True
+q0502,Không nhận được email khôi phục mật khẩu thì liên hệ ai?,quen_mat_khau_cong_sv,giao_duc,True
+q0503,Mình bị người khác đổi mật khẩu tài khoản sinh viên,quen_mat_khau_cong_sv,giao_duc,True
+q0504,Không đăng nhập được trang sinh viên dù nhập đúng mật khẩu,quen_mat_khau_cong_sv,giao_duc,True
+q0505,em muon reset mat khau tai khoan dang ky hoc,quen_mat_khau_cong_sv,giao_duc,False
+q0506,Quên mật khẩu cổng sinh viên mà email khôi phục cũng không nhớ,quen_mat_khau_cong_sv,giao_duc,True
+q0507,Đổi mật khẩu cổng sinh viên lần đầu như thế nào?,quen_mat_khau_cong_sv,giao_duc,True
+q0508,Tài khoản sinh viên bị khóa thì bao lâu mới mở lại?,quen_mat_khau_cong_sv,giao_duc,True
+q0509,Lấy lại mật khẩu cổng thông tin qua số điện thoại được không?,quen_mat_khau_cong_sv,giao_duc,True
+q0510,Mình nghi tài khoản sinh viên bị người khác đăng nhập,quen_mat_khau_cong_sv,giao_duc,True
+q0511,Điểm rèn luyện được tính như thế nào?,diem_ren_luyen,giao_duc,True
+q0512,Khi nào phải tự đánh giá điểm rèn luyện?,diem_ren_luyen,giao_duc,True
+q0513,diem ren luyen thap co anh huong gi khong,diem_ren_luyen,giao_duc,False
+q0514,"Em quên chấm điểm rèn luyện trên hệ thống, giờ phải làm sao?",diem_ren_luyen,giao_duc,True
+q0515,Tham gia hoạt động nào để được cộng điểm rèn luyện?,diem_ren_luyen,giao_duc,True
+q0516,Điểm rèn luyện xem ở đâu ạ?,diem_ren_luyen,giao_duc,True
+q0517,Điểm rèn luyện có bắt buộc để tốt nghiệp không?,diem_ren_luyen,giao_duc,True
+q0518,Mình bị trừ điểm rèn luyện vì nghỉ sinh hoạt lớp,diem_ren_luyen,giao_duc,True
+q0519,Điểm rèn luyện bao nhiêu thì đạt loại tốt?,diem_ren_luyen,giao_duc,True
+q0520,diem ren luyen ki nay chua co,diem_ren_luyen,giao_duc,False
+q0521,Phiếu đánh giá điểm rèn luyện nộp ở đâu?,diem_ren_luyen,giao_duc,True
+q0522,Lớp trưởng có quyền chấm lại điểm rèn luyện không?,diem_ren_luyen,giao_duc,True
+q0523,Điểm rèn luyện có được khiếu nại không?,diem_ren_luyen,giao_duc,True
+q0524,Không tham gia sinh hoạt công dân đầu khóa có bị trừ điểm rèn luyện không?,diem_ren_luyen,giao_duc,True
+q0525,Mình muốn cải thiện điểm rèn luyện kỳ sau,diem_ren_luyen,giao_duc,True
+q0526,Sinh viên phải tích lũy bao nhiêu ngày công tác xã hội?,cong_tac_xa_hoi,giao_duc,True
+q0527,Làm sao để có ngày công tác xã hội ạ?,cong_tac_xa_hoi,giao_duc,True
+q0528,ngay ctxh xem o dau,cong_tac_xa_hoi,giao_duc,False
+q0529,Tham gia mùa hè xanh được tính bao nhiêu ngày công tác xã hội?,cong_tac_xa_hoi,giao_duc,True
+q0530,Hiến máu có được tính ngày công tác xã hội không?,cong_tac_xa_hoi,giao_duc,True
+q0531,Thiếu ngày công tác xã hội thì có ra trường được không?,cong_tac_xa_hoi,giao_duc,True
+q0532,Đăng ký hoạt động tình nguyện của đoàn trường ở đâu?,cong_tac_xa_hoi,giao_duc,True
+q0533,"Mình tham gia tình nguyện bên ngoài, có được công nhận không?",cong_tac_xa_hoi,giao_duc,True
+q0534,Ngày công tác xã hội được cộng vào đâu?,cong_tac_xa_hoi,giao_duc,True
+q0535,ctxh can bao nhieu ngay de ra truong,cong_tac_xa_hoi,giao_duc,False
+q0536,Tiếp sức mùa thi có được tính công tác xã hội không?,cong_tac_xa_hoi,giao_duc,True
+q0537,Làm sao kiểm tra mình đã có bao nhiêu ngày công tác xã hội?,cong_tac_xa_hoi,giao_duc,True
+q0538,Tham gia dọn vệ sinh trường được mấy ngày công tác xã hội?,cong_tac_xa_hoi,giao_duc,True
+q0539,Ngày công tác xã hội bị thiếu thì bù bằng cách nào?,cong_tac_xa_hoi,giao_duc,True
+q0540,Mình đi tình nguyện ở quê có xin xác nhận được không?,cong_tac_xa_hoi,giao_duc,True
+q0541,Trường có phòng tư vấn tâm lý cho sinh viên không?,tu_van_tam_ly,giao_duc,True
+q0542,"Em đang áp lực học tập, muốn gặp chuyên viên tư vấn",tu_van_tam_ly,giao_duc,True
+q0543,tu van tam ly co mat phi khong,tu_van_tam_ly,giao_duc,False
+q0544,Đặt lịch tư vấn tâm lý như thế nào ạ?,tu_van_tam_ly,giao_duc,True
+q0545,Thông tin khi tư vấn tâm lý có được giữ bí mật không?,tu_van_tam_ly,giao_duc,True
+q0546,"Mình hay mất ngủ và lo âu, có ai ở trường hỗ trợ không?",tu_van_tam_ly,giao_duc,True
+q0547,Có tư vấn tâm lý online không ad?,tu_van_tam_ly,giao_duc,True
+q0548,Phòng tham vấn học đường nằm ở đâu?,tu_van_tam_ly,giao_duc,True
+q0549,"Em cảm thấy chán nản, không muốn đi học nữa",tu_van_tam_ly,giao_duc,True
+q0550,phong tu van tam ly lam viec gio nao,tu_van_tam_ly,giao_duc,False
+q0551,Gặp chuyên viên tâm lý có cần hẹn trước không?,tu_van_tam_ly,giao_duc,True
+q0552,"Mình gặp chuyện gia đình, muốn có người để nói chuyện",tu_van_tam_ly,giao_duc,True
+q0553,Tư vấn tâm lý có cần đăng ký bằng tên thật không?,tu_van_tam_ly,giao_duc,True
+q0554,Trường có đường dây nóng hỗ trợ tâm lý cho sinh viên không?,tu_van_tam_ly,giao_duc,True
+q0555,Em lo lắng quá mức mỗi khi gần đến kỳ thi,tu_van_tam_ly,giao_duc,True
+q0556,"Em bị ốm phải nghỉ học vài buổi, cần xin phép ai?",nghi_hoc_co_phep,giao_duc,True
+q0557,Nghỉ học quá bao nhiêu buổi thì bị cấm thi?,nghi_hoc_co_phep,giao_duc,True
+q0558,xin nghi hoc co phep can giay gi,nghi_hoc_co_phep,giao_duc,False
+q0559,Vắng mặt trên lớp vì đi thi đấu cho trường có được tính có phép không?,nghi_hoc_co_phep,giao_duc,True
+q0560,Đơn xin nghỉ học gửi giảng viên hay gửi khoa?,nghi_hoc_co_phep,giao_duc,True
+q0561,Mình phải về quê có việc gia đình một tuần,nghi_hoc_co_phep,giao_duc,True
+q0562,Nghỉ học có phép có bị trừ điểm chuyên cần không?,nghi_hoc_co_phep,giao_duc,True
+q0563,Làm sao báo vắng khi học online?,nghi_hoc_co_phep,giao_duc,True
+q0564,Em nghỉ học đi đám cưới anh trai thì có được tính có phép không?,nghi_hoc_co_phep,giao_duc,True
+q0565,xin phep nghi hoc qua email giang vien duoc khong,nghi_hoc_co_phep,giao_duc,False
+q0566,Nghỉ học vì đi khám nghĩa vụ quân sự có được tính phép không?,nghi_hoc_co_phep,giao_duc,True
+q0567,Có giới hạn số buổi nghỉ có phép trong một học phần không?,nghi_hoc_co_phep,giao_duc,True
+q0568,Đơn xin nghỉ học cần có xác nhận của ai?,nghi_hoc_co_phep,giao_duc,True
+q0569,"Mình bị sốt xuất huyết phải nằm viện một tuần, phải xin nghỉ học thế nào?",nghi_hoc_co_phep,giao_duc,True
+q0570,Nghỉ học có phép rồi có phải học bù không?,nghi_hoc_co_phep,giao_duc,True
+q0571,Em muốn chuyển sang lớp khác của cùng một môn,doi_lop_hoc_phan,giao_duc,True
+q0572,"Lịch học trùng giờ đi làm, đổi nhóm lớp được không?",doi_lop_hoc_phan,giao_duc,True
+q0573,doi lop hoc phan sau khi dang ky xong,doi_lop_hoc_phan,giao_duc,False
+q0574,Hai lớp của cùng học phần có đổi chéo cho nhau được không?,doi_lop_hoc_phan,giao_duc,True
+q0575,Muốn học với giảng viên khác cùng môn thì làm sao?,doi_lop_hoc_phan,giao_duc,True
+q0576,Đổi ca học từ sáng sang chiều có được không ạ?,doi_lop_hoc_phan,giao_duc,True
+q0577,"Mình bị xếp vào lớp học xa nhà, muốn chuyển sang cơ sở khác",doi_lop_hoc_phan,giao_duc,True
+q0578,Thời gian cho phép đổi lớp là khi nào?,doi_lop_hoc_phan,giao_duc,True
+q0579,"Em đăng ký nhầm nhóm lớp, muốn đổi sang nhóm khác",doi_lop_hoc_phan,giao_duc,True
+q0580,doi lop cung mon khac giang vien,doi_lop_hoc_phan,giao_duc,False
+q0581,Lớp em muốn chuyển sang đã đủ sĩ số thì làm sao?,doi_lop_hoc_phan,giao_duc,True
+q0582,Đổi lớp học phần có ảnh hưởng điểm quá trình không?,doi_lop_hoc_phan,giao_duc,True
+q0583,Có phải làm đơn mới đổi được lớp không?,doi_lop_hoc_phan,giao_duc,True
+q0584,Mình muốn chuyển từ lớp tối sang lớp ban ngày,doi_lop_hoc_phan,giao_duc,True
+q0585,Đổi lớp xong thì lịch thi có thay đổi không?,doi_lop_hoc_phan,giao_duc,True
+q0586,Sinh viên xin giấy tạm hoãn nghĩa vụ quân sự ở đâu?,tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0587,"Em nhận lệnh khám nghĩa vụ, cần giấy của trường để được tạm hoãn",tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0588,tam hoan nvqs can giay to gi,tam_hoan_nghia_vu_quan_su,giao_duc,False
+q0589,Đang học đại học có được hoãn đi bộ đội không?,tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0590,Giấy tạm hoãn nghĩa vụ quân sự nộp cho địa phương khi nào?,tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0591,Bao lâu thì trường cấp giấy xác nhận tạm hoãn nghĩa vụ?,tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0592,"Mình học năm cuối, có còn được tạm hoãn nghĩa vụ không?",tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0593,Đã tốt nghiệp thì còn được hoãn nghĩa vụ quân sự không?,tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0594,Giấy tạm hoãn nghĩa vụ có cần làm lại mỗi năm không?,tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0595,xac nhan sinh vien de hoan nvqs lam o dau,tam_hoan_nghia_vu_quan_su,giao_duc,False
+q0596,Sinh viên hệ liên thông có được tạm hoãn nghĩa vụ không?,tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0597,Em bị gọi nhập ngũ dù đang đi học thì phải làm gì?,tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0598,Trường có gửi giấy tạm hoãn về địa phương giúp không?,tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0599,Học văn bằng hai có được hoãn nghĩa vụ quân sự không?,tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0600,Mình bảo lưu thì còn được tạm hoãn nghĩa vụ quân sự không?,tam_hoan_nghia_vu_quan_su,giao_duc,True
+q0601,Mở tài khoản ngân hàng cần mang theo giấy tờ gì?,mo_tai_khoan,ngan_hang,True
+q0602,Tôi muốn mở tài khoản online trên app có được không?,mo_tai_khoan,ngan_hang,True
+q0603,mo tai khoan cho con duoi 18 tuoi duoc khong,mo_tai_khoan,ngan_hang,False
+q0604,Sinh viên mở tài khoản ngân hàng có mất phí không?,mo_tai_khoan,ngan_hang,True
+q0605,Mở tài khoản số đẹp như thế nào ạ?,mo_tai_khoan,ngan_hang,True
+q0606,Người nước ngoài có mở tài khoản tại ngân hàng được không?,mo_tai_khoan,ngan_hang,True
+q0607,Đăng ký tài khoản thanh toán bằng eKYC làm sao?,mo_tai_khoan,ngan_hang,True
+q0608,Mất bao lâu để mở xong một tài khoản mới?,mo_tai_khoan,ngan_hang,True
+q0609,Có thể mở tài khoản ở chi nhánh khác tỉnh không?,mo_tai_khoan,ngan_hang,True
+q0610,"Tôi đã có tài khoản rồi, mở thêm tài khoản thứ hai được không?",mo_tai_khoan,ngan_hang,True
+q0611,muon co tai khoan de nhan luong thi lam gi,mo_tai_khoan,ngan_hang,False
+q0612,"Công ty yêu cầu mở tài khoản trả lương, tôi cần chuẩn bị gì?",mo_tai_khoan,ngan_hang,True
+q0613,App báo xác thực khuôn mặt thất bại khi mở tài khoản,mo_tai_khoan,ngan_hang,True
+q0614,Mở tài khoản doanh nghiệp khác gì tài khoản cá nhân?,mo_tai_khoan,ngan_hang,True
+q0615,Tôi chưa có căn cước gắn chip thì mở tài khoản được không?,mo_tai_khoan,ngan_hang,True
+q0616,Tôi quên mật khẩu đăng nhập ứng dụng ngân hàng,quen_mat_khau_ngan_hang,ngan_hang,True
+q0617,quen pass internet banking lay lai the nao,quen_mat_khau_ngan_hang,ngan_hang,False
+q0618,"Nhập sai mật khẩu năm lần, tài khoản ngân hàng bị khóa",quen_mat_khau_ngan_hang,ngan_hang,True
+q0619,Làm sao đặt lại mật khẩu mobile banking tại nhà?,quen_mat_khau_ngan_hang,ngan_hang,True
+q0620,Đổi điện thoại mới rồi không nhớ mật khẩu app ngân hàng,quen_mat_khau_ngan_hang,ngan_hang,True
+q0621,Lấy lại tên đăng nhập ebanking ở đâu?,quen_mat_khau_ngan_hang,ngan_hang,True
+q0622,Có phải ra quầy mới đặt lại được mật khẩu ngân hàng không?,quen_mat_khau_ngan_hang,ngan_hang,True
+q0623,App ngân hàng báo sai mật khẩu dù tôi nhập đúng,quen_mat_khau_ngan_hang,ngan_hang,True
+q0624,Mật khẩu ngân hàng điện tử hết hạn phải đổi thế nào?,quen_mat_khau_ngan_hang,ngan_hang,True
+q0625,Tôi muốn đổi mật khẩu đăng nhập app ngân hàng vì sợ bị lộ,quen_mat_khau_ngan_hang,ngan_hang,True
+q0626,quen ma pin dang nhap app ngan hang thi lam sao,quen_mat_khau_ngan_hang,ngan_hang,False
+q0627,Mở khóa tài khoản internet banking bị khóa do nhập sai,quen_mat_khau_ngan_hang,ngan_hang,True
+q0628,Không nhận được mã đặt lại mật khẩu ngân hàng qua tin nhắn,quen_mat_khau_ngan_hang,ngan_hang,True
+q0629,"Mẹ tôi lớn tuổi quên mật khẩu app ngân hàng, tôi đặt lại giúp được không?",quen_mat_khau_ngan_hang,ngan_hang,True
+q0630,Bao lâu sau khi bị khóa thì tôi đăng nhập lại app ngân hàng được?,quen_mat_khau_ngan_hang,ngan_hang,True
+q0631,"Tôi bị mất thẻ ATM, cần khóa thẻ gấp",khoa_the,ngan_hang,True
+q0632,Khóa thẻ tạm thời trên app như thế nào?,khoa_the,ngan_hang,True
+q0633,the bi mat cap thi goi so nao de khoa,khoa_the,ngan_hang,False
+q0634,"Thẻ tín dụng bị đánh rơi, làm sao chặn giao dịch?",khoa_the,ngan_hang,True
+q0635,Tìm lại được thẻ rồi thì mở khóa thế nào?,khoa_the,ngan_hang,True
+q0636,Khóa thẻ có ảnh hưởng tiền trong tài khoản không?,khoa_the,ngan_hang,True
+q0637,"Nghi thẻ bị sao chép thông tin, tôi muốn khóa ngay",khoa_the,ngan_hang,True
+q0638,Tổng đài khóa thẻ có hoạt động ban đêm không?,khoa_the,ngan_hang,True
+q0639,Khóa thẻ online xong có cần ra chi nhánh không?,khoa_the,ngan_hang,True
+q0640,"Ví bị móc mất, trong đó có hai thẻ ngân hàng",khoa_the,ngan_hang,True
+q0641,Tôi muốn khóa chức năng thanh toán quốc tế của thẻ,khoa_the,ngan_hang,True
+q0642,khoa the vinh vien va lam the moi,khoa_the,ngan_hang,False
+q0643,"Thẻ bị mất ở nước ngoài, khóa từ xa được không?",khoa_the,ngan_hang,True
+q0644,Có mất phí khi yêu cầu khóa thẻ không?,khoa_the,ngan_hang,True
+q0645,"Tôi để quên thẻ ngân hàng ở cửa hàng, nên làm gì đầu tiên?",khoa_the,ngan_hang,True
+q0646,"Tôi chuyển tiền nhầm số tài khoản, lấy lại được không?",chuyen_tien_nham,ngan_hang,True
+q0647,chuyen khoan nham nguoi thi lam sao,chuyen_tien_nham,ngan_hang,False
+q0648,"Gõ sai một số tài khoản, tiền đã đi rồi",chuyen_tien_nham,ngan_hang,True
+q0649,Ngân hàng có hỗ trợ tra soát giao dịch chuyển nhầm không?,chuyen_tien_nham,ngan_hang,True
+q0650,Người nhận không chịu trả lại tiền chuyển nhầm thì sao?,chuyen_tien_nham,ngan_hang,True
+q0651,Chuyển nhầm tiền sang ngân hàng khác mất bao lâu để thu hồi?,chuyen_tien_nham,ngan_hang,True
+q0652,"Tôi chuyển thừa một số 0, muốn đòi lại phần dư",chuyen_tien_nham,ngan_hang,True
+q0653,"Có người lạ chuyển nhầm tiền vào tài khoản tôi, nên xử lý thế nào?",chuyen_tien_nham,ngan_hang,True
+q0654,Phí tra soát chuyển tiền nhầm là bao nhiêu?,chuyen_tien_nham,ngan_hang,True
+q0655,"Đã chuyển nhầm, tôi gọi tổng đài cần cung cấp thông tin gì?",chuyen_tien_nham,ngan_hang,True
+q0656,chuyen nham tien cho tai khoan da dong,chuyen_tien_nham,ngan_hang,False
+q0657,Tiền chuyển nhầm có bị phong tỏa ở tài khoản người nhận không?,chuyen_tien_nham,ngan_hang,True
+q0658,"Bấm chuyển hai lần cho cùng một người, muốn lấy lại lần thứ hai",chuyen_tien_nham,ngan_hang,True
+q0659,Tôi đã ra chi nhánh làm đơn tra soát chuyển nhầm nhưng chưa thấy kết quả,chuyen_tien_nham,ngan_hang,True
+q0660,Chuyển nhầm qua ví điện tử có thu hồi được không?,chuyen_tien_nham,ngan_hang,True
+q0661,Hạn mức chuyển tiền một ngày tối đa là bao nhiêu?,han_muc_chuyen_tien,ngan_hang,True
+q0662,tang han muc chuyen khoan tren app,han_muc_chuyen_tien,ngan_hang,False
+q0663,"Tôi cần chuyển 600 triệu, app báo vượt hạn mức",han_muc_chuyen_tien,ngan_hang,True
+q0664,Hạn mức mỗi giao dịch chuyển tiền nhanh là bao nhiêu?,han_muc_chuyen_tien,ngan_hang,True
+q0665,Làm sao giảm hạn mức chuyển tiền để an toàn hơn?,han_muc_chuyen_tien,ngan_hang,True
+q0666,Chuyển tiền trên 10 triệu có phải xác thực khuôn mặt không?,han_muc_chuyen_tien,ngan_hang,True
+q0667,Hạn mức rút tiền ATM một ngày là bao nhiêu?,han_muc_chuyen_tien,ngan_hang,True
+q0668,Tài khoản mới mở có bị giới hạn số tiền chuyển không?,han_muc_chuyen_tien,ngan_hang,True
+q0669,Muốn chuyển số tiền lớn để mua nhà thì làm thế nào?,han_muc_chuyen_tien,ngan_hang,True
+q0670,Hạn mức chuyển tiền có khác nhau giữa các gói tài khoản không?,han_muc_chuyen_tien,ngan_hang,True
+q0671,han muc giao dich bang the ghi no,han_muc_chuyen_tien,ngan_hang,False
+q0672,Chuyển tiền ngoài giờ có bị giới hạn số tiền không?,han_muc_chuyen_tien,ngan_hang,True
+q0673,App báo giao dịch vượt hạn mức ngày dù tôi mới chuyển ít,han_muc_chuyen_tien,ngan_hang,True
+q0674,Đăng ký tăng hạn mức tạm thời được không?,han_muc_chuyen_tien,ngan_hang,True
+q0675,Hạn mức thanh toán bằng mã QR là bao nhiêu?,han_muc_chuyen_tien,ngan_hang,True
+q0676,Phí duy trì tài khoản hàng tháng là bao nhiêu?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0677,tai khoan khong dung co bi tru phi khong,phi_duy_tri_tai_khoan,ngan_hang,False
+q0678,Số dư dưới mức tối thiểu thì bị thu phí gì?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0679,Tại sao tài khoản tôi bị trừ 11.000 đồng mỗi tháng?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0680,Có gói tài khoản nào miễn phí hoàn toàn không?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0681,Phí tin nhắn biến động số dư tính như thế nào?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0682,Tài khoản bị âm tiền do phí quản lý thì sao?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0683,Hủy dịch vụ SMS banking để không mất phí được không?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0684,Phí thường niên thẻ ghi nợ là bao nhiêu?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0685,Sinh viên có được miễn phí quản lý tài khoản không?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0686,phi chuyen tien lien ngan hang co mat khong,phi_duy_tri_tai_khoan,ngan_hang,False
+q0687,Tôi muốn biết các khoản phí hàng tháng của tài khoản,phi_duy_tri_tai_khoan,ngan_hang,True
+q0688,Tài khoản lâu không giao dịch có bị đóng không?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0689,Đóng tài khoản ngân hàng có phải trả phí không?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0690,Vì sao tháng này phí tài khoản tăng lên?,phi_duy_tri_tai_khoan,ngan_hang,True
+q0691,Lãi suất gửi tiết kiệm 12 tháng hiện nay là bao nhiêu?,lai_suat_tiet_kiem,ngan_hang,True
+q0692,gui tiet kiem online lai suat co cao hon khong,lai_suat_tiet_kiem,ngan_hang,False
+q0693,Gửi 100 triệu kỳ hạn 6 tháng được bao nhiêu tiền lãi?,lai_suat_tiet_kiem,ngan_hang,True
+q0694,Lãi suất tiết kiệm không kỳ hạn là bao nhiêu?,lai_suat_tiet_kiem,ngan_hang,True
+q0695,Kỳ hạn nào có lãi suất cao nhất?,lai_suat_tiet_kiem,ngan_hang,True
+q0696,Lãi tiết kiệm được trả cuối kỳ hay hàng tháng?,lai_suat_tiet_kiem,ngan_hang,True
+q0697,Người cao tuổi gửi tiết kiệm có được cộng thêm lãi suất không?,lai_suat_tiet_kiem,ngan_hang,True
+q0698,Lãi suất có thay đổi trong thời gian gửi không?,lai_suat_tiet_kiem,ngan_hang,True
+q0699,Tôi muốn so sánh lãi suất tiết kiệm của các kỳ hạn,lai_suat_tiet_kiem,ngan_hang,True
+q0700,Gửi tiết kiệm tại quầy và trên app lãi có khác nhau không?,lai_suat_tiet_kiem,ngan_hang,True
+q0701,lai suat tien gui thang nay co tang khong,lai_suat_tiet_kiem,ngan_hang,False
+q0702,Đáo hạn sổ tiết kiệm thì lãi tính tiếp thế nào?,lai_suat_tiet_kiem,ngan_hang,True
+q0703,Có gói tiết kiệm tích lũy hàng tháng không?,lai_suat_tiet_kiem,ngan_hang,True
+q0704,Gửi tiết kiệm bằng đô la có lãi không?,lai_suat_tiet_kiem,ngan_hang,True
+q0705,Số tiền gửi càng lớn thì lãi suất càng cao phải không?,lai_suat_tiet_kiem,ngan_hang,True
+q0706,Điều kiện mở thẻ tín dụng là gì?,mo_the_tin_dung,ngan_hang,True
+q0707,mo the tin dung khong can chung minh thu nhap duoc khong,mo_the_tin_dung,ngan_hang,False
+q0708,Sinh viên có làm được thẻ tín dụng không?,mo_the_tin_dung,ngan_hang,True
+q0709,Hạn mức thẻ tín dụng ban đầu được bao nhiêu?,mo_the_tin_dung,ngan_hang,True
+q0710,Đăng ký thẻ tín dụng online mất bao lâu được duyệt?,mo_the_tin_dung,ngan_hang,True
+q0711,Thẻ tín dụng nào hoàn tiền khi mua sắm?,mo_the_tin_dung,ngan_hang,True
+q0712,"Tôi làm tự do, có mở thẻ tín dụng được không?",mo_the_tin_dung,ngan_hang,True
+q0713,Hồ sơ mở thẻ tín dụng cần những giấy tờ gì?,mo_the_tin_dung,ngan_hang,True
+q0714,Phí thường niên thẻ tín dụng có được miễn năm đầu không?,mo_the_tin_dung,ngan_hang,True
+q0715,Mở thẻ tín dụng theo hình thức tín chấp hay thế chấp?,mo_the_tin_dung,ngan_hang,True
+q0716,muon lam the visa de mua hang nuoc ngoai,mo_the_tin_dung,ngan_hang,False
+q0717,Bị từ chối mở thẻ tín dụng thì bao lâu được đăng ký lại?,mo_the_tin_dung,ngan_hang,True
+q0718,Thẻ tín dụng phụ cho người thân đăng ký thế nào?,mo_the_tin_dung,ngan_hang,True
+q0719,Có nợ xấu thì có làm thẻ tín dụng được không?,mo_the_tin_dung,ngan_hang,True
+q0720,Mở thẻ tín dụng có bắt buộc mua bảo hiểm không?,mo_the_tin_dung,ngan_hang,True
+q0721,Làm sao in sao kê tài khoản 6 tháng gần nhất?,sao_ke_tai_khoan,ngan_hang,True
+q0722,tai sao ke tren app duoc khong,sao_ke_tai_khoan,ngan_hang,False
+q0723,Tôi cần sao kê có đóng dấu để làm hồ sơ visa,sao_ke_tai_khoan,ngan_hang,True
+q0724,Sao kê tài khoản xin ở quầy mất phí bao nhiêu?,sao_ke_tai_khoan,ngan_hang,True
+q0725,Xem lịch sử giao dịch cũ hơn một năm ở đâu?,sao_ke_tai_khoan,ngan_hang,True
+q0726,Sao kê thẻ tín dụng hàng tháng gửi qua đâu?,sao_ke_tai_khoan,ngan_hang,True
+q0727,Xuất sao kê ra file Excel được không?,sao_ke_tai_khoan,ngan_hang,True
+q0728,Tôi cần giấy xác nhận số dư tài khoản để đi du học,sao_ke_tai_khoan,ngan_hang,True
+q0729,Sao kê online có giá trị pháp lý không?,sao_ke_tai_khoan,ngan_hang,True
+q0730,Nhận sao kê qua email hàng tháng đăng ký thế nào?,sao_ke_tai_khoan,ngan_hang,True
+q0731,xin sao ke cho cong ty kiem toan,sao_ke_tai_khoan,ngan_hang,False
+q0732,Tra cứu một giao dịch cụ thể tháng trước như thế nào?,sao_ke_tai_khoan,ngan_hang,True
+q0733,Sao kê bằng tiếng Anh có làm được không?,sao_ke_tai_khoan,ngan_hang,True
+q0734,Mất bao lâu thì nhận được sao kê giấy?,sao_ke_tai_khoan,ngan_hang,True
+q0735,Tôi muốn ủy quyền cho người khác lấy sao kê,sao_ke_tai_khoan,ngan_hang,True
+q0736,"Tôi đổi số điện thoại, làm sao cập nhật để nhận OTP ngân hàng?",doi_so_dien_thoai_otp,ngan_hang,True
+q0737,doi sim moi khong nhan duoc ma otp ngan hang,doi_so_dien_thoai_otp,ngan_hang,False
+q0738,"Số điện thoại đăng ký ngân hàng bị mất, phải làm sao?",doi_so_dien_thoai_otp,ngan_hang,True
+q0739,Cập nhật số điện thoại trên app ngân hàng được không hay phải ra quầy?,doi_so_dien_thoai_otp,ngan_hang,True
+q0740,Không nhận được tin nhắn OTP khi chuyển tiền,doi_so_dien_thoai_otp,ngan_hang,True
+q0741,Đi nước ngoài dùng sim khác thì nhận OTP ngân hàng thế nào?,doi_so_dien_thoai_otp,ngan_hang,True
+q0742,Thay đổi số điện thoại nhận biến động số dư,doi_so_dien_thoai_otp,ngan_hang,True
+q0743,"Số điện thoại cũ hết hạn, tài khoản ngân hàng có bị ảnh hưởng không?",doi_so_dien_thoai_otp,ngan_hang,True
+q0744,Tôi muốn chuyển OTP từ tin nhắn sang Smart OTP,doi_so_dien_thoai_otp,ngan_hang,True
+q0745,"Nhận OTP chậm, giao dịch hết thời gian",doi_so_dien_thoai_otp,ngan_hang,True
+q0746,doi so dien thoai dang ky internet banking,doi_so_dien_thoai_otp,ngan_hang,False
+q0747,Đổi số điện thoại với ngân hàng cần mang theo giấy tờ gì?,doi_so_dien_thoai_otp,ngan_hang,True
+q0748,Số điện thoại đứng tên người khác có đăng ký ngân hàng được không?,doi_so_dien_thoai_otp,ngan_hang,True
+q0749,Kích hoạt Smart OTP trên điện thoại mới như thế nào?,doi_so_dien_thoai_otp,ngan_hang,True
+q0750,Mã OTP ngân hàng vẫn gửi về số điện thoại cũ của tôi,doi_so_dien_thoai_otp,ngan_hang,True
+q0751,"Cây ATM nuốt thẻ của tôi, phải làm sao?",rut_tien_atm_su_co,ngan_hang,True
+q0752,rut tien atm bi tru tien nhung khong nhan duoc tien,rut_tien_atm_su_co,ngan_hang,False
+q0753,Máy ATM báo lỗi nhưng tài khoản vẫn bị trừ tiền,rut_tien_atm_su_co,ngan_hang,True
+q0754,Thẻ bị giữ trong cây ATM ngân hàng khác thì lấy lại ở đâu?,rut_tien_atm_su_co,ngan_hang,True
+q0755,ATM nhả thiếu tiền so với số tôi rút,rut_tien_atm_su_co,ngan_hang,True
+q0756,Bao lâu thì ngân hàng hoàn lại tiền rút ATM bị lỗi?,rut_tien_atm_su_co,ngan_hang,True
+q0757,Rút tiền xong quên lấy thẻ ở máy ATM,rut_tien_atm_su_co,ngan_hang,True
+q0758,Cây ATM không nhả tiền vào lúc nửa đêm,rut_tien_atm_su_co,ngan_hang,True
+q0759,Khiếu nại giao dịch ATM bị lỗi ở đâu?,rut_tien_atm_su_co,ngan_hang,True
+q0760,"Máy ATM nuốt thẻ ngày chủ nhật, thứ hai mới lấy được à?",rut_tien_atm_su_co,ngan_hang,True
+q0761,atm nha tien rach thi doi o dau,rut_tien_atm_su_co,ngan_hang,False
+q0762,Rút tiền bị máy thu hồi lại do không lấy kịp,rut_tien_atm_su_co,ngan_hang,True
+q0763,Tôi rút 2 triệu mà máy chỉ ra 1 triệu,rut_tien_atm_su_co,ngan_hang,True
+q0764,Thẻ bị ATM nuốt thì có cần khóa thẻ không?,rut_tien_atm_su_co,ngan_hang,True
+q0765,Cây ATM hiện giao dịch không thành công nhưng tôi nhận tin nhắn trừ tiền,rut_tien_atm_su_co,ngan_hang,True
+q0766,Vay mua nhà được vay tối đa bao nhiêu phần trăm giá trị?,vay_mua_nha,ngan_hang,True
+q0767,lai suat vay mua nha hien nay,vay_mua_nha,ngan_hang,False
+q0768,Thời hạn vay mua nhà dài nhất là bao nhiêu năm?,vay_mua_nha,ngan_hang,True
+q0769,Vợ chồng trẻ thu nhập 30 triệu có vay mua căn hộ được không?,vay_mua_nha,ngan_hang,True
+q0770,Hồ sơ vay mua nhà cần chuẩn bị những gì?,vay_mua_nha,ngan_hang,True
+q0771,Vay mua nhà có ưu đãi lãi suất năm đầu không?,vay_mua_nha,ngan_hang,True
+q0772,Mua nhà chưa có sổ hồng có vay được không?,vay_mua_nha,ngan_hang,True
+q0773,Trả nợ trước hạn khoản vay nhà có bị phạt không?,vay_mua_nha,ngan_hang,True
+q0774,Thế chấp chính căn nhà định mua để vay được không?,vay_mua_nha,ngan_hang,True
+q0775,Mất bao lâu để duyệt khoản vay mua nhà?,vay_mua_nha,ngan_hang,True
+q0776,vay mua chung cu tra gop moi thang bao nhieu,vay_mua_nha,ngan_hang,False
+q0777,Người làm tự do vay mua nhà cần chứng minh thu nhập thế nào?,vay_mua_nha,ngan_hang,True
+q0778,Có gói vay mua nhà ở xã hội không?,vay_mua_nha,ngan_hang,True
+q0779,Lãi suất thả nổi sau thời gian ưu đãi tính như thế nào?,vay_mua_nha,ngan_hang,True
+q0780,Tôi muốn vay sửa chữa nhà thì có giống vay mua nhà không?,vay_mua_nha,ngan_hang,True
+q0781,Rút tiết kiệm trước hạn có bị mất lãi không?,tat_toan_so_tiet_kiem,ngan_hang,True
+q0782,tat toan so tiet kiem online duoc khong,tat_toan_so_tiet_kiem,ngan_hang,False
+q0783,"Tôi cần tiền gấp, muốn rút một phần sổ tiết kiệm",tat_toan_so_tiet_kiem,ngan_hang,True
+q0784,Tất toán sổ tiết kiệm cần mang theo giấy tờ gì?,tat_toan_so_tiet_kiem,ngan_hang,True
+q0785,Người thân rút tiết kiệm hộ được không?,tat_toan_so_tiet_kiem,ngan_hang,True
+q0786,Sổ tiết kiệm đến hạn mà tôi chưa rút thì sao?,tat_toan_so_tiet_kiem,ngan_hang,True
+q0787,Làm mất sổ tiết kiệm thì có rút tiền được không?,tat_toan_so_tiet_kiem,ngan_hang,True
+q0788,Rút tiết kiệm ở chi nhánh khác nơi gửi được không?,tat_toan_so_tiet_kiem,ngan_hang,True
+q0789,Tất toán trước hạn được tính lãi suất không kỳ hạn phải không?,tat_toan_so_tiet_kiem,ngan_hang,True
+q0790,Cầm cố sổ tiết kiệm để vay thay vì rút được không?,tat_toan_so_tiet_kiem,ngan_hang,True
+q0791,rut tien tiet kiem ve tai khoan thanh toan,tat_toan_so_tiet_kiem,ngan_hang,False
+q0792,Sổ tiết kiệm đứng tên bố mẹ đã mất thì rút thế nào?,tat_toan_so_tiet_kiem,ngan_hang,True
+q0793,Muốn tất toán tiết kiệm trên app làm ở mục nào?,tat_toan_so_tiet_kiem,ngan_hang,True
+q0794,Rút trước hạn sổ tiết kiệm có mất phí không?,tat_toan_so_tiet_kiem,ngan_hang,True
+q0795,Tôi muốn rút hết tiền tiết kiệm để mua xe,tat_toan_so_tiet_kiem,ngan_hang,True
+q0796,"Tôi đổi căn cước mới, có phải cập nhật với ngân hàng không?",cap_nhat_cccd,ngan_hang,True
+q0797,cap nhat cccd gan chip tren app ngan hang,cap_nhat_cccd,ngan_hang,False
+q0798,Không cập nhật căn cước thì tài khoản ngân hàng có bị khóa không?,cap_nhat_cccd,ngan_hang,True
+q0799,Hạn chót cập nhật thông tin sinh trắc học với ngân hàng là khi nào?,cap_nhat_cccd,ngan_hang,True
+q0800,Xác thực sinh trắc học trên app ngân hàng như thế nào?,cap_nhat_cccd,ngan_hang,True
+q0801,Điện thoại không có NFC thì cập nhật căn cước cho ngân hàng kiểu gì?,cap_nhat_cccd,ngan_hang,True
+q0802,Thông tin trên tài khoản ngân hàng khác với căn cước mới,cap_nhat_cccd,ngan_hang,True
+q0803,Cập nhật giấy tờ tùy thân với ngân hàng có cần ra quầy không?,cap_nhat_cccd,ngan_hang,True
+q0804,"Tôi đổi tên, cần cập nhật hồ sơ ngân hàng",cap_nhat_cccd,ngan_hang,True
+q0805,App ngân hàng báo giấy tờ tùy thân sắp hết hạn,cap_nhat_cccd,ngan_hang,True
+q0806,quet chip cccd bi loi khong cap nhat duoc tren app ngan hang,cap_nhat_cccd,ngan_hang,False
+q0807,Người già không dùng smartphone cập nhật sinh trắc học ngân hàng ở đâu?,cap_nhat_cccd,ngan_hang,True
+q0808,Đã cập nhật căn cước nhưng vẫn không chuyển tiền được,cap_nhat_cccd,ngan_hang,True
+q0809,Có mất phí cập nhật thông tin cá nhân với ngân hàng không?,cap_nhat_cccd,ngan_hang,True
+q0810,Cập nhật căn cước cho tài khoản ngân hàng của con dưới 15 tuổi thế nào?,cap_nhat_cccd,ngan_hang,True
+q0811,Chuyển khoản báo lỗi nhưng tài khoản vẫn bị trừ tiền,chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0812,giao dich that bai ma tien da mat,chuyen_khoan_loi_bi_tru_tien,ngan_hang,False
+q0813,Người nhận chưa nhận được tiền dù tôi đã bị trừ,chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0814,Thanh toán online lỗi nhưng ngân hàng vẫn trừ tiền,chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0815,Giao dịch chuyển tiền đang chờ xử lý quá lâu,chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0816,Bao lâu thì tiền bị trừ do giao dịch lỗi được hoàn lại?,chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0817,"Quét mã QR thanh toán bị treo, không biết đã trừ tiền chưa",chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0818,Chuyển tiền liên ngân hàng bị treo từ hôm qua,chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0819,Thanh toán thẻ một lần mà bị trừ tiền hai lần,chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0820,"App báo giao dịch không thành công, tôi có nên chuyển lại không?",chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0821,chuyen tien nhanh 24/7 bi treo,chuyen_khoan_loi_bi_tru_tien,ngan_hang,False
+q0822,Khiếu nại giao dịch bị trừ tiền sai ở đâu?,chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0823,Nạp tiền vào ví điện tử bị trừ tiền mà ví không lên,chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0824,Thanh toán hóa đơn điện bị lỗi nhưng mất tiền,chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0825,Giao dịch hiện trạng thái thất bại nhưng số dư đã giảm,chuyen_khoan_loi_bi_tru_tien,ngan_hang,True
+q0826,Thanh toán tiền điện trên app ngân hàng thế nào?,thanh_toan_hoa_don,ngan_hang,True
+q0827,dang ky thanh toan hoa don tu dong,thanh_toan_hoa_don,ngan_hang,False
+q0828,Đóng tiền nước hàng tháng qua ngân hàng được không?,thanh_toan_hoa_don,ngan_hang,True
+q0829,Thanh toán hóa đơn bảo hiểm định kỳ trên app ngân hàng,thanh_toan_hoa_don,ngan_hang,True
+q0830,Cài đặt trích nợ tự động để trả tiền điện,thanh_toan_hoa_don,ngan_hang,True
+q0831,Trả tiền truyền hình cáp qua ngân hàng được không?,thanh_toan_hoa_don,ngan_hang,True
+q0832,Hủy thanh toán hóa đơn tự động như thế nào?,thanh_toan_hoa_don,ngan_hang,True
+q0833,Nộp phạt vi phạm giao thông qua app ngân hàng được không?,thanh_toan_hoa_don,ngan_hang,True
+q0834,Thanh toán hóa đơn trên app ngân hàng có mất phí không?,thanh_toan_hoa_don,ngan_hang,True
+q0835,Tra cứu tiền điện tháng này trên app ngân hàng,thanh_toan_hoa_don,ngan_hang,True
+q0836,thanh toan tien gas qua app duoc khong,thanh_toan_hoa_don,ngan_hang,False
+q0837,Thanh toán phí chung cư qua app có được không?,thanh_toan_hoa_don,ngan_hang,True
+q0838,Lưu hóa đơn thường xuyên để thanh toán nhanh,thanh_toan_hoa_don,ngan_hang,True
+q0839,Đăng ký nhắc hóa đơn đến hạn qua app ngân hàng,thanh_toan_hoa_don,ngan_hang,True
+q0840,Thanh toán hóa đơn điện cho nhà bố mẹ ở quê được không?,thanh_toan_hoa_don,ngan_hang,True
+q0841,Hạn thanh toán dư nợ thẻ tín dụng là ngày nào?,tra_no_the_tin_dung,ngan_hang,True
+q0842,tra no the tin dung tu dong,tra_no_the_tin_dung,ngan_hang,False
+q0843,Trả chậm thẻ tín dụng bị phạt bao nhiêu?,tra_no_the_tin_dung,ngan_hang,True
+q0844,Thanh toán tối thiểu thẻ tín dụng là bao nhiêu phần trăm?,tra_no_the_tin_dung,ngan_hang,True
+q0845,Trả nợ thẻ tín dụng từ tài khoản ngân hàng khác được không?,tra_no_the_tin_dung,ngan_hang,True
+q0846,Không trả nợ thẻ tín dụng có bị nợ xấu không?,tra_no_the_tin_dung,ngan_hang,True
+q0847,Lãi suất thẻ tín dụng tính khi nào?,tra_no_the_tin_dung,ngan_hang,True
+q0848,Chuyển đổi trả góp khoản chi tiêu thẻ tín dụng thế nào?,tra_no_the_tin_dung,ngan_hang,True
+q0849,Trả dư tiền vào thẻ tín dụng thì sao?,tra_no_the_tin_dung,ngan_hang,True
+q0850,"Tôi quên trả nợ thẻ tháng này, giờ phải làm gì?",tra_no_the_tin_dung,ngan_hang,True
+q0851,xem du no the tin dung o dau,tra_no_the_tin_dung,ngan_hang,False
+q0852,Thời gian miễn lãi của thẻ tín dụng là bao nhiêu ngày?,tra_no_the_tin_dung,ngan_hang,True
+q0853,Trả hết nợ rồi muốn hủy thẻ tín dụng,tra_no_the_tin_dung,ngan_hang,True
+q0854,Rút tiền mặt từ thẻ tín dụng có bị tính lãi ngay không?,tra_no_the_tin_dung,ngan_hang,True
+q0855,Thanh toán dư nợ thẻ tín dụng tại cửa hàng tiện lợi được không?,tra_no_the_tin_dung,ngan_hang,True
+q0856,Có người gọi tự xưng nhân viên ngân hàng đòi mã OTP,phat_hien_lua_dao,ngan_hang,True
+q0857,nhan tin nhan link cap nhat tai khoan co phai lua dao,phat_hien_lua_dao,ngan_hang,False
+q0858,"Tôi lỡ bấm vào đường link lạ, sợ bị mất tiền",phat_hien_lua_dao,ngan_hang,True
+q0859,Tài khoản bị chuyển tiền đi mà tôi không thực hiện,phat_hien_lua_dao,ngan_hang,True
+q0860,Báo cáo tài khoản lừa đảo cho ngân hàng ở đâu?,phat_hien_lua_dao,ngan_hang,True
+q0861,"Bị lừa chuyển tiền đầu tư, ngân hàng có giúp lấy lại không?",phat_hien_lua_dao,ngan_hang,True
+q0862,Nhận cuộc gọi báo trúng thưởng yêu cầu chuyển phí,phat_hien_lua_dao,ngan_hang,True
+q0863,Có người dùng thông tin của tôi để mở tài khoản,phat_hien_lua_dao,ngan_hang,True
+q0864,Làm sao nhận biết tin nhắn giả mạo ngân hàng?,phat_hien_lua_dao,ngan_hang,True
+q0865,"Tôi đã cung cấp mã OTP cho người lạ, phải làm gì ngay?",phat_hien_lua_dao,ngan_hang,True
+q0866,tai khoan bi hack mat het tien,phat_hien_lua_dao,ngan_hang,False
+q0867,Kẻ gian giả danh công an yêu cầu chuyển tiền để điều tra,phat_hien_lua_dao,ngan_hang,True
+q0868,Có app giả mạo ngân hàng trên điện thoại tôi,phat_hien_lua_dao,ngan_hang,True
+q0869,"Bạn bè bị hack Facebook nhắn mượn tiền, tôi đã chuyển",phat_hien_lua_dao,ngan_hang,True
+q0870,Ngân hàng có bao giờ gọi điện hỏi mật khẩu không?,phat_hien_lua_dao,ngan_hang,True
+q0871,Chuyển tiền ra nước ngoài cho con du học thế nào?,chuyen_tien_quoc_te,ngan_hang,True
+q0872,nhan tien tu nuoc ngoai gui ve,chuyen_tien_quoc_te,ngan_hang,False
+q0873,Phí chuyển tiền quốc tế là bao nhiêu?,chuyen_tien_quoc_te,ngan_hang,True
+q0874,Mã SWIFT của ngân hàng là gì?,chuyen_tien_quoc_te,ngan_hang,True
+q0875,Chuyển tiền sang Nhật mất bao lâu thì đến?,chuyen_tien_quoc_te,ngan_hang,True
+q0876,Cần giấy tờ gì để chuyển ngoại tệ ra nước ngoài?,chuyen_tien_quoc_te,ngan_hang,True
+q0877,Nhận kiều hối qua Western Union ở đâu?,chuyen_tien_quoc_te,ngan_hang,True
+q0878,Tỷ giá áp dụng khi nhận tiền quốc tế là tỷ giá nào?,chuyen_tien_quoc_te,ngan_hang,True
+q0879,Chuyển tiền quốc tế trên app được không?,chuyen_tien_quoc_te,ngan_hang,True
+q0880,Giới hạn số tiền được chuyển ra nước ngoài mỗi năm?,chuyen_tien_quoc_te,ngan_hang,True
+q0881,gui tien cho nguoi than o my,chuyen_tien_quoc_te,ngan_hang,False
+q0882,Tiền từ nước ngoài gửi về bao lâu vào tài khoản?,chuyen_tien_quoc_te,ngan_hang,True
+q0883,Chuyển tiền thanh toán học phí trường nước ngoài,chuyen_tien_quoc_te,ngan_hang,True
+q0884,Người nhận ở nước ngoài cần cung cấp thông tin gì?,chuyen_tien_quoc_te,ngan_hang,True
+q0885,Tiền quốc tế gửi về bị giữ lại để xác minh,chuyen_tien_quoc_te,ngan_hang,True
+q0886,Ngân hàng làm việc thứ bảy không?,gio_lam_viec_ngan_hang,ngan_hang,True
+q0887,chi nhanh gan nhat mo cua may gio,gio_lam_viec_ngan_hang,ngan_hang,False
+q0888,Giờ giao dịch của ngân hàng buổi chiều đến mấy giờ?,gio_lam_viec_ngan_hang,ngan_hang,True
+q0889,Trưa ngân hàng có nghỉ không?,gio_lam_viec_ngan_hang,ngan_hang,True
+q0890,Tết ngân hàng nghỉ từ ngày nào?,gio_lam_viec_ngan_hang,ngan_hang,True
+q0891,Tìm chi nhánh ngân hàng làm việc cả chủ nhật,gio_lam_viec_ngan_hang,ngan_hang,True
+q0892,Tổng đài ngân hàng hoạt động 24/7 không?,gio_lam_viec_ngan_hang,ngan_hang,True
+q0893,Phòng giao dịch ở quận 1 mở cửa lúc mấy giờ?,gio_lam_viec_ngan_hang,ngan_hang,True
+q0894,Ngày lễ 2/9 ngân hàng có làm việc không?,gio_lam_viec_ngan_hang,ngan_hang,True
+q0895,Đặt lịch hẹn giao dịch tại quầy trước được không?,gio_lam_viec_ngan_hang,ngan_hang,True
+q0896,ngan hang lam viec den may gio toi,gio_lam_viec_ngan_hang,ngan_hang,False
+q0897,Có chi nhánh ngân hàng nào mở cửa buổi tối không?,gio_lam_viec_ngan_hang,ngan_hang,True
+q0898,Sáng thứ bảy ngân hàng làm đến mấy giờ?,gio_lam_viec_ngan_hang,ngan_hang,True
+q0899,Ngày mai ngân hàng có mở cửa không?,gio_lam_viec_ngan_hang,ngan_hang,True
+q0900,Tìm địa chỉ phòng giao dịch gần nhà,gio_lam_viec_ngan_hang,ngan_hang,True
+q0901,Đăng ký gói 4G theo tháng như thế nào?,dang_ky_goi_cuoc_data,vien_thong,True
+q0902,goi data nao re nhat hien nay,dang_ky_goi_cuoc_data,vien_thong,False
+q0903,Cú pháp đăng ký gói mạng 120 nghìn một tháng là gì?,dang_ky_goi_cuoc_data,vien_thong,True
+q0904,Có gói data không giới hạn dung lượng không?,dang_ky_goi_cuoc_data,vien_thong,True
+q0905,Sinh viên có gói cước di động ưu đãi nào?,dang_ky_goi_cuoc_data,vien_thong,True
+q0906,Đăng ký gói 5G trên ứng dụng của nhà mạng được không?,dang_ky_goi_cuoc_data,vien_thong,True
+q0907,Gói cước nào vừa có data vừa có phút gọi?,dang_ky_goi_cuoc_data,vien_thong,True
+q0908,Tôi muốn mua thêm dung lượng tốc độ cao khi hết data,dang_ky_goi_cuoc_data,vien_thong,True
+q0909,Gói data theo ngày cho người ít dùng,dang_ky_goi_cuoc_data,vien_thong,True
+q0910,Đăng ký gói xem YouTube không tốn data,dang_ky_goi_cuoc_data,vien_thong,True
+q0911,dang ky goi cuoc cho sim moi mua,dang_ky_goi_cuoc_data,vien_thong,False
+q0912,Gói cước dài kỳ 6 tháng có rẻ hơn không?,dang_ky_goi_cuoc_data,vien_thong,True
+q0913,Có gói mạng di động dành cho người lớn tuổi không?,dang_ky_goi_cuoc_data,vien_thong,True
+q0914,Đăng ký gói cước qua tin nhắn bị báo sai cú pháp,dang_ky_goi_cuoc_data,vien_thong,True
+q0915,Tôi muốn đổi sang gói data nhiều dung lượng hơn,dang_ky_goi_cuoc_data,vien_thong,True
+q0916,Làm sao hủy gói cước đang dùng?,huy_goi_cuoc,vien_thong,True
+q0917,huy gia han goi data tu dong,huy_goi_cuoc,vien_thong,False
+q0918,Hủy gói cước có được hoàn tiền không?,huy_goi_cuoc,vien_thong,True
+q0919,Soạn tin hủy gói 4G như thế nào?,huy_goi_cuoc,vien_thong,True
+q0920,"Tôi lỡ đăng ký gói cước, muốn hủy ngay",huy_goi_cuoc,vien_thong,True
+q0921,Không muốn gói cước tự gia hạn tháng sau,huy_goi_cuoc,vien_thong,True
+q0922,Hủy gói cước trên ứng dụng nhà mạng ở mục nào?,huy_goi_cuoc,vien_thong,True
+q0923,Hủy gói rồi dung lượng còn lại có dùng được không?,huy_goi_cuoc,vien_thong,True
+q0924,Hủy tất cả gói cước đang đăng ký trên sim,huy_goi_cuoc,vien_thong,True
+q0925,Gói cước hủy rồi mà vẫn bị trừ tiền,huy_goi_cuoc,vien_thong,True
+q0926,huy goi combo goi va data,huy_goi_cuoc,vien_thong,False
+q0927,Muốn hủy gói hiện tại để đăng ký gói khác,huy_goi_cuoc,vien_thong,True
+q0928,Gọi tổng đài để hủy gói cước có mất phí không?,huy_goi_cuoc,vien_thong,True
+q0929,Hủy gói cước trước hạn có bị phạt không?,huy_goi_cuoc,vien_thong,True
+q0930,"Tôi đi nước ngoài lâu, muốn tạm dừng gói cước",huy_goi_cuoc,vien_thong,True
+q0931,Làm sao kiểm tra còn bao nhiêu data?,kiem_tra_dung_luong_data,vien_thong,True
+q0932,kiem tra dung luong 4g con lai,kiem_tra_dung_luong_data,vien_thong,False
+q0933,Xem hạn sử dụng gói cước ở đâu?,kiem_tra_dung_luong_data,vien_thong,True
+q0934,Soạn tin gì để biết data đã dùng?,kiem_tra_dung_luong_data,vien_thong,True
+q0935,Tại sao data hết nhanh như vậy?,kiem_tra_dung_luong_data,vien_thong,True
+q0936,Kiểm tra gói cước đang sử dụng trên sim,kiem_tra_dung_luong_data,vien_thong,True
+q0937,Ứng dụng nhà mạng hiển thị dung lượng sai,kiem_tra_dung_luong_data,vien_thong,True
+q0938,Còn bao nhiêu phút gọi miễn phí trong tháng?,kiem_tra_dung_luong_data,vien_thong,True
+q0939,Data tốc độ cao hết thì có bị chặn mạng không?,kiem_tra_dung_luong_data,vien_thong,True
+q0940,Kiểm tra tài khoản chính và tài khoản khuyến mãi,kiem_tra_dung_luong_data,vien_thong,True
+q0941,xem con bao nhieu ngay het goi,kiem_tra_dung_luong_data,vien_thong,False
+q0942,Làm sao biết mình đã dùng hết data chưa?,kiem_tra_dung_luong_data,vien_thong,True
+q0943,Dung lượng data có được cộng dồn sang tháng sau không?,kiem_tra_dung_luong_data,vien_thong,True
+q0944,Tôi muốn xem lịch sử sử dụng data của tháng trước,kiem_tra_dung_luong_data,vien_thong,True
+q0945,Kiểm tra data cho sim gắn trong router wifi,kiem_tra_dung_luong_data,vien_thong,True
+q0946,Nạp tiền điện thoại qua ngân hàng như thế nào?,nap_tien_dien_thoai,vien_thong,True
+q0947,nap the cao bi loi ma the da su dung,nap_tien_dien_thoai,vien_thong,False
+q0948,Nạp tiền nhầm số điện thoại có lấy lại được không?,nap_tien_dien_thoai,vien_thong,True
+q0949,Nạp thẻ có được khuyến mãi không?,nap_tien_dien_thoai,vien_thong,True
+q0950,Mua thẻ cào online ở đâu?,nap_tien_dien_thoai,vien_thong,True
+q0951,Nạp tiền vào sim trả trước bằng ví điện tử,nap_tien_dien_thoai,vien_thong,True
+q0952,Thẻ cào bị mờ mã số thì làm sao?,nap_tien_dien_thoai,vien_thong,True
+q0953,Nạp tiền rồi nhưng tài khoản điện thoại chưa cộng,nap_tien_dien_thoai,vien_thong,True
+q0954,Ngày nào nạp tiền được khuyến mãi 50%?,nap_tien_dien_thoai,vien_thong,True
+q0955,Ứng tiền khi hết tiền điện thoại như thế nào?,nap_tien_dien_thoai,vien_thong,True
+q0956,nap tien cho so cua bo me o que,nap_tien_dien_thoai,vien_thong,False
+q0957,Nạp sai mã thẻ nhiều lần bị khóa chức năng nạp,nap_tien_dien_thoai,vien_thong,True
+q0958,Tiền nạp vào sim có hạn sử dụng không?,nap_tien_dien_thoai,vien_thong,True
+q0959,Mua mã thẻ điện thoại trên app ngân hàng,nap_tien_dien_thoai,vien_thong,True
+q0960,Nạp tiền điện thoại định kỳ tự động hàng tháng được không?,nap_tien_dien_thoai,vien_thong,True
+q0961,Chuyển mạng giữ nguyên số cần điều kiện gì?,chuyen_mang_giu_so,vien_thong,True
+q0962,chuyen tu viettel sang vinaphone giu so,chuyen_mang_giu_so,vien_thong,False
+q0963,Chuyển mạng giữ số mất bao lâu?,chuyen_mang_giu_so,vien_thong,True
+q0964,Chuyển mạng có mất phí không?,chuyen_mang_giu_so,vien_thong,True
+q0965,Thuê bao trả sau có chuyển mạng được không?,chuyen_mang_giu_so,vien_thong,True
+q0966,Đang nợ cước có chuyển mạng được không?,chuyen_mang_giu_so,vien_thong,True
+q0967,Soạn tin đăng ký chuyển mạng giữ số như thế nào?,chuyen_mang_giu_so,vien_thong,True
+q0968,Chuyển mạng rồi có quay lại nhà mạng cũ được không?,chuyen_mang_giu_so,vien_thong,True
+q0969,Trong thời gian chuyển mạng có bị mất sóng không?,chuyen_mang_giu_so,vien_thong,True
+q0970,Số đẹp có được chuyển sang nhà mạng khác không?,chuyen_mang_giu_so,vien_thong,True
+q0971,yeu cau chuyen mang bi tu choi,chuyen_mang_giu_so,vien_thong,False
+q0972,Chuyển mạng thì tiền trong tài khoản cũ có mất không?,chuyen_mang_giu_so,vien_thong,True
+q0973,Sim mới mua chưa được 90 ngày có chuyển mạng được không?,chuyen_mang_giu_so,vien_thong,True
+q0974,Chuyển mạng giữ số tại nhà được không?,chuyen_mang_giu_so,vien_thong,True
+q0975,Hủy yêu cầu chuyển mạng đã đăng ký,chuyen_mang_giu_so,vien_thong,True
+q0976,Mất sim thì làm lại ở đâu?,lam_lai_sim,vien_thong,True
+q0977,lam lai sim co giu so cu khong,lam_lai_sim,vien_thong,False
+q0978,"Sim bị hỏng không nhận, cần đổi sim mới",lam_lai_sim,vien_thong,True
+q0979,Làm lại sim cần mang theo giấy tờ gì?,lam_lai_sim,vien_thong,True
+q0980,Đổi sim thường sang sim nhỏ hơn cho điện thoại mới,lam_lai_sim,vien_thong,True
+q0981,Làm lại sim có mất phí không?,lam_lai_sim,vien_thong,True
+q0982,Sim đứng tên người khác thì làm lại được không?,lam_lai_sim,vien_thong,True
+q0983,"Mất điện thoại cả sim, khóa sim tạm thời thế nào?",lam_lai_sim,vien_thong,True
+q0984,Làm lại sim online giao tận nhà được không?,lam_lai_sim,vien_thong,True
+q0985,Bao lâu sau khi làm lại sim thì dùng được?,lam_lai_sim,vien_thong,True
+q0986,sim bi gay mot goc dien thoai khong doc duoc,lam_lai_sim,vien_thong,False
+q0987,Đổi sim có mất danh bạ và tin nhắn không?,lam_lai_sim,vien_thong,True
+q0988,Làm lại sim tại cửa hàng ủy quyền được không?,lam_lai_sim,vien_thong,True
+q0989,"Sim lâu không dùng bị thu hồi, lấy lại số được không?",lam_lai_sim,vien_thong,True
+q0990,Đổi sim 4G sang sim 5G,lam_lai_sim,vien_thong,True
+q0991,Nhà mạng nhắn yêu cầu chuẩn hóa thông tin thuê bao,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q0992,chuan hoa thong tin sim chinh chu,chuan_hoa_thong_tin_thue_bao,vien_thong,False
+q0993,Không cập nhật thông tin thuê bao có bị khóa sim không?,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q0994,Kiểm tra sim đang đứng tên ai,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q0995,Cập nhật căn cước cho sim qua ứng dụng nhà mạng như thế nào?,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q0996,Sim của tôi đăng ký bằng chứng minh thư cũ,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q0997,Chuyển quyền sở hữu sim sang tên người khác,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q0998,Một người được đứng tên tối đa bao nhiêu sim?,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q0999,Sim bị khóa một chiều vì thông tin không chính chủ,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q1000,Xác thực khuôn mặt để đăng ký thông tin thuê bao,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q1001,sim mua ngoai tiem chua dang ky ten,chuan_hoa_thong_tin_thue_bao,vien_thong,False
+q1002,Làm sao biết có sim lạ đứng tên mình không?,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q1003,Chuẩn hóa thông tin cho sim của con chưa có căn cước,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q1004,Thông tin thuê bao sai ngày sinh thì sửa ở đâu?,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q1005,Hạn chót cập nhật thông tin thuê bao là khi nào?,chuan_hoa_thong_tin_thue_bao,vien_thong,True
+q1006,Điện thoại mất sóng liên tục ở nhà tôi,mang_yeu_mat_song,vien_thong,True
+q1007,song 4g yeu khong vao duoc mang,mang_yeu_mat_song,vien_thong,False
+q1008,Gọi điện bị rớt cuộc gọi hoài,mang_yeu_mat_song,vien_thong,True
+q1009,Khu vực tôi ở không có sóng 5G,mang_yeu_mat_song,vien_thong,True
+q1010,Điện thoại báo chỉ gọi khẩn cấp,mang_yeu_mat_song,vien_thong,True
+q1011,Mạng di động chậm vào buổi tối,mang_yeu_mat_song,vien_thong,True
+q1012,Báo cáo khu vực sóng yếu cho nhà mạng ở đâu?,mang_yeu_mat_song,vien_thong,True
+q1013,Có data mà không lướt web được,mang_yeu_mat_song,vien_thong,True
+q1014,Đi thang máy là mất sóng điện thoại,mang_yeu_mat_song,vien_thong,True
+q1015,Hôm nay mạng di động có bị sự cố không?,mang_yeu_mat_song,vien_thong,True
+q1016,song dien thoai chap chon o tang ham,mang_yeu_mat_song,vien_thong,False
+q1017,"Gọi điện nghe không rõ, tiếng bị rè",mang_yeu_mat_song,vien_thong,True
+q1018,Nhắn tin không gửi được dù có sóng,mang_yeu_mat_song,vien_thong,True
+q1019,Tốc độ 4G chỉ được vài trăm kb,mang_yeu_mat_song,vien_thong,True
+q1020,Điện thoại mới mua không bắt được 4G,mang_yeu_mat_song,vien_thong,True
+q1021,Lắp đặt wifi cáp quang tại nhà như thế nào?,lap_dat_internet_cap_quang,vien_thong,True
+q1022,lap mang internet goi re nhat,lap_dat_internet_cap_quang,vien_thong,False
+q1023,Lắp internet mất bao lâu thì có kỹ thuật đến?,lap_dat_internet_cap_quang,vien_thong,True
+q1024,Lắp cáp quang có phải trả trước nhiều tháng không?,lap_dat_internet_cap_quang,vien_thong,True
+q1025,Phòng trọ có lắp được internet riêng không?,lap_dat_internet_cap_quang,vien_thong,True
+q1026,Chi phí lắp đặt wifi gia đình là bao nhiêu?,lap_dat_internet_cap_quang,vien_thong,True
+q1027,Có gói internet kèm truyền hình không?,lap_dat_internet_cap_quang,vien_thong,True
+q1028,Đăng ký lắp mạng internet online được không?,lap_dat_internet_cap_quang,vien_thong,True
+q1029,Lắp internet cho văn phòng nhỏ 10 người,lap_dat_internet_cap_quang,vien_thong,True
+q1030,Chuyển nhà thì có chuyển đường dây internet theo được không?,lap_dat_internet_cap_quang,vien_thong,True
+q1031,lap wifi mesh cho nha 3 tang,lap_dat_internet_cap_quang,vien_thong,False
+q1032,Lắp mạng có được tặng modem không?,lap_dat_internet_cap_quang,vien_thong,True
+q1033,Cần giấy tờ gì để đăng ký lắp internet?,lap_dat_internet_cap_quang,vien_thong,True
+q1034,Khu vực của tôi có hạ tầng cáp quang chưa?,lap_dat_internet_cap_quang,vien_thong,True
+q1035,Gói internet tốc độ cao nhất là bao nhiêu Mbps?,lap_dat_internet_cap_quang,vien_thong,True
+q1036,Wifi nhà tôi rất chậm vào buổi tối,internet_bi_cham,vien_thong,True
+q1037,mang cap quang mat ket noi tu sang,internet_bi_cham,vien_thong,False
+q1038,"Modem nhấp nháy đèn đỏ, không vào được mạng",internet_bi_cham,vien_thong,True
+q1039,Báo hỏng internet ở đâu để kỹ thuật đến sửa?,internet_bi_cham,vien_thong,True
+q1040,Tốc độ mạng thực tế thấp hơn gói đăng ký,internet_bi_cham,vien_thong,True
+q1041,Chơi game bị giật lag dù mạng nhà mạnh,internet_bi_cham,vien_thong,True
+q1042,"Wifi nhà chập chờn, lúc vào được lúc không",internet_bi_cham,vien_thong,True
+q1043,Đứt cáp quang biển có làm mạng chậm không?,internet_bi_cham,vien_thong,True
+q1044,Khởi động lại modem nhưng vẫn không có mạng,internet_bi_cham,vien_thong,True
+q1045,Kỹ thuật hẹn đến sửa mạng mà chưa thấy đâu,internet_bi_cham,vien_thong,True
+q1046,wifi phong ngu khong toi,internet_bi_cham,vien_thong,False
+q1047,Mạng nhà tôi bị mất từ hôm qua đến giờ,internet_bi_cham,vien_thong,True
+q1048,Vào Facebook được nhưng không xem được video,internet_bi_cham,vien_thong,True
+q1049,Kiểm tra tốc độ internet thực tế bằng cách nào?,internet_bi_cham,vien_thong,True
+q1050,Có bồi thường khi mạng internet mất nhiều ngày không?,internet_bi_cham,vien_thong,True
+q1051,Hóa đơn cước trả sau tháng này bao nhiêu?,tra_cuoc_tra_sau,vien_thong,True
+q1052,thanh toan cuoc tra sau qua app,tra_cuoc_tra_sau,vien_thong,False
+q1053,Cước trả sau tháng này cao bất thường,tra_cuoc_tra_sau,vien_thong,True
+q1054,Hạn thanh toán cước trả sau là ngày nào?,tra_cuoc_tra_sau,vien_thong,True
+q1055,Chậm đóng cước trả sau có bị cắt sim không?,tra_cuoc_tra_sau,vien_thong,True
+q1056,Xem chi tiết cước gọi của thuê bao trả sau,tra_cuoc_tra_sau,vien_thong,True
+q1057,Đăng ký nhận hóa đơn điện tử cước điện thoại,tra_cuoc_tra_sau,vien_thong,True
+q1058,Thanh toán cước internet hàng tháng ở đâu?,tra_cuoc_tra_sau,vien_thong,True
+q1059,Tôi muốn khiếu nại cước phí bị tính sai,tra_cuoc_tra_sau,vien_thong,True
+q1060,Trích nợ tự động cước trả sau từ tài khoản ngân hàng,tra_cuoc_tra_sau,vien_thong,True
+q1061,cuoc tra sau bi khoa hai chieu,tra_cuoc_tra_sau,vien_thong,False
+q1062,Đóng cước internet trước nhiều tháng có giảm giá không?,tra_cuoc_tra_sau,vien_thong,True
+q1063,Thanh toán cước cho cả nhóm thuê bao gia đình,tra_cuoc_tra_sau,vien_thong,True
+q1064,"Bị khóa sim vì quên đóng cước, mở lại thế nào?",tra_cuoc_tra_sau,vien_thong,True
+q1065,Xuất hóa đơn VAT cước điện thoại cho công ty,tra_cuoc_tra_sau,vien_thong,True
+q1066,Ngày nào cũng nhận tin nhắn quảng cáo,tin_nhan_rac_quang_cao,vien_thong,True
+q1067,chan tin nhan rac nhu the nao,tin_nhan_rac_quang_cao,vien_thong,False
+q1068,Có người gọi quảng cáo bất động sản liên tục,tin_nhan_rac_quang_cao,vien_thong,True
+q1069,Từ chối nhận tin nhắn quảng cáo từ nhà mạng,tin_nhan_rac_quang_cao,vien_thong,True
+q1070,Báo cáo số điện thoại gọi rác ở đâu?,tin_nhan_rac_quang_cao,vien_thong,True
+q1071,Tin nhắn quảng cáo vay tiền gửi đến hàng ngày,tin_nhan_rac_quang_cao,vien_thong,True
+q1072,Chặn cuộc gọi từ số lạ trên điện thoại,tin_nhan_rac_quang_cao,vien_thong,True
+q1073,Đăng ký danh sách không nhận quảng cáo như thế nào?,tin_nhan_rac_quang_cao,vien_thong,True
+q1074,Tin nhắn quảng cáo bán hàng gửi từ đầu số lạ,tin_nhan_rac_quang_cao,vien_thong,True
+q1075,Sao số của tôi bị lộ cho bên quảng cáo?,tin_nhan_rac_quang_cao,vien_thong,True
+q1076,cuoc goi spam luc nua dem,tin_nhan_rac_quang_cao,vien_thong,False
+q1077,Soạn tin gì để không nhận quảng cáo nữa?,tin_nhan_rac_quang_cao,vien_thong,True
+q1078,Tin nhắn quảng cáo cờ bạc gửi về máy,tin_nhan_rac_quang_cao,vien_thong,True
+q1079,Bị gọi chào bán bảo hiểm liên tục,tin_nhan_rac_quang_cao,vien_thong,True
+q1080,Nhà mạng có xử lý số phát tán tin nhắn rác không?,tin_nhan_rac_quang_cao,vien_thong,True
+q1081,Chuyển sim vật lý sang eSIM như thế nào?,chuyen_doi_esim,vien_thong,True
+q1082,dien thoai nao ho tro esim,chuyen_doi_esim,vien_thong,False
+q1083,Đổi eSIM có mất phí không?,chuyen_doi_esim,vien_thong,True
+q1084,Đăng ký eSIM online không cần ra cửa hàng,chuyen_doi_esim,vien_thong,True
+q1085,Đổi điện thoại mới thì chuyển eSIM thế nào?,chuyen_doi_esim,vien_thong,True
+q1086,Mã QR eSIM bị lỗi khi quét,chuyen_doi_esim,vien_thong,True
+q1087,Một điện thoại dùng được mấy eSIM?,chuyen_doi_esim,vien_thong,True
+q1088,Xóa eSIM nhầm khỏi máy thì làm sao?,chuyen_doi_esim,vien_thong,True
+q1089,eSIM có dùng được 5G không?,chuyen_doi_esim,vien_thong,True
+q1090,Chuyển từ eSIM về lại sim thường,chuyen_doi_esim,vien_thong,True
+q1091,esim iphone khong kich hoat duoc,chuyen_doi_esim,vien_thong,False
+q1092,Kích hoạt eSIM cho đồng hồ thông minh,chuyen_doi_esim,vien_thong,True
+q1093,Làm eSIM cần mang theo giấy tờ gì?,chuyen_doi_esim,vien_thong,True
+q1094,eSIM có bị mất khi khôi phục cài đặt gốc không?,chuyen_doi_esim,vien_thong,True
+q1095,Đổi số đang dùng sang eSIM có giữ nguyên số không?,chuyen_doi_esim,vien_thong,True
+q1096,Đăng ký chuyển vùng quốc tế khi đi du lịch,roaming,vien_thong,True
+q1097,roaming o han quoc gia bao nhieu,roaming,vien_thong,False
+q1098,Đi nước ngoài có cần đăng ký gì để dùng sim Việt Nam?,roaming,vien_thong,True
+q1099,Gói data roaming đi Thái Lan,roaming,vien_thong,True
+q1100,Có bị tính cước khi nhận cuộc gọi ở nước ngoài không?,roaming,vien_thong,True
+q1101,Tắt chuyển vùng quốc tế để không bị trừ tiền,roaming,vien_thong,True
+q1102,Roaming ở châu Âu có gói nào tiết kiệm?,roaming,vien_thong,True
+q1103,Sim trả trước có dùng roaming được không?,roaming,vien_thong,True
+q1104,Cước roaming được tính như thế nào?,roaming,vien_thong,True
+q1105,Đến Nhật rồi mà điện thoại không có sóng,roaming,vien_thong,True
+q1106,dang ky roaming tren app,roaming,vien_thong,False
+q1107,Gói chuyển vùng nhiều nước cho chuyến đi châu Á,roaming,vien_thong,True
+q1108,Roaming hết dung lượng thì có bị trừ tiền thêm không?,roaming,vien_thong,True
+q1109,Hủy gói roaming khi về nước,roaming,vien_thong,True
+q1110,Gọi về Việt Nam khi đang ở nước ngoài mất bao nhiêu tiền?,roaming,vien_thong,True
+q1111,Tài khoản điện thoại tự nhiên bị trừ tiền,bi_tru_tien_dich_vu_la,vien_thong,True
+q1112,bi dang ky dich vu gia tri gia tang ma khong biet,bi_tru_tien_dich_vu_la,vien_thong,False
+q1113,Kiểm tra các dịch vụ đang bị trừ tiền hàng ngày,bi_tru_tien_dich_vu_la,vien_thong,True
+q1114,Tôi không đăng ký nhưng bị trừ tiền dịch vụ nhạc chờ,bi_tru_tien_dich_vu_la,vien_thong,True
+q1115,Hủy dịch vụ đọc truyện tự động trừ tiền,bi_tru_tien_dich_vu_la,vien_thong,True
+q1116,Yêu cầu hoàn tiền dịch vụ không đăng ký,bi_tru_tien_dich_vu_la,vien_thong,True
+q1117,Bấm nhầm quảng cáo bị trừ 10 nghìn,bi_tru_tien_dich_vu_la,vien_thong,True
+q1118,Chặn đăng ký dịch vụ giá trị gia tăng trên sim,bi_tru_tien_dich_vu_la,vien_thong,True
+q1119,Mỗi tuần bị trừ tiền từ đầu số lạ,bi_tru_tien_dich_vu_la,vien_thong,True
+q1120,Tiền khuyến mãi trong sim biến mất không rõ lý do,bi_tru_tien_dich_vu_la,vien_thong,True
+q1121,vua nap tien da bi tru mat,bi_tru_tien_dich_vu_la,vien_thong,False
+q1122,Khiếu nại bị trừ cước oan với tổng đài,bi_tru_tien_dich_vu_la,vien_thong,True
+q1123,Sim của con bị đăng ký dịch vụ game,bi_tru_tien_dich_vu_la,vien_thong,True
+q1124,Làm sao biết mình bị trừ tiền vì dịch vụ gì?,bi_tru_tien_dich_vu_la,vien_thong,True
+q1125,Hủy toàn bộ dịch vụ cộng thêm trên sim,bi_tru_tien_dich_vu_la,vien_thong,True
+q1126,Đơn hàng của tôi đang ở đâu rồi?,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1127,kiem tra tinh trang don hang,theo_doi_don_hang,thuong_mai_dien_tu,False
+q1128,Mã vận đơn tra cứu ở trang nào?,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1129,Đơn hàng báo đang giao nhưng chưa thấy shipper gọi,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1130,Làm sao biết khi nào hàng tới?,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1131,Đơn hàng mua hôm qua đã được gửi đi chưa?,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1132,Theo dõi đơn hàng quốc tế như thế nào?,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1133,Trạng thái đơn hàng không cập nhật mấy ngày nay,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1134,Xem lịch sử các đơn đã mua ở đâu?,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1135,Nhận thông báo khi đơn hàng thay đổi trạng thái,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1136,don hang dang o kho nao,theo_doi_don_hang,thuong_mai_dien_tu,False
+q1137,Có số điện thoại của người giao hàng không?,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1138,Đơn hàng gồm nhiều sản phẩm có giao cùng lúc không?,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1139,Tra cứu đơn hàng không cần đăng nhập được không?,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1140,Đơn của tôi đang chờ lấy hàng là sao?,theo_doi_don_hang,thuong_mai_dien_tu,True
+q1141,Tôi muốn hủy đơn hàng vừa đặt,huy_don_hang,thuong_mai_dien_tu,True
+q1142,huy don khi shop chua giao,huy_don_hang,thuong_mai_dien_tu,False
+q1143,Đơn đã giao cho đơn vị vận chuyển còn hủy được không?,huy_don_hang,thuong_mai_dien_tu,True
+q1144,Hủy đơn có bị trừ điểm uy tín không?,huy_don_hang,thuong_mai_dien_tu,True
+q1145,Nút hủy đơn không hiện ra,huy_don_hang,thuong_mai_dien_tu,True
+q1146,"Đặt nhầm màu, muốn hủy để đặt lại",huy_don_hang,thuong_mai_dien_tu,True
+q1147,Shop tự hủy đơn của tôi mà không báo,huy_don_hang,thuong_mai_dien_tu,True
+q1148,Hủy nhiều đơn hàng cùng lúc được không?,huy_don_hang,thuong_mai_dien_tu,True
+q1149,Lý do hủy đơn chọn thế nào?,huy_don_hang,thuong_mai_dien_tu,True
+q1150,Đơn đang xử lý có hủy được không?,huy_don_hang,thuong_mai_dien_tu,True
+q1151,dat trung don muon huy mot don,huy_don_hang,thuong_mai_dien_tu,False
+q1152,Hủy đơn hàng flash sale có được không?,huy_don_hang,thuong_mai_dien_tu,True
+q1153,Shop không xác nhận yêu cầu hủy đơn của tôi,huy_don_hang,thuong_mai_dien_tu,True
+q1154,Hủy đơn hàng quá nhiều lần có bị khóa tài khoản không?,huy_don_hang,thuong_mai_dien_tu,True
+q1155,Tôi đổi ý không muốn mua món hàng vừa đặt nữa,huy_don_hang,thuong_mai_dien_tu,True
+q1156,Chính sách đổi trả hàng trong bao nhiêu ngày?,doi_tra_hang,thuong_mai_dien_tu,True
+q1157,doi size giay khong vua,doi_tra_hang,thuong_mai_dien_tu,False
+q1158,Quần áo mặc không vừa có được đổi không?,doi_tra_hang,thuong_mai_dien_tu,True
+q1159,Yêu cầu trả hàng trên ứng dụng ở mục nào?,doi_tra_hang,thuong_mai_dien_tu,True
+q1160,Hàng đã bóc tem có đổi trả được không?,doi_tra_hang,thuong_mai_dien_tu,True
+q1161,Phí gửi trả hàng ai chịu?,doi_tra_hang,thuong_mai_dien_tu,True
+q1162,Đổi sang sản phẩm khác giá cao hơn được không?,doi_tra_hang,thuong_mai_dien_tu,True
+q1163,Shop từ chối yêu cầu trả hàng của tôi,doi_tra_hang,thuong_mai_dien_tu,True
+q1164,Đóng gói hàng trả lại như thế nào?,doi_tra_hang,thuong_mai_dien_tu,True
+q1165,Hàng sale có được đổi trả không?,doi_tra_hang,thuong_mai_dien_tu,True
+q1166,tra hang ma shop khong dong y,doi_tra_hang,thuong_mai_dien_tu,False
+q1167,Mang hàng ra bưu cục gửi trả được không?,doi_tra_hang,thuong_mai_dien_tu,True
+q1168,Đổi trả hàng điện tử cần giữ hộp không?,doi_tra_hang,thuong_mai_dien_tu,True
+q1169,"Mua nhầm sản phẩm, muốn trả lại",doi_tra_hang,thuong_mai_dien_tu,True
+q1170,Quá hạn đổi trả một ngày có được hỗ trợ không?,doi_tra_hang,thuong_mai_dien_tu,True
+q1171,Khi nào tôi nhận được tiền hoàn đơn hàng?,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1172,hoan tien ve vi hay ve the ngan hang,hoan_tien_don_hang,thuong_mai_dien_tu,False
+q1173,Trả hàng thành công nhưng chưa thấy tiền về,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1174,Hoàn tiền đơn hàng mất bao nhiêu ngày làm việc?,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1175,"Đơn bị hủy, tiền đã thanh toán có được hoàn không?",hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1176,Tiền hoàn đơn hàng về thẻ tín dụng bao lâu?,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1177,Shop đồng ý hoàn tiền nhưng hệ thống chưa cập nhật,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1178,Hoàn tiền có trừ phí vận chuyển không?,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1179,Kiểm tra trạng thái hoàn tiền ở đâu?,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1180,Tiền hoàn bị thiếu so với số đã trả,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1181,hoan tien don hang bi giao thieu,hoan_tien_don_hang,thuong_mai_dien_tu,False
+q1182,Tôi được hoàn bằng xu thay vì tiền mặt,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1183,Hoàn tiền về tài khoản ngân hàng đã đóng thì sao?,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1184,Yêu cầu hoàn tiền mà không cần trả hàng được không?,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1185,Quá 7 ngày chưa nhận được tiền hoàn đơn,hoan_tien_don_hang,thuong_mai_dien_tu,True
+q1186,Đơn hàng giao chậm hơn dự kiến,giao_hang_cham,thuong_mai_dien_tu,True
+q1187,don hang qua han giao ma chua toi,giao_hang_cham,thuong_mai_dien_tu,False
+q1188,Đặt hàng một tuần rồi vẫn chưa nhận được,giao_hang_cham,thuong_mai_dien_tu,True
+q1189,Shipper hẹn giao nhưng không đến,giao_hang_cham,thuong_mai_dien_tu,True
+q1190,Giao hàng mất bao lâu ra tỉnh?,giao_hang_cham,thuong_mai_dien_tu,True
+q1191,Đơn hàng bị kẹt ở kho phân loại,giao_hang_cham,thuong_mai_dien_tu,True
+q1192,Có giao hàng hỏa tốc trong ngày không?,giao_hang_cham,thuong_mai_dien_tu,True
+q1193,Tết có giao hàng không?,giao_hang_cham,thuong_mai_dien_tu,True
+q1194,Hàng giao trễ có được bồi thường không?,giao_hang_cham,thuong_mai_dien_tu,True
+q1195,Đơn hàng giao thất bại vì không liên lạc được,giao_hang_cham,thuong_mai_dien_tu,True
+q1196,giao hang that bai lan 2,giao_hang_cham,thuong_mai_dien_tu,False
+q1197,Shipper báo đã giao nhưng tôi không nhận được,giao_hang_cham,thuong_mai_dien_tu,True
+q1198,Giao lại đơn hàng vào ngày khác được không?,giao_hang_cham,thuong_mai_dien_tu,True
+q1199,Khu vực của tôi có hỗ trợ giao hàng không?,giao_hang_cham,thuong_mai_dien_tu,True
+q1200,Đơn hàng quốc tế giao về Việt Nam mất bao lâu?,giao_hang_cham,thuong_mai_dien_tu,True
+q1201,"Hàng nhận được bị vỡ, phải làm sao?",nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1202,giao sai mau so voi don dat,nhan_hang_bi_loi,thuong_mai_dien_tu,False
+q1203,Sản phẩm nhận được khác hình ảnh trên web,nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1204,"Hộp hàng bị móp méo, bên trong hỏng",nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1205,Thiếu một món trong đơn hàng,nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1206,Điện thoại mới mua online không lên nguồn,nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1207,Hàng hết hạn sử dụng khi giao đến,nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1208,Áo nhận được bị rách đường may,nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1209,Khiếu nại hàng lỗi cần quay video mở hộp không?,nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1210,Giao nhầm sản phẩm của người khác,nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1211,nhan hang bi chay nuoc,nhan_hang_bi_loi,thuong_mai_dien_tu,False
+q1212,"Sản phẩm có mùi lạ, nghi hàng kém chất lượng",nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1213,Đồ điện tử dùng được hai ngày thì hỏng,nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1214,Shop gửi thiếu phụ kiện đi kèm,nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1215,Mỹ phẩm bị bể nắp khi nhận,nhan_hang_bi_loi,thuong_mai_dien_tu,True
+q1216,Có thanh toán khi nhận hàng được không?,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1217,cod co duoc kiem hang truoc khi tra tien khong,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,False
+q1218,Đơn trên 5 triệu có được trả tiền mặt khi nhận không?,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1219,Tại sao không chọn được phương thức thanh toán khi nhận hàng?,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1220,Trả tiền cho shipper bằng chuyển khoản được không?,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1221,Thanh toán khi nhận hàng có mất thêm phí không?,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1222,"Không có nhà, nhờ người khác nhận và trả tiền được không?",thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1223,Shipper không có tiền thối thì sao?,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1224,Đơn COD bị từ chối nhận nhiều lần,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1225,Chọn trả tiền mặt rồi muốn đổi sang trả trước,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1226,thanh toan khi nhan hang o vung sau,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,False
+q1227,Nhận hàng rồi mới trả tiền có an toàn không?,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1228,Shipper thu tiền nhiều hơn số tiền trên đơn,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1229,Hàng giá trị cao có giới hạn COD không?,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1230,Mua hàng quốc tế có thanh toán khi nhận không?,thanh_toan_khi_nhan_hang,thuong_mai_dien_tu,True
+q1231,Mã giảm giá lấy ở đâu?,ma_giam_gia,thuong_mai_dien_tu,True
+q1232,ma freeship khong ap dung duoc,ma_giam_gia,thuong_mai_dien_tu,False
+q1233,Nhập mã giảm giá báo không hợp lệ,ma_giam_gia,thuong_mai_dien_tu,True
+q1234,Mỗi đơn được dùng mấy mã giảm giá?,ma_giam_gia,thuong_mai_dien_tu,True
+q1235,Mã giảm giá hết hạn có gia hạn được không?,ma_giam_gia,thuong_mai_dien_tu,True
+q1236,Voucher của shop và của sàn dùng chung được không?,ma_giam_gia,thuong_mai_dien_tu,True
+q1237,Tại sao tôi không thấy mã giảm giá cho khách mới?,ma_giam_gia,thuong_mai_dien_tu,True
+q1238,Mã giảm 50% chỉ áp dụng cho đơn từ bao nhiêu?,ma_giam_gia,thuong_mai_dien_tu,True
+q1239,Săn mã giảm giá vào khung giờ nào?,ma_giam_gia,thuong_mai_dien_tu,True
+q1240,Đã dùng mã nhưng giá không giảm,ma_giam_gia,thuong_mai_dien_tu,True
+q1241,luu ma giam gia de dung sau,ma_giam_gia,thuong_mai_dien_tu,False
+q1242,Mã giảm giá sinh nhật nhận ở đâu?,ma_giam_gia,thuong_mai_dien_tu,True
+q1243,Đổi xu lấy voucher như thế nào?,ma_giam_gia,thuong_mai_dien_tu,True
+q1244,Mã giảm giá có dùng cho hàng đang sale không?,ma_giam_gia,thuong_mai_dien_tu,True
+q1245,"Người khác cho mã giảm giá, tôi dùng được không?",ma_giam_gia,thuong_mai_dien_tu,True
+q1246,Đặt hàng rồi có đổi địa chỉ nhận được không?,doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1247,sua dia chi giao hang sau khi dat,doi_dia_chi_giao_hang,thuong_mai_dien_tu,False
+q1248,Tôi ghi sai số nhà trong đơn hàng,doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1249,Đổi người nhận hàng sang tên khác,doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1250,Thêm địa chỉ mặc định mới trong tài khoản,doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1251,"Chuyển nhà rồi, đơn đang giao về địa chỉ cũ",doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1252,Đổi số điện thoại nhận hàng trong đơn,doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1253,Giao đến công ty thay vì nhà được không?,doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1254,Địa chỉ của tôi không có trong danh sách chọn,doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1255,Nhắn shipper đổi địa chỉ có được không?,doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1256,doi dia chi khi don dang van chuyen,doi_dia_chi_giao_hang,thuong_mai_dien_tu,False
+q1257,"Đặt hàng giao cho mẹ ở quê, nhập địa chỉ thế nào?",doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1258,Lưu nhiều địa chỉ giao hàng khác nhau,doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1259,Không sửa được địa chỉ vì đơn đã đóng gói,doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1260,Ghim vị trí trên bản đồ để giao chính xác hơn,doi_dia_chi_giao_hang,thuong_mai_dien_tu,True
+q1261,Phí vận chuyển được tính như thế nào?,phi_van_chuyen,thuong_mai_dien_tu,True
+q1262,don bao nhieu thi duoc mien phi ship,phi_van_chuyen,thuong_mai_dien_tu,False
+q1263,Tại sao phí ship ra tỉnh cao vậy?,phi_van_chuyen,thuong_mai_dien_tu,True
+q1264,Mua nhiều sản phẩm của cùng shop có tính phí ship một lần không?,phi_van_chuyen,thuong_mai_dien_tu,True
+q1265,Phí giao hàng hỏa tốc là bao nhiêu?,phi_van_chuyen,thuong_mai_dien_tu,True
+q1266,Hàng cồng kềnh có tính thêm phí không?,phi_van_chuyen,thuong_mai_dien_tu,True
+q1267,Phí ship hiển thị khác nhau giữa các shop,phi_van_chuyen,thuong_mai_dien_tu,True
+q1268,"Ship hàng ra đảo có được không, phí bao nhiêu?",phi_van_chuyen,thuong_mai_dien_tu,True
+q1269,Gói freeship extra có đáng đăng ký không?,phi_van_chuyen,thuong_mai_dien_tu,True
+q1270,Shipper đòi thêm tiền phí giao hàng,phi_van_chuyen,thuong_mai_dien_tu,True
+q1271,phi ship hang quoc te,phi_van_chuyen,thuong_mai_dien_tu,False
+q1272,Phí ship tính theo cân nặng hay kích thước?,phi_van_chuyen,thuong_mai_dien_tu,True
+q1273,Chọn đơn vị vận chuyển rẻ hơn được không?,phi_van_chuyen,thuong_mai_dien_tu,True
+q1274,Đơn hàng nhỏ có bị tính phí giao hàng tối thiểu không?,phi_van_chuyen,thuong_mai_dien_tu,True
+q1275,Phí ship ngày lễ có tăng không?,phi_van_chuyen,thuong_mai_dien_tu,True
+q1276,Tài khoản mua hàng của tôi bị khóa,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1277,tai khoan mua sam bi khoa vi sao,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,False
+q1278,Không đăng nhập được vào tài khoản sàn thương mại,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1279,Mở khóa tài khoản bị khóa do nghi gian lận,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1280,Tài khoản bị hạn chế chức năng đặt hàng,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1281,Quên mật khẩu tài khoản mua sắm và không nhận được mã,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1282,Tài khoản bị người khác đăng nhập và đặt hàng,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1283,Khiếu nại tài khoản mua sắm bị khóa oan ở đâu?,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1284,Bao lâu thì tài khoản sàn bị khóa được mở lại?,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1285,Đổi số điện thoại đăng ký tài khoản mua sắm,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1286,tai khoan bi khoa con tien trong vi,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,False
+q1287,Xóa tài khoản mua sắm vĩnh viễn như thế nào?,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1288,Tài khoản bị khóa vì hủy đơn nhiều,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1289,Liên kết tài khoản mua sắm với Google bị lỗi,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1290,Xác minh danh tính để mở khóa tài khoản sàn,tai_khoan_bi_khoa_san,thuong_mai_dien_tu,True
+q1291,Đánh giá sản phẩm sau khi nhận hàng ở đâu?,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1292,sua danh gia da gui,danh_gia_san_pham,thuong_mai_dien_tu,False
+q1293,Đánh giá có kèm hình ảnh được thêm xu không?,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1294,Tại sao đánh giá của tôi bị ẩn?,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1295,Hết hạn đánh giá đơn hàng là bao lâu?,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1296,Shop nhắn xin tôi sửa đánh giá xấu,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1297,Báo cáo đánh giá giả mạo trên trang sản phẩm,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1298,Xóa đánh giá đã đăng được không?,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1299,Đánh giá ẩn danh như thế nào?,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1300,Đánh giá một sao có ảnh hưởng gì đến shop không?,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1301,danh gia san pham kem video,danh_gia_san_pham,thuong_mai_dien_tu,False
+q1302,Không thấy nút đánh giá cho đơn đã nhận,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1303,Shop trả lời đánh giá của tôi không đúng sự thật,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1304,Đánh giá cho từng sản phẩm trong đơn nhiều món,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1305,Bị trừ điểm vì đánh giá không phù hợp,danh_gia_san_pham,thuong_mai_dien_tu,True
+q1306,Mua điện thoại trả góp trên sàn như thế nào?,tra_gop,thuong_mai_dien_tu,True
+q1307,tra gop 0% lai suat co that khong,tra_gop,thuong_mai_dien_tu,False
+q1308,Mua hàng trả góp cần giấy tờ gì?,tra_gop,thuong_mai_dien_tu,True
+q1309,Trả góp không cần thẻ tín dụng được không?,tra_gop,thuong_mai_dien_tu,True
+q1310,Kỳ hạn trả góp tối đa bao nhiêu tháng?,tra_gop,thuong_mai_dien_tu,True
+q1311,Phí chuyển đổi trả góp là bao nhiêu?,tra_gop,thuong_mai_dien_tu,True
+q1312,Đơn hàng bao nhiêu tiền thì được trả góp?,tra_gop,thuong_mai_dien_tu,True
+q1313,Mua laptop trả góp qua ví trả sau,tra_gop,thuong_mai_dien_tu,True
+q1314,Bị từ chối trả góp vì lý do gì?,tra_gop,thuong_mai_dien_tu,True
+q1315,Trả góp có cần trả trước bao nhiêu phần trăm?,tra_gop,thuong_mai_dien_tu,True
+q1316,tra gop tre han co bi phat khong,tra_gop,thuong_mai_dien_tu,False
+q1317,Hủy đơn trả góp thì khoản vay xử lý ra sao?,tra_gop,thuong_mai_dien_tu,True
+q1318,Sinh viên có mua trả góp được không?,tra_gop,thuong_mai_dien_tu,True
+q1319,Tất toán khoản trả góp sớm được không?,tra_gop,thuong_mai_dien_tu,True
+q1320,Kiểm tra số tiền trả góp hàng tháng,tra_gop,thuong_mai_dien_tu,True
+q1321,"Nghi ngờ mua phải hàng giả, phải làm sao?",hang_gia,thuong_mai_dien_tu,True
+q1322,kiem tra hang chinh hang hay khong,hang_gia,thuong_mai_dien_tu,False
+q1323,Shop bán hàng nhái nhưng quảng cáo chính hãng,hang_gia,thuong_mai_dien_tu,True
+q1324,Báo cáo shop bán hàng giả ở đâu?,hang_gia,thuong_mai_dien_tu,True
+q1325,Mỹ phẩm nhận được không có tem chống giả,hang_gia,thuong_mai_dien_tu,True
+q1326,Hàng giả có được hoàn tiền gấp đôi không?,hang_gia,thuong_mai_dien_tu,True
+q1327,Làm sao phân biệt shop chính hãng với shop thường?,hang_gia,thuong_mai_dien_tu,True
+q1328,Tôi mua đồng hồ nghi là hàng fake,hang_gia,thuong_mai_dien_tu,True
+q1329,Mã vạch sản phẩm không quét ra thông tin,hang_gia,thuong_mai_dien_tu,True
+q1330,Sàn xử lý shop bán hàng giả như thế nào?,hang_gia,thuong_mai_dien_tu,True
+q1331,giay mua ve bi bong keo nghi hang dom,hang_gia,thuong_mai_dien_tu,False
+q1332,Cần bằng chứng gì để khiếu nại hàng giả?,hang_gia,thuong_mai_dien_tu,True
+q1333,Thực phẩm chức năng không rõ nguồn gốc,hang_gia,thuong_mai_dien_tu,True
+q1334,Hàng xách tay có phải hàng thật không?,hang_gia,thuong_mai_dien_tu,True
+q1335,Shop chặn liên lạc sau khi tôi báo hàng giả,hang_gia,thuong_mai_dien_tu,True
+q1336,Muốn mở shop bán hàng trên sàn thì làm thế nào?,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1337,dang ky ban hang tren san can giay phep kinh doanh khong,dang_ky_ban_hang,thuong_mai_dien_tu,False
+q1338,Phí mở gian hàng là bao nhiêu?,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1339,Người bán phải đóng những khoản phí gì cho sàn?,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1340,Cá nhân có bán hàng online được không?,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1341,Đăng sản phẩm đầu tiên như thế nào?,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1342,Shop mới làm sao để có nhiều đơn?,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1343,Rút tiền bán hàng về tài khoản ngân hàng,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1344,Đăng ký trở thành shop chính hãng cần gì?,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1345,Bán hàng trên sàn có phải đóng thuế không?,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1346,mo shop ban do an,dang_ky_ban_hang,thuong_mai_dien_tu,False
+q1347,Sản phẩm nào bị cấm bán trên sàn?,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1348,Gian hàng bị đình chỉ vì vi phạm chính sách,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1349,Kết nối đơn vị vận chuyển cho shop,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1350,Học cách bán hàng trên sàn ở đâu?,dang_ky_ban_hang,thuong_mai_dien_tu,True
+q1351,Làm căn cước cần mang theo giấy tờ gì?,lam_can_cuoc,dich_vu_cong,True
+q1352,lam can cuoc cho tre em duoi 14 tuoi,lam_can_cuoc,dich_vu_cong,False
+q1353,Căn cước bị mất thì làm lại ở đâu?,lam_can_cuoc,dich_vu_cong,True
+q1354,Làm căn cước mất bao lâu thì nhận?,lam_can_cuoc,dich_vu_cong,True
+q1355,Có làm căn cước ở nơi tạm trú được không?,lam_can_cuoc,dich_vu_cong,True
+q1356,Đổi căn cước khi đủ 25 tuổi có bắt buộc không?,lam_can_cuoc,dich_vu_cong,True
+q1357,Đăng ký làm căn cước online trên cổng dịch vụ công,lam_can_cuoc,dich_vu_cong,True
+q1358,Phí cấp đổi căn cước là bao nhiêu?,lam_can_cuoc,dich_vu_cong,True
+q1359,Căn cước sai thông tin ngày sinh thì sửa thế nào?,lam_can_cuoc,dich_vu_cong,True
+q1360,Nhận căn cước qua bưu điện được không?,lam_can_cuoc,dich_vu_cong,True
+q1361,can cuoc het han co dung duoc khong,lam_can_cuoc,dich_vu_cong,False
+q1362,Người già không đi lại được có được làm căn cước tại nhà không?,lam_can_cuoc,dich_vu_cong,True
+q1363,Chứng minh nhân dân cũ còn dùng được không?,lam_can_cuoc,dich_vu_cong,True
+q1364,Kiểm tra tiến độ làm căn cước ở đâu?,lam_can_cuoc,dich_vu_cong,True
+q1365,Làm lại căn cước vì bị mờ ảnh,lam_can_cuoc,dich_vu_cong,True
+q1366,Làm giấy khai sinh cho con cần những gì?,dang_ky_khai_sinh,dich_vu_cong,True
+q1367,dang ky khai sinh online,dang_ky_khai_sinh,dich_vu_cong,False
+q1368,Quá hạn đăng ký khai sinh có bị phạt không?,dang_ky_khai_sinh,dich_vu_cong,True
+q1369,Con sinh ở nước ngoài thì đăng ký khai sinh ở đâu?,dang_ky_khai_sinh,dich_vu_cong,True
+q1370,Chưa đăng ký kết hôn có làm khai sinh cho con được không?,dang_ky_khai_sinh,dich_vu_cong,True
+q1371,Đăng ký khai sinh ở nơi tạm trú được không?,dang_ky_khai_sinh,dich_vu_cong,True
+q1372,Bản sao giấy khai sinh xin ở đâu?,dang_ky_khai_sinh,dich_vu_cong,True
+q1373,"Giấy khai sinh ghi sai tên, muốn sửa lại",dang_ky_khai_sinh,dich_vu_cong,True
+q1374,Làm khai sinh có được cấp mã định danh luôn không?,dang_ky_khai_sinh,dich_vu_cong,True
+q1375,Ông bà đi làm khai sinh cho cháu được không?,dang_ky_khai_sinh,dich_vu_cong,True
+q1376,mat giay khai sinh ban goc,dang_ky_khai_sinh,dich_vu_cong,False
+q1377,Thời hạn đăng ký khai sinh sau khi sinh là bao lâu?,dang_ky_khai_sinh,dich_vu_cong,True
+q1378,"Làm liên thông khai sinh, thường trú và thẻ bảo hiểm cho trẻ",dang_ky_khai_sinh,dich_vu_cong,True
+q1379,Đặt tên con có ký tự đặc biệt có được không?,dang_ky_khai_sinh,dich_vu_cong,True
+q1380,Mẹ đơn thân làm giấy khai sinh cho con,dang_ky_khai_sinh,dich_vu_cong,True
+q1381,Thuê trọ thì đăng ký tạm trú ở đâu?,dang_ky_tam_tru,dich_vu_cong,True
+q1382,dang ky tam tru online tren vneid,dang_ky_tam_tru,dich_vu_cong,False
+q1383,Không đăng ký tạm trú có bị phạt không?,dang_ky_tam_tru,dich_vu_cong,True
+q1384,Chủ trọ có phải đăng ký tạm trú cho người thuê không?,dang_ky_tam_tru,dich_vu_cong,True
+q1385,Hồ sơ đăng ký tạm trú gồm những gì?,dang_ky_tam_tru,dich_vu_cong,True
+q1386,Tạm trú có thời hạn bao lâu?,dang_ky_tam_tru,dich_vu_cong,True
+q1387,Gia hạn tạm trú như thế nào?,dang_ky_tam_tru,dich_vu_cong,True
+q1388,Sinh viên ở ký túc xá có cần đăng ký tạm trú không?,dang_ky_tam_tru,dich_vu_cong,True
+q1389,Xác nhận thông tin cư trú xin ở đâu?,dang_ky_tam_tru,dich_vu_cong,True
+q1390,Chuyển chỗ trọ thì phải đăng ký lại tạm trú không?,dang_ky_tam_tru,dich_vu_cong,True
+q1391,khai bao luu tru cho khach o nho,dang_ky_tam_tru,dich_vu_cong,False
+q1392,Đăng ký tạm trú mất mấy ngày?,dang_ky_tam_tru,dich_vu_cong,True
+q1393,Xóa đăng ký tạm trú khi chuyển đi,dang_ky_tam_tru,dich_vu_cong,True
+q1394,Người nước ngoài ở nhà tôi cần khai báo tạm trú không?,dang_ky_tam_tru,dich_vu_cong,True
+q1395,Không có hợp đồng thuê nhà có đăng ký tạm trú được không?,dang_ky_tam_tru,dich_vu_cong,True
+q1396,Làm hộ chiếu lần đầu cần những gì?,lam_ho_chieu,dich_vu_cong,True
+q1397,lam passport online,lam_ho_chieu,dich_vu_cong,False
+q1398,Làm hộ chiếu mất bao lâu?,lam_ho_chieu,dich_vu_cong,True
+q1399,Lệ phí cấp hộ chiếu là bao nhiêu?,lam_ho_chieu,dich_vu_cong,True
+q1400,Hộ chiếu hết hạn thì gia hạn thế nào?,lam_ho_chieu,dich_vu_cong,True
+q1401,Làm hộ chiếu cho trẻ em,lam_ho_chieu,dich_vu_cong,True
+q1402,Hộ chiếu bị mất ở nước ngoài,lam_ho_chieu,dich_vu_cong,True
+q1403,Nhận hộ chiếu qua bưu điện được không?,lam_ho_chieu,dich_vu_cong,True
+q1404,Làm hộ chiếu ở tỉnh khác nơi thường trú được không?,lam_ho_chieu,dich_vu_cong,True
+q1405,Hộ chiếu gắn chip khác gì hộ chiếu cũ?,lam_ho_chieu,dich_vu_cong,True
+q1406,ho chieu con han 6 thang co di nuoc ngoai duoc khong,lam_ho_chieu,dich_vu_cong,False
+q1407,Kiểm tra tình trạng hồ sơ hộ chiếu,lam_ho_chieu,dich_vu_cong,True
+q1408,Đổi hộ chiếu vì sai thông tin,lam_ho_chieu,dich_vu_cong,True
+q1409,Làm hộ chiếu gấp trong 3 ngày được không?,lam_ho_chieu,dich_vu_cong,True
+q1410,Chụp ảnh làm hộ chiếu có yêu cầu gì?,lam_ho_chieu,dich_vu_cong,True
+q1411,Đổi bằng lái xe ô tô sắp hết hạn,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1412,doi gplx online,doi_giay_phep_lai_xe,dich_vu_cong,False
+q1413,Bằng lái xe máy cũ bằng giấy có phải đổi không?,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1414,Mất bằng lái xe thì làm lại thế nào?,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1415,Đổi bằng lái quá hạn có phải thi lại không?,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1416,Hồ sơ đổi giấy phép lái xe gồm những gì?,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1417,Phí đổi bằng lái là bao nhiêu?,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1418,Đổi bằng lái xe ở tỉnh khác được không?,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1419,Đổi giấy phép lái xe quốc tế ở đâu?,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1420,Khám sức khỏe để đổi bằng lái ở đâu?,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1421,giay phep lai xe bi rach co doi duoc khong,doi_giay_phep_lai_xe,dich_vu_cong,False
+q1422,Bằng lái nước ngoài có đổi sang bằng Việt Nam được không?,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1423,Bao lâu nhận được bằng lái sau khi nộp hồ sơ đổi?,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1424,Đổi bằng lái vì sai thông tin cá nhân,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1425,Tích hợp bằng lái vào ứng dụng định danh điện tử,doi_giay_phep_lai_xe,dich_vu_cong,True
+q1426,Đăng ký kết hôn cần những giấy tờ gì?,dang_ky_ket_hon,dich_vu_cong,True
+q1427,dang ky ket hon voi nguoi nuoc ngoai,dang_ky_ket_hon,dich_vu_cong,False
+q1428,"Đăng ký kết hôn ở đâu, nơi chồng hay nơi vợ?",dang_ky_ket_hon,dich_vu_cong,True
+q1429,Xin giấy xác nhận tình trạng hôn nhân,dang_ky_ket_hon,dich_vu_cong,True
+q1430,Đăng ký kết hôn có mất phí không?,dang_ky_ket_hon,dich_vu_cong,True
+q1431,Hai người khác tỉnh đăng ký kết hôn thế nào?,dang_ky_ket_hon,dich_vu_cong,True
+q1432,Đăng ký kết hôn online được không?,dang_ky_ket_hon,dich_vu_cong,True
+q1433,"Giấy đăng ký kết hôn bị mất, xin bản sao",dang_ky_ket_hon,dich_vu_cong,True
+q1434,Bao lâu sau khi nộp hồ sơ thì nhận giấy kết hôn?,dang_ky_ket_hon,dich_vu_cong,True
+q1435,Đã ly hôn muốn đăng ký kết hôn lại,dang_ky_ket_hon,dich_vu_cong,True
+q1436,dang ky ket hon khi dang o nuoc ngoai,dang_ky_ket_hon,dich_vu_cong,False
+q1437,Có cần cả hai người có mặt khi đăng ký kết hôn không?,dang_ky_ket_hon,dich_vu_cong,True
+q1438,Độ tuổi đăng ký kết hôn là bao nhiêu?,dang_ky_ket_hon,dich_vu_cong,True
+q1439,Ghi chú kết hôn đã đăng ký ở nước ngoài,dang_ky_ket_hon,dich_vu_cong,True
+q1440,Sửa thông tin sai trong giấy chứng nhận kết hôn,dang_ky_ket_hon,dich_vu_cong,True
+q1441,Công chứng bản sao căn cước ở đâu?,cong_chung_chung_thuc,dich_vu_cong,True
+q1442,chung thuc ban sao mat phi bao nhieu,cong_chung_chung_thuc,dich_vu_cong,False
+q1443,Phường có chứng thực bản sao bằng tốt nghiệp không?,cong_chung_chung_thuc,dich_vu_cong,True
+q1444,Công chứng hợp đồng mua bán nhà cần gì?,cong_chung_chung_thuc,dich_vu_cong,True
+q1445,Chứng thực chữ ký trên giấy ủy quyền,cong_chung_chung_thuc,dich_vu_cong,True
+q1446,Bản sao công chứng có giá trị trong bao lâu?,cong_chung_chung_thuc,dich_vu_cong,True
+q1447,Văn phòng công chứng thứ bảy có làm không?,cong_chung_chung_thuc,dich_vu_cong,True
+q1448,Chứng thực bản sao điện tử trên cổng dịch vụ công,cong_chung_chung_thuc,dich_vu_cong,True
+q1449,Dịch thuật công chứng giấy tờ tiếng Anh,cong_chung_chung_thuc,dich_vu_cong,True
+q1450,Mang bản gốc nào khi đi công chứng?,cong_chung_chung_thuc,dich_vu_cong,True
+q1451,cong chung tai nha duoc khong,cong_chung_chung_thuc,dich_vu_cong,False
+q1452,Văn phòng công chứng và ủy ban phường khác nhau thế nào?,cong_chung_chung_thuc,dich_vu_cong,True
+q1453,Công chứng hợp đồng thuê nhà có bắt buộc không?,cong_chung_chung_thuc,dich_vu_cong,True
+q1454,Chứng thực bản sao từ bản sao được không?,cong_chung_chung_thuc,dich_vu_cong,True
+q1455,Công chứng di chúc cần những gì?,cong_chung_chung_thuc,dich_vu_cong,True
+q1456,Quyết toán thuế thu nhập cá nhân như thế nào?,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1457,quyet toan thue tncn online,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,False
+q1458,Hạn chót quyết toán thuế TNCN là khi nào?,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1459,Làm hai công ty có phải tự quyết toán thuế không?,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1460,Đăng ký người phụ thuộc để giảm trừ gia cảnh,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1461,Hoàn thuế thu nhập cá nhân mất bao lâu?,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1462,Tra cứu mã số thuế cá nhân ở đâu?,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1463,Thu nhập dưới 11 triệu có phải đóng thuế không?,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1464,Làm freelancer nhận tiền nước ngoài có phải nộp thuế không?,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1465,Nộp thuế thu nhập cá nhân qua app ngân hàng,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1466,dang ky ma so thue ca nhan,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,False
+q1467,Quyết toán thuế bị nộp chậm có bị phạt không?,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1468,Ủy quyền cho công ty quyết toán thuế thay,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1469,Thuế cho thuê nhà kê khai như thế nào?,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1470,Hồ sơ hoàn thuế bị trả về thì làm sao?,nop_thue_thu_nhap_ca_nhan,dich_vu_cong,True
+q1471,Đăng ký hộ kinh doanh cá thể cần giấy tờ gì?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1472,mo quan an co can giay phep kinh doanh khong,dang_ky_ho_kinh_doanh,dich_vu_cong,False
+q1473,Đăng ký hộ kinh doanh online được không?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1474,Phí đăng ký hộ kinh doanh là bao nhiêu?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1475,Hộ kinh doanh phải nộp những loại thuế nào?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1476,Thay đổi địa chỉ kinh doanh có phải làm lại giấy phép không?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1477,Tạm ngừng kinh doanh thì báo với ai?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1478,Bán hàng tại nhà có phải đăng ký hộ kinh doanh không?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1479,Chuyển hộ kinh doanh lên công ty như thế nào?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1480,Đăng ký hộ kinh doanh mất bao nhiêu ngày?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1481,giay phep kinh doanh ho ca the bi mat,dang_ky_ho_kinh_doanh,dich_vu_cong,False
+q1482,Một người được đăng ký mấy hộ kinh doanh?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1483,Đặt tên hộ kinh doanh có quy định gì không?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1484,Giải thể hộ kinh doanh cần thủ tục gì?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1485,Mở tiệm cắt tóc nhỏ có cần đăng ký không?,dang_ky_ho_kinh_doanh,dich_vu_cong,True
+q1486,Tra cứu phạt nguội xe máy ở đâu?,tra_cuu_phat_nguoi,dich_vu_cong,True
+q1487,xe bi phat nguoi thi nop phat the nao,tra_cuu_phat_nguoi,dich_vu_cong,False
+q1488,Nhận thông báo vi phạm giao thông qua camera,tra_cuu_phat_nguoi,dich_vu_cong,True
+q1489,Nộp phạt vi phạm giao thông online được không?,tra_cuu_phat_nguoi,dich_vu_cong,True
+q1490,"Xe đã bán nhưng người mua vi phạm, tôi có bị phạt không?",tra_cuu_phat_nguoi,dich_vu_cong,True
+q1491,Không nộp phạt nguội có bị giữ xe khi đăng kiểm không?,tra_cuu_phat_nguoi,dich_vu_cong,True
+q1492,Tra cứu vi phạm bằng biển số xe,tra_cuu_phat_nguoi,dich_vu_cong,True
+q1493,Thời hạn nộp phạt nguội là bao lâu?,tra_cuu_phat_nguoi,dich_vu_cong,True
+q1494,Lỗi vượt đèn đỏ bị phạt bao nhiêu?,tra_cuu_phat_nguoi,dich_vu_cong,True
+q1495,Khiếu nại phạt nguội sai biển số,tra_cuu_phat_nguoi,dich_vu_cong,True
+q1496,phat nguoi o to tra cuu tren app,tra_cuu_phat_nguoi,dich_vu_cong,False
+q1497,Nộp phạt nguội ở tỉnh khác được không?,tra_cuu_phat_nguoi,dich_vu_cong,True
+q1498,Bị phạt nguội nhưng không nhận được thông báo,tra_cuu_phat_nguoi,dich_vu_cong,True
+q1499,Phạt nguội có trừ điểm bằng lái không?,tra_cuu_phat_nguoi,dich_vu_cong,True
+q1500,"Cha mẹ đứng tên xe, con đi vi phạm thì ai nộp phạt?",tra_cuu_phat_nguoi,dich_vu_cong,True
+q1501,Mua xe máy mới đăng ký biển số ở đâu?,dang_ky_xe,dich_vu_cong,True
+q1502,dang ky xe online,dang_ky_xe,dich_vu_cong,False
+q1503,Làm thủ tục sang tên xe máy cũ,dang_ky_xe,dich_vu_cong,True
+q1504,Phí trước bạ xe máy là bao nhiêu?,dang_ky_xe,dich_vu_cong,True
+q1505,Mất giấy đăng ký xe thì làm lại thế nào?,dang_ky_xe,dich_vu_cong,True
+q1506,Đăng ký xe ở nơi tạm trú được không?,dang_ky_xe,dich_vu_cong,True
+q1507,Bấm biển số định danh là gì?,dang_ky_xe,dich_vu_cong,True
+q1508,Mua xe cũ không có giấy tờ có đăng ký được không?,dang_ky_xe,dich_vu_cong,True
+q1509,Chuyển biển số xe khi đổi tỉnh,dang_ky_xe,dich_vu_cong,True
+q1510,Thu hồi đăng ký xe khi bán xe,dang_ky_xe,dich_vu_cong,True
+q1511,sang ten xe o to can gi,dang_ky_xe,dich_vu_cong,False
+q1512,Đăng ký xe mất bao lâu có biển?,dang_ky_xe,dich_vu_cong,True
+q1513,Giấy hẹn đăng ký xe có thay giấy tờ xe được không?,dang_ky_xe,dich_vu_cong,True
+q1514,Đổi màu sơn xe có phải đăng ký lại không?,dang_ky_xe,dich_vu_cong,True
+q1515,Xe đứng tên người đã mất thì sang tên thế nào?,dang_ky_xe,dich_vu_cong,True
+q1516,Rút bảo hiểm xã hội một lần cần những gì?,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1517,rut bhxh mot lan online,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,False
+q1518,Nghỉ việc bao lâu thì được rút bảo hiểm một lần?,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1519,Rút bảo hiểm xã hội một lần được bao nhiêu tiền?,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1520,Có nên rút bảo hiểm xã hội một lần không?,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1521,Hồ sơ rút BHXH một lần nộp ở đâu?,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1522,Rút bảo hiểm một lần mất bao lâu nhận tiền?,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1523,Đóng bảo hiểm được 5 năm có rút một lần được không?,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1524,Rút BHXH một lần có ảnh hưởng đến lương hưu không?,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1525,Nhận tiền bảo hiểm xã hội một lần qua tài khoản ngân hàng,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1526,rut bao hiem khi ra nuoc ngoai dinh cu,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,False
+q1527,Sổ bảo hiểm chưa chốt có rút một lần được không?,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1528,Ủy quyền cho người khác rút BHXH một lần,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1529,Đóng bảo hiểm ở nhiều công ty có gộp lại để rút không?,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1530,Tính số tiền BHXH một lần dự kiến,bao_hiem_xa_hoi_mot_lan,dich_vu_cong,True
+q1531,Nghỉ việc thì làm hồ sơ trợ cấp thất nghiệp ở đâu?,tro_cap_that_nghiep,dich_vu_cong,True
+q1532,tro cap that nghiep duoc bao nhieu thang,tro_cap_that_nghiep,dich_vu_cong,False
+q1533,Nộp hồ sơ thất nghiệp trong bao lâu sau khi nghỉ việc?,tro_cap_that_nghiep,dich_vu_cong,True
+q1534,Bị công ty sa thải có được nhận trợ cấp thất nghiệp không?,tro_cap_that_nghiep,dich_vu_cong,True
+q1535,Đang hưởng thất nghiệp mà tìm được việc mới thì sao?,tro_cap_that_nghiep,dich_vu_cong,True
+q1536,Mức hưởng trợ cấp thất nghiệp tính thế nào?,tro_cap_that_nghiep,dich_vu_cong,True
+q1537,Đăng ký thất nghiệp online được không?,tro_cap_that_nghiep,dich_vu_cong,True
+q1538,Hàng tháng phải đi thông báo tìm việc à?,tro_cap_that_nghiep,dich_vu_cong,True
+q1539,Tự nghỉ việc có được trợ cấp thất nghiệp không?,tro_cap_that_nghiep,dich_vu_cong,True
+q1540,Hồ sơ hưởng trợ cấp thất nghiệp gồm những gì?,tro_cap_that_nghiep,dich_vu_cong,True
+q1541,nhan tro cap that nghiep qua the atm,tro_cap_that_nghiep,dich_vu_cong,False
+q1542,Chuyển nơi hưởng trợ cấp thất nghiệp sang tỉnh khác,tro_cap_that_nghiep,dich_vu_cong,True
+q1543,Không đến nhận quyết định hưởng thất nghiệp đúng hẹn,tro_cap_that_nghiep,dich_vu_cong,True
+q1544,Học nghề miễn phí khi đang hưởng thất nghiệp,tro_cap_that_nghiep,dich_vu_cong,True
+q1545,Đóng bảo hiểm thất nghiệp bao lâu mới được hưởng?,tro_cap_that_nghiep,dich_vu_cong,True
+q1546,Xin lý lịch tư pháp để đi làm cần gì?,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1547,lam ly lich tu phap online,xin_phieu_ly_lich_tu_phap,dich_vu_cong,False
+q1548,Lý lịch tư pháp số 1 và số 2 khác nhau thế nào?,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1549,Xin phiếu lý lịch tư pháp mất bao lâu?,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1550,Phí cấp lý lịch tư pháp là bao nhiêu?,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1551,Làm lý lịch tư pháp ở nơi tạm trú được không?,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1552,Lý lịch tư pháp để xin visa đi Nhật,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1553,Ủy quyền xin lý lịch tư pháp cho người khác,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1554,Lý lịch tư pháp có thời hạn bao lâu?,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1555,Nhận phiếu lý lịch tư pháp qua bưu điện,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1556,ly lich tu phap cho nguoi nuoc ngoai,xin_phieu_ly_lich_tu_phap,dich_vu_cong,False
+q1557,Đã xóa án tích thì lý lịch tư pháp ghi gì?,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1558,Xin lý lịch tư pháp trên ứng dụng định danh,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1559,Cần dịch thuật lý lịch tư pháp không?,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1560,Nộp hồ sơ lý lịch tư pháp ở sở tư pháp nào?,xin_phieu_ly_lich_tu_phap,dich_vu_cong,True
+q1561,Đăng ký tài khoản cổng dịch vụ công quốc gia như thế nào?,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1562,quen mat khau dich vu cong,dich_vu_cong_truc_tuyen,dich_vu_cong,False
+q1563,Đăng nhập dịch vụ công bằng tài khoản định danh điện tử,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1564,Nộp hồ sơ trên dịch vụ công xong thì theo dõi ở đâu?,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1565,Thanh toán lệ phí trên cổng dịch vụ công,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1566,Kích hoạt tài khoản định danh mức 2,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1567,Dịch vụ công báo lỗi khi tải giấy tờ lên,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1568,Hồ sơ trực tuyến bị trả về yêu cầu bổ sung,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1569,Ứng dụng định danh không nhận diện khuôn mặt,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1570,Liên kết tài khoản dịch vụ công với ví giấy tờ,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1571,dich vu cong tinh va quoc gia khac gi nhau,dich_vu_cong_truc_tuyen,dich_vu_cong,False
+q1572,Không nhận được mã OTP khi đăng ký dịch vụ công,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1573,Hướng dẫn ký số khi nộp hồ sơ trực tuyến,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1574,Đổi số điện thoại trên tài khoản định danh điện tử,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1575,Người già muốn làm thủ tục online nhưng không biết dùng,dich_vu_cong_truc_tuyen,dich_vu_cong,True
+q1576,Đặt lịch khám bệnh online như thế nào?,dat_lich_kham_benh,y_te,True
+q1577,dat lich kham bac si truoc duoc khong,dat_lich_kham_benh,y_te,False
+q1578,Muốn khám với bác sĩ cụ thể thì đặt lịch ra sao?,dat_lich_kham_benh,y_te,True
+q1579,Hủy lịch khám đã đặt,dat_lich_kham_benh,y_te,True
+q1580,Đặt lịch khám qua tổng đài số mấy?,dat_lich_kham_benh,y_te,True
+q1581,Đổi giờ khám sang buổi chiều,dat_lich_kham_benh,y_te,True
+q1582,Đặt lịch khám cho người thân bằng tài khoản của tôi,dat_lich_kham_benh,y_te,True
+q1583,Khám theo yêu cầu có cần đặt lịch không?,dat_lich_kham_benh,y_te,True
+q1584,Đến trễ giờ hẹn khám thì có được khám không?,dat_lich_kham_benh,y_te,True
+q1585,Đặt lịch khám nhi cho con 2 tuổi,dat_lich_kham_benh,y_te,True
+q1586,dat kham chuyen khoa tim mach,dat_lich_kham_benh,y_te,False
+q1587,Đặt lịch khám có phải trả tiền trước không?,dat_lich_kham_benh,y_te,True
+q1588,Sao không nhận được tin nhắn xác nhận lịch khám?,dat_lich_kham_benh,y_te,True
+q1589,Lịch khám cuối tuần còn chỗ không?,dat_lich_kham_benh,y_te,True
+q1590,Đặt số thứ tự khám trước khi đến bệnh viện,dat_lich_kham_benh,y_te,True
+q1591,Khám bệnh bằng bảo hiểm y tế cần mang gì?,dung_bhyt_khi_kham,y_te,True
+q1592,kham trai tuyen co duoc huong bhyt khong,dung_bhyt_khi_kham,y_te,False
+q1593,Bảo hiểm y tế chi trả bao nhiêu phần trăm viện phí?,dung_bhyt_khi_kham,y_te,True
+q1594,Dùng ứng dụng định danh thay thẻ bảo hiểm khi đi khám,dung_bhyt_khi_kham,y_te,True
+q1595,Khám ở bệnh viện tư có dùng bảo hiểm y tế được không?,dung_bhyt_khi_kham,y_te,True
+q1596,Thuốc nào được bảo hiểm y tế thanh toán?,dung_bhyt_khi_kham,y_te,True
+q1597,Quên mang thẻ bảo hiểm khi đi khám thì có được hưởng không?,dung_bhyt_khi_kham,y_te,True
+q1598,Cấp cứu ở bệnh viện khác tuyến có được bảo hiểm chi trả?,dung_bhyt_khi_kham,y_te,True
+q1599,Bảo hiểm y tế có chi trả khám răng không?,dung_bhyt_khi_kham,y_te,True
+q1600,Đã đóng bảo hiểm y tế 5 năm liên tục được hưởng gì?,dung_bhyt_khi_kham,y_te,True
+q1601,bhyt het han giua dot dieu tri,dung_bhyt_khi_kham,y_te,False
+q1602,Khám bảo hiểm phải xếp hàng riêng không?,dung_bhyt_khi_kham,y_te,True
+q1603,Đăng ký khám bảo hiểm ngoài giờ được không?,dung_bhyt_khi_kham,y_te,True
+q1604,Bảo hiểm y tế có thanh toán chi phí xét nghiệm không?,dung_bhyt_khi_kham,y_te,True
+q1605,Thẻ bảo hiểm y tế ghi sai nơi khám ban đầu,dung_bhyt_khi_kham,y_te,True
+q1606,Lịch tiêm chủng cho trẻ sơ sinh như thế nào?,tiem_vac_xin_tre_em,y_te,True
+q1607,tiem vac xin 6 trong 1 o dau,tiem_vac_xin_tre_em,y_te,False
+q1608,Tiêm chủng mở rộng có mất phí không?,tiem_vac_xin_tre_em,y_te,True
+q1609,Bé bị sốt sau tiêm phải làm sao?,tiem_vac_xin_tre_em,y_te,True
+q1610,Trễ lịch tiêm nhắc lại có sao không?,tiem_vac_xin_tre_em,y_te,True
+q1611,Đặt lịch tiêm vắc xin cho con ở trung tâm tiêm chủng,tiem_vac_xin_tre_em,y_te,True
+q1612,Vắc xin cúm cho trẻ mấy tháng tuổi?,tiem_vac_xin_tre_em,y_te,True
+q1613,Tra cứu sổ tiêm chủng điện tử của con,tiem_vac_xin_tre_em,y_te,True
+q1614,Bé đang ho có tiêm phòng được không?,tiem_vac_xin_tre_em,y_te,True
+q1615,Tiêm vắc xin sởi cho trẻ lúc mấy tháng?,tiem_vac_xin_tre_em,y_te,True
+q1616,vac xin phe cau cho be,tiem_vac_xin_tre_em,y_te,False
+q1617,Giá các mũi tiêm dịch vụ cho trẻ,tiem_vac_xin_tre_em,y_te,True
+q1618,Mất sổ tiêm chủng thì làm lại thế nào?,tiem_vac_xin_tre_em,y_te,True
+q1619,Tiêm nhiều mũi cùng lúc có an toàn không?,tiem_vac_xin_tre_em,y_te,True
+q1620,Trẻ lớn đi học cần tiêm những mũi gì?,tiem_vac_xin_tre_em,y_te,True
+q1621,Bao lâu thì có kết quả xét nghiệm máu?,ket_qua_xet_nghiem,y_te,True
+q1622,xem ket qua xet nghiem online,ket_qua_xet_nghiem,y_te,False
+q1623,Kết quả xét nghiệm gửi qua email được không?,ket_qua_xet_nghiem,y_te,True
+q1624,Xét nghiệm máu có cần nhịn ăn không?,ket_qua_xet_nghiem,y_te,True
+q1625,Chỉ số đường huyết trong kết quả cao có sao không?,ket_qua_xet_nghiem,y_te,True
+q1626,Lấy kết quả xét nghiệm hộ người nhà được không?,ket_qua_xet_nghiem,y_te,True
+q1627,Có dịch vụ lấy mẫu xét nghiệm tại nhà không?,ket_qua_xet_nghiem,y_te,True
+q1628,Kết quả xét nghiệm có giá trị trong bao lâu?,ket_qua_xet_nghiem,y_te,True
+q1629,Mất phiếu hẹn trả kết quả xét nghiệm,ket_qua_xet_nghiem,y_te,True
+q1630,Xét nghiệm tổng quát gồm những chỉ số gì?,ket_qua_xet_nghiem,y_te,True
+q1631,ket qua xet nghiem bi sai ten,ket_qua_xet_nghiem,y_te,False
+q1632,Tra cứu kết quả xét nghiệm bằng mã số bệnh nhân,ket_qua_xet_nghiem,y_te,True
+q1633,Xét nghiệm nước tiểu buổi sáng hay buổi nào cũng được?,ket_qua_xet_nghiem,y_te,True
+q1634,Muốn bác sĩ giải thích kết quả xét nghiệm,ket_qua_xet_nghiem,y_te,True
+q1635,Phí xét nghiệm máu tổng quát bao nhiêu?,ket_qua_xet_nghiem,y_te,True
+q1636,Mua thuốc theo đơn của bác sĩ ở đâu?,mua_thuoc_theo_don,y_te,True
+q1637,don thuoc dien tu mua o nha thuoc nao,mua_thuoc_theo_don,y_te,False
+q1638,Thuốc kháng sinh có mua không cần đơn được không?,mua_thuoc_theo_don,y_te,True
+q1639,Đơn thuốc có thời hạn bao lâu?,mua_thuoc_theo_don,y_te,True
+q1640,Nhà thuốc bệnh viện hết thuốc trong đơn,mua_thuoc_theo_don,y_te,True
+q1641,Mua thuốc theo đơn online giao tận nhà,mua_thuoc_theo_don,y_te,True
+q1642,"Thuốc trong đơn quá đắt, có thuốc thay thế không?",mua_thuoc_theo_don,y_te,True
+q1643,Mất đơn thuốc thì xin lại ở đâu?,mua_thuoc_theo_don,y_te,True
+q1644,Đơn thuốc bảo hiểm lấy thuốc ở đâu?,mua_thuoc_theo_don,y_te,True
+q1645,Mua thuốc hộ người thân theo đơn được không?,mua_thuoc_theo_don,y_te,True
+q1646,nha thuoc mo cua 24 gio gan day,mua_thuoc_theo_don,y_te,False
+q1647,Thuốc ngoại trong đơn không có bán ở hiệu thuốc,mua_thuoc_theo_don,y_te,True
+q1648,Dùng lại đơn thuốc cũ để mua thuốc được không?,mua_thuoc_theo_don,y_te,True
+q1649,Nhà thuốc yêu cầu đơn bản gốc,mua_thuoc_theo_don,y_te,True
+q1650,Hỏi dược sĩ về cách uống thuốc trong đơn,mua_thuoc_theo_don,y_te,True
+q1651,Khám sức khỏe để đi làm cần những gì?,kham_suc_khoe_dinh_ky,y_te,True
+q1652,kham suc khoe xin viec o dau,kham_suc_khoe_dinh_ky,y_te,False
+q1653,Giấy khám sức khỏe có giá trị bao lâu?,kham_suc_khoe_dinh_ky,y_te,True
+q1654,Khám sức khỏe tổng quát gồm những gì?,kham_suc_khoe_dinh_ky,y_te,True
+q1655,Khám sức khỏe định kỳ cho công ty theo gói,kham_suc_khoe_dinh_ky,y_te,True
+q1656,Khám sức khỏe đi du học cần những xét nghiệm gì?,kham_suc_khoe_dinh_ky,y_te,True
+q1657,Khám sức khỏe có cần nhịn ăn sáng không?,kham_suc_khoe_dinh_ky,y_te,True
+q1658,Phí khám sức khỏe xin việc là bao nhiêu?,kham_suc_khoe_dinh_ky,y_te,True
+q1659,Lấy giấy khám sức khỏe trong ngày được không?,kham_suc_khoe_dinh_ky,y_te,True
+q1660,Khám sức khỏe tiền hôn nhân ở đâu?,kham_suc_khoe_dinh_ky,y_te,True
+q1661,kham suc khoe dinh ky moi nam may lan,kham_suc_khoe_dinh_ky,y_te,False
+q1662,Khám tầm soát ung thư có trong gói tổng quát không?,kham_suc_khoe_dinh_ky,y_te,True
+q1663,Người cao tuổi nên khám sức khỏe những gì?,kham_suc_khoe_dinh_ky,y_te,True
+q1664,Giấy khám sức khỏe có cần ảnh không?,kham_suc_khoe_dinh_ky,y_te,True
+q1665,Mua gói khám sức khỏe tổng quát cho bố mẹ,kham_suc_khoe_dinh_ky,y_te,True
+q1666,Số điện thoại gọi cấp cứu là số mấy?,cap_cuu,y_te,True
+q1667,goi xe cap cuu mat bao lau,cap_cuu,y_te,False
+q1668,"Người nhà ngất xỉu, gọi cấp cứu thế nào?",cap_cuu,y_te,True
+q1669,Gọi cấp cứu 115 có mất phí không?,cap_cuu,y_te,True
+q1670,Cấp cứu ban đêm ở bệnh viện nào gần nhất?,cap_cuu,y_te,True
+q1671,"Bị tai nạn giao thông, cần sơ cứu gì trước khi xe đến?",cap_cuu,y_te,True
+q1672,Xe cấp cứu tư nhân giá bao nhiêu?,cap_cuu,y_te,True
+q1673,Đưa người bệnh đến khoa cấp cứu cần mang theo gì?,cap_cuu,y_te,True
+q1674,Trẻ bị sốt co giật có cần đi cấp cứu không?,cap_cuu,y_te,True
+q1675,Khi gọi cấp cứu cần cung cấp những thông tin gì?,cap_cuu,y_te,True
+q1676,cap cuu khong co bhyt co duoc vao vien khong,cap_cuu,y_te,False
+q1677,Khoa cấp cứu có làm việc 24/24 không?,cap_cuu,y_te,True
+q1678,Người bị đau ngực dữ dội phải làm gì ngay?,cap_cuu,y_te,True
+q1679,Gọi cấp cứu nhưng không ai nghe máy,cap_cuu,y_te,True
+q1680,Cấp cứu xong có được đưa về bệnh viện gần nhà không?,cap_cuu,y_te,True
+q1681,Thủ tục nhập viện cần những giấy tờ gì?,nhap_vien,y_te,True
+q1682,nhap vien co phai tam ung tien khong,nhap_vien,y_te,False
+q1683,Nằm viện có được người nhà ở lại chăm sóc không?,nhap_vien,y_te,True
+q1684,Đăng ký phòng dịch vụ khi nằm viện,nhap_vien,y_te,True
+q1685,"Bác sĩ chỉ định nhập viện, tôi cần chuẩn bị gì?",nhap_vien,y_te,True
+q1686,Nằm viện có được cấp giấy nghỉ ốm không?,nhap_vien,y_te,True
+q1687,Bệnh viện có cung cấp suất ăn cho bệnh nhân không?,nhap_vien,y_te,True
+q1688,Làm thủ tục xuất viện như thế nào?,nhap_vien,y_te,True
+q1689,Nhập viện trong đêm có làm thủ tục được không?,nhap_vien,y_te,True
+q1690,Nhập viện có được chọn bác sĩ điều trị không?,nhap_vien,y_te,True
+q1691,nam vien can mang theo do gi,nhap_vien,y_te,False
+q1692,"Nằm viện có được mang theo đồ điện như quạt, nồi cơm không?",nhap_vien,y_te,True
+q1693,Người nhà muốn đổi phòng bệnh khác,nhap_vien,y_te,True
+q1694,Nhập viện sinh con cần chuẩn bị gì?,nhap_vien,y_te,True
+q1695,Bệnh nhân lớn tuổi nằm viện có cần người trực không?,nhap_vien,y_te,True
+q1696,Bệnh viện khám bệnh từ mấy giờ?,gio_kham_benh_vien,y_te,True
+q1697,benh vien co kham thu bay khong,gio_kham_benh_vien,y_te,False
+q1698,Giờ lấy số khám bệnh buổi sáng,gio_kham_benh_vien,y_te,True
+q1699,Bệnh viện có khám ngoài giờ không?,gio_kham_benh_vien,y_te,True
+q1700,Chủ nhật bệnh viện có khám bệnh không?,gio_kham_benh_vien,y_te,True
+q1701,Trưa bệnh viện có nghỉ khám không?,gio_kham_benh_vien,y_te,True
+q1702,Ngày lễ bệnh viện có khám bình thường không?,gio_kham_benh_vien,y_te,True
+q1703,Phòng khám chuyên khoa mắt làm việc giờ nào?,gio_kham_benh_vien,y_te,True
+q1704,Buổi tối có khám nhi không?,gio_kham_benh_vien,y_te,True
+q1705,Mấy giờ thì bệnh viện ngừng nhận bệnh?,gio_kham_benh_vien,y_te,True
+q1706,gio kham bhyt ket thuc luc may gio,gio_kham_benh_vien,y_te,False
+q1707,Khám dịch vụ có làm việc buổi tối không?,gio_kham_benh_vien,y_te,True
+q1708,Tết bệnh viện nghỉ khám từ ngày nào?,gio_kham_benh_vien,y_te,True
+q1709,Nên đến bệnh viện lúc mấy giờ để đỡ đông?,gio_kham_benh_vien,y_te,True
+q1710,Phòng khám đa khoa mở cửa lúc mấy giờ?,gio_kham_benh_vien,y_te,True
+q1711,Giờ thăm bệnh nhân là mấy giờ?,tham_benh_nhan,y_te,True
+q1712,tham nguoi benh trong phong hoi suc duoc khong,tham_benh_nhan,y_te,False
+q1713,Trẻ em có được vào thăm bệnh không?,tham_benh_nhan,y_te,True
+q1714,Mỗi lần được mấy người vào thăm bệnh nhân?,tham_benh_nhan,y_te,True
+q1715,Mang đồ ăn vào cho bệnh nhân được không?,tham_benh_nhan,y_te,True
+q1716,Thăm bệnh nhân khoa truyền nhiễm cần lưu ý gì?,tham_benh_nhan,y_te,True
+q1717,Người nhà xin thẻ ra vào khi chăm bệnh,tham_benh_nhan,y_te,True
+q1718,Thăm bệnh buổi tối có được không?,tham_benh_nhan,y_te,True
+q1719,Tìm phòng bệnh nhân đang nằm ở đâu?,tham_benh_nhan,y_te,True
+q1720,Gửi hoa đến tặng bệnh nhân được không?,tham_benh_nhan,y_te,True
+q1721,tham benh nhan sau mo,tham_benh_nhan,y_te,False
+q1722,Có bãi gửi xe cho người nhà thăm bệnh không?,tham_benh_nhan,y_te,True
+q1723,"Không đến được, gọi video cho bệnh nhân được không?",tham_benh_nhan,y_te,True
+q1724,Thăm sản phụ sau sinh có quy định gì không?,tham_benh_nhan,y_te,True
+q1725,Thăm bệnh nhân có cần đeo khẩu trang không?,tham_benh_nhan,y_te,True
+q1726,Có khám bệnh trực tuyến với bác sĩ không?,kham_online,y_te,True
+q1727,tu van bac si online qua video,kham_online,y_te,False
+q1728,Khám online có được kê đơn thuốc không?,kham_online,y_te,True
+q1729,Phí tư vấn bác sĩ trực tuyến bao nhiêu?,kham_online,y_te,True
+q1730,Đặt lịch khám từ xa qua ứng dụng,kham_online,y_te,True
+q1731,Khám online có dùng bảo hiểm y tế được không?,kham_online,y_te,True
+q1732,Gửi ảnh vết thương cho bác sĩ xem online,kham_online,y_te,True
+q1733,Tư vấn dinh dưỡng trực tuyến cho trẻ,kham_online,y_te,True
+q1734,Khám online buổi đêm có bác sĩ trực không?,kham_online,y_te,True
+q1735,Kết nối với bác sĩ nước ngoài qua mạng,kham_online,y_te,True
+q1736,tai app kham benh tu xa,kham_online,y_te,False
+q1737,Bác sĩ online có xem được kết quả xét nghiệm của tôi không?,kham_online,y_te,True
+q1738,Mạng yếu giữa buổi khám online thì sao?,kham_online,y_te,True
+q1739,Tái khám qua video thay vì đến viện,kham_online,y_te,True
+q1740,Thanh toán phí khám online bằng ví điện tử,kham_online,y_te,True
+q1741,Xin bản sao bệnh án ở đâu?,sao_benh_an,y_te,True
+q1742,trich luc benh an de lam bao hiem,sao_benh_an,y_te,False
+q1743,Bệnh án điện tử xem ở đâu?,sao_benh_an,y_te,True
+q1744,Xin tóm tắt hồ sơ bệnh án mất bao lâu?,sao_benh_an,y_te,True
+q1745,Người nhà có được xin bệnh án của bệnh nhân không?,sao_benh_an,y_te,True
+q1746,Phí sao bệnh án là bao nhiêu?,sao_benh_an,y_te,True
+q1747,Bệnh án để đi khám ở nước ngoài,sao_benh_an,y_te,True
+q1748,"Mất giấy ra viện, xin lại được không?",sao_benh_an,y_te,True
+q1749,Bệnh viện giữ hồ sơ bệnh án bao nhiêu năm?,sao_benh_an,y_te,True
+q1750,Xin phim chụp X-quang cũ,sao_benh_an,y_te,True
+q1751,sao benh an cho cong ty bao hiem,sao_benh_an,y_te,False
+q1752,Bệnh án có dịch sang tiếng Anh được không?,sao_benh_an,y_te,True
+q1753,Yêu cầu sao bệnh án qua email,sao_benh_an,y_te,True
+q1754,"Bệnh nhân đã mất, gia đình xin bệnh án thế nào?",sao_benh_an,y_te,True
+q1755,Đơn xin sao bệnh án gửi phòng nào?,sao_benh_an,y_te,True
+q1756,Hiến máu ở đâu gần nhà?,hien_mau,y_te,True
+q1757,hien mau can dieu kien gi,hien_mau,y_te,False
+q1758,Bao lâu được hiến máu một lần?,hien_mau,y_te,True
+q1759,Hiến máu có được nhận tiền không?,hien_mau,y_te,True
+q1760,Trước khi hiến máu cần ăn gì?,hien_mau,y_te,True
+q1761,Người cân nặng 45kg có hiến máu được không?,hien_mau,y_te,True
+q1762,Đang uống thuốc có hiến máu được không?,hien_mau,y_te,True
+q1763,Giấy chứng nhận hiến máu dùng để làm gì?,hien_mau,y_te,True
+q1764,Ngày hội hiến máu tổ chức khi nào?,hien_mau,y_te,True
+q1765,Hiến máu có đau không?,hien_mau,y_te,True
+q1766,hien tieu cau khac hien mau the nao,hien_mau,y_te,False
+q1767,Phụ nữ đang cho con bú có hiến máu được không?,hien_mau,y_te,True
+q1768,Có xăm hình có hiến máu được không?,hien_mau,y_te,True
+q1769,Sau khi hiến máu cần nghỉ ngơi bao lâu?,hien_mau,y_te,True
+q1770,Đăng ký hiến máu tình nguyện online,hien_mau,y_te,True
+q1771,Xin giấy chuyển viện lên tuyến trên như thế nào?,chuyen_vien,y_te,True
+q1772,giay chuyen tuyen co thoi han bao lau,chuyen_vien,y_te,False
+q1773,Không có giấy chuyển viện có được hưởng bảo hiểm không?,chuyen_vien,y_te,True
+q1774,Bệnh viện tuyến tỉnh không đồng ý cho chuyển viện,chuyen_vien,y_te,True
+q1775,Chuyển viện bằng xe cấp cứu có mất phí không?,chuyen_vien,y_te,True
+q1776,Tự chuyển sang bệnh viện khác điều trị được không?,chuyen_vien,y_te,True
+q1777,Giấy chuyển tuyến bệnh mãn tính dùng cả năm được không?,chuyen_vien,y_te,True
+q1778,Chuyển viện từ bệnh viện tư sang bệnh viện công,chuyen_vien,y_te,True
+q1779,Thủ tục chuyển viện ra nước ngoài điều trị,chuyen_vien,y_te,True
+q1780,Chuyển viện về gần nhà để tiện chăm sóc,chuyen_vien,y_te,True
+q1781,xin chuyen vien vao cuoi tuan,chuyen_vien,y_te,False
+q1782,Giấy chuyển viện bị ghi sai chẩn đoán,chuyen_vien,y_te,True
+q1783,Người nhà xin chuyển viện thay bệnh nhân được không?,chuyen_vien,y_te,True
+q1784,Hồ sơ chuyển viện gồm những gì?,chuyen_vien,y_te,True
+q1785,Đến bệnh viện tuyến trên rồi có phải khám lại từ đầu không?,chuyen_vien,y_te,True
+q1786,Viện phí nằm viện một ngày bao nhiêu?,vien_phi,y_te,True
+q1787,thanh toan vien phi bang the,vien_phi,y_te,False
+q1788,Xin hóa đơn viện phí để làm bảo hiểm,vien_phi,y_te,True
+q1789,Chi phí phẫu thuật được tính như thế nào?,vien_phi,y_te,True
+q1790,Không đủ tiền đóng viện phí thì có được hỗ trợ không?,vien_phi,y_te,True
+q1791,Tiền tạm ứng viện phí được trả lại khi nào?,vien_phi,y_te,True
+q1792,Bảng giá dịch vụ của bệnh viện xem ở đâu?,vien_phi,y_te,True
+q1793,Phòng dịch vụ tính phí thêm bao nhiêu?,vien_phi,y_te,True
+q1794,Thanh toán viện phí qua app ngân hàng,vien_phi,y_te,True
+q1795,Hóa đơn viện phí bị tính sai,vien_phi,y_te,True
+q1796,Viện phí cho người có thẻ hộ nghèo,vien_phi,y_te,True
+q1797,vien phi sinh mo bao nhieu,vien_phi,y_te,False
+q1798,Đóng viện phí trực tuyến được không?,vien_phi,y_te,True
+q1799,Bảo hiểm sức khỏe tư nhân bảo lãnh viện phí,vien_phi,y_te,True
+q1800,Quyết toán viện phí khi xuất viện,vien_phi,y_te,True

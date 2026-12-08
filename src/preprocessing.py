@@ -85,6 +85,14 @@ def normalize_text(text) -> str:
     return _WS_RE.sub(" ", text).strip()
 
 
+def strip_accents(text: str) -> str:
+    """Bỏ dấu tiếng Việt (giữ hoa/thường), đ -> d. Dùng để tăng cường dữ liệu không dấu."""
+    if not isinstance(text, str):
+        return ""
+    text = unicodedata.normalize("NFD", text.replace("đ", "d").replace("Đ", "D"))
+    return unicodedata.normalize("NFC", "".join(c for c in text if unicodedata.category(c) != "Mn"))
+
+
 def tokenize_en(text) -> list[str]:
     """Tách từ tiếng Anh: chữ thường, mở rộng viết tắt, giữ token chữ/số."""
     text = normalize_text(text)

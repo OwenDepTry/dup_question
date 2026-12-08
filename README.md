@@ -47,6 +47,7 @@ dup_question/
     ├── 04_evaluate.ipynb
     ├── 05_predict_demo.ipynb
     ├── 06_experiments.ipynb   # thí nghiệm bổ sung: đóng băng embedding, PhoW2V
+    ├── 07_experiments_run3.ipynb  # lần chạy 3: nhiều seed, checkpoint theo AUC, không dấu, pooling
     └── run_all.ipynb        # chạy 01 → 05 trong một kernel
 ```
 
@@ -133,6 +134,40 @@ Kết quả trên test của FAQ tiếng Việt (ROC-AUC; TF-IDF giữ nguyên 0
 
 PhoW2V (phủ 97,8% số lần xuất hiện từ) cải thiện rõ hai phương pháp Word2Vec và đưa MaLSTM lên AUC 0,725; đóng băng embedding giảm overfit (val loss thấp hơn) nhưng không cải thiện kết quả test.
 Báo cáo lần chạy 2: [`reports/bao_cao_lan_chay_2_phow2v_freeze.pdf`](reports/bao_cao_lan_chay_2_phow2v_freeze.pdf).
+
+## Lần chạy 3 (notebook 07)
+
+`notebooks/07_experiments_run3.ipynb` chỉ huấn luyện lại MaLSTM trên FAQ tiếng Việt (dùng PhoW2V nếu có) với 6 cấu hình,
+mỗi cấu hình chạy nhiều seed (mặc định 42, 7, 2024):
+
+| Cấu hình | Thay đổi so với `base` |
+|---|---|
+| `base` | không có (giống `phow2v` của lần chạy 2) |
+| `auc_ckpt` | chọn checkpoint và early stopping theo val AUC thay cho val loss |
+| `no_accent` | `auc_ckpt` + thêm một bản không dấu cho mỗi cặp train |
+| `max_pool` | `auc_ckpt` + vector câu lấy bằng max pooling qua các hidden state |
+| `bilstm_max` | `max_pool` + LSTM hai chiều |
+| `combined` | `auc_ckpt` + không dấu + max pooling |
+
+Các tùy chọn tương ứng nằm trong mục `malstm` của `config.yaml` (`select_by`, `augment_no_accent`, `bidirectional`,
+`pooling`, `dropout`); giá trị mặc định giữ đúng MaLSTM gốc, nên kết quả các lần chạy trước không đổi.
+Notebook báo trung bình ± độ lệch chuẩn qua các seed, hiệu số so với `base` theo từng seed và AUC trên tập con test có
+câu hỏi không dấu. Kết quả ghi ở `results/experiments_r3/` (`per_seed.csv`, `summary_mean_std.csv`, `paired_vs_base.csv`).
+
+Kết quả trên test của FAQ (trung bình ± độ lệch chuẩn qua 3 seed):
+
+| Cấu hình | ROC-AUC | F1 | AUC cặp có câu không dấu |
+|---|---|---|---|
+| `base` | 0,711 ± 0,016 | 0,571 ± 0,012 | 0,684 ± 0,018 |
+| `auc_ckpt` | 0,701 ± 0,007 | 0,572 ± 0,006 | 0,661 ± 0,025 |
+| `no_accent` | 0,713 ± 0,022 | 0,577 ± 0,016 | 0,710 ± 0,026 |
+| `max_pool` | 0,795 ± 0,014 | 0,621 ± 0,014 | 0,650 ± 0,024 |
+| `bilstm_max` | 0,810 ± 0,013 | 0,631 ± 0,009 | 0,674 ± 0,034 |
+| `combined` | **0,814 ± 0,009** | **0,632 ± 0,026** | 0,710 ± 0,014 |
+
+Max pooling tăng AUC khoảng 0,08 so với `base` ở cả 3 seed; dữ liệu không dấu chỉ giúp trên các câu không dấu;
+chọn checkpoint theo val AUC không có ích. Báo cáo lần chạy 3:
+[`reports/bao_cao_lan_chay_3_pooling_khong_dau.pdf`](reports/bao_cao_lan_chay_3_pooling_khong_dau.pdf).
 
 ## Vì sao MaLSTM dùng chung trọng số?
 

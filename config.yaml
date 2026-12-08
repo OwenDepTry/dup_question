@@ -58,6 +58,12 @@ malstm:
   patience: 3
   grad_clip: 1.25
   num_workers: 0
+  # Tùy chọn của lần chạy 3 (notebook 07); giá trị dưới đây giữ đúng MaLSTM gốc
+  select_by: val_loss                    # val_loss | val_auc: tiêu chí chọn checkpoint và early stopping
+  augment_no_accent: false               # thêm bản không dấu của mỗi cặp train
+  bidirectional: false
+  pooling: last                          # last | max | mean
+  dropout: 0.0                           # dropout trên embedding
 
 evaluate:
   n_error_examples: 5

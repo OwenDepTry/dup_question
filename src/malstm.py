@@ -4,9 +4,11 @@ from __future__ import annotations
 import numpy as np
 import torch
 from torch import nn
-from torch.nn.utils.rnn import pack_padded_sequence
+from torch.nn.utils.rnn import pack_padded_sequence, pad_packed_sequence
 
 from src.preprocessing import PAD_IDX, UNK_IDX, Vocab
+
+POOLINGS = ("last", "max", "mean")
 
 
 def build_embedding_matrix(vocab: Vocab, kv, oov_std: float, seed: int) -> tuple[np.ndarray, float]:
@@ -32,21 +34,37 @@ def build_embedding_matrix(vocab: Vocab, kv, oov_std: float, seed: int) -> tuple
 
 
 class MaLSTM(nn.Module):
-    """Mỗi câu -> Embedding -> LSTM -> hidden state cuối h. Hai câu dùng CHUNG bộ trọng số."""
+    """Mỗi câu -> Embedding -> LSTM -> vector câu h. Hai câu dùng CHUNG bộ trọng số.
 
-    def __init__(self, embedding_matrix: np.ndarray, hidden_size: int = 50, freeze_embedding: bool = False):
+    Mặc định (bidirectional=False, pooling='last', dropout=0) đúng như MaLSTM gốc: h = hidden state cuối.
+    pooling='max'/'mean' lấy max/trung bình trên mọi bước thời gian (bỏ qua padding).
+    """
+
+    def __init__(self, embedding_matrix: np.ndarray, hidden_size: int = 50, freeze_embedding: bool = False,
+                 bidirectional: bool = False, pooling: str = "last", dropout: float = 0.0):
         super().__init__()
+        if pooling not in POOLINGS:
+            raise ValueError(f"pooling phải là một trong {POOLINGS}")
         weights = torch.as_tensor(embedding_matrix, dtype=torch.float32)
         self.embedding = nn.Embedding.from_pretrained(weights, freeze=freeze_embedding, padding_idx=PAD_IDX)
-        self.lstm = nn.LSTM(input_size=weights.shape[1], hidden_size=hidden_size, batch_first=True)
+        self.lstm = nn.LSTM(input_size=weights.shape[1], hidden_size=hidden_size, batch_first=True,
+                            bidirectional=bidirectional)
+        self.dropout = nn.Dropout(dropout)
+        self.pooling = pooling
 
     def encode(self, ids: torch.Tensor, lengths: torch.Tensor) -> torch.Tensor:
-        """ids [B, T], lengths [B] -> h [B, hidden]. Dùng packing để bỏ qua phần padding."""
-        emb = self.embedding(ids)
+        """ids [B, T], lengths [B] -> h [B, hidden * số chiều LSTM]. Dùng packing để bỏ qua phần padding."""
+        emb = self.dropout(self.embedding(ids))
         lengths = lengths.clamp(min=1).cpu()  # câu rỗng: coi như 1 token <pad> (vector 0)
         packed = pack_padded_sequence(emb, lengths, batch_first=True, enforce_sorted=False)
-        _, (h_n, _) = self.lstm(packed)
-        return h_n[-1]
+        out, (h_n, _) = self.lstm(packed)
+        if self.pooling == "last":
+            return torch.cat([h_n[-2], h_n[-1]], dim=1) if self.lstm.bidirectional else h_n[-1]
+        out, _ = pad_packed_sequence(out, batch_first=True, total_length=ids.size(1))
+        mask = (torch.arange(ids.size(1), device=out.device)[None, :] < lengths.to(out.device)[:, None]).unsqueeze(-1)
+        if self.pooling == "max":
+            return out.masked_fill(~mask, float("-inf")).max(dim=1).values
+        return (out * mask).sum(dim=1) / mask.sum(dim=1)
 
     def forward(self, ids1, len1, ids2, len2) -> torch.Tensor:
         """Độ tương đồng Manhattan, trong khoảng (0, 1]."""

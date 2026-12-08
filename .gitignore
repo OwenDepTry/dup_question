@@ -20,6 +20,7 @@ models/*
 results/scores/
 results/errors/
 results/experiments/*/scores/
+results/experiments_r3/*/*/scores/
 
 # Bí mật
 kaggle.json

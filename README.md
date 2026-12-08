@@ -46,6 +46,7 @@ dup_question/
     ├── 03_train_malstm.ipynb
     ├── 04_evaluate.ipynb
     ├── 05_predict_demo.ipynb
+    ├── 06_experiments.ipynb   # thí nghiệm bổ sung: đóng băng embedding, PhoW2V
     └── run_all.ipynb        # chạy 01 → 05 trong một kernel
 ```
 
@@ -86,7 +87,7 @@ chỉ được fit trên tập train.
 
 ## Kết quả
 
-Kết quả trên tập test (ngưỡng chọn theo F1 cao nhất trên validation). Báo cáo đầy đủ: [`reports/bao_cao_dup_question.pdf`](reports/bao_cao_dup_question.pdf).
+Kết quả trên tập test (ngưỡng chọn theo F1 cao nhất trên validation). Báo cáo lần chạy 1 (kết quả gốc): [`reports/bao_cao_lan_chay_1_ket_qua_goc.pdf`](reports/bao_cao_lan_chay_1_ket_qua_goc.pdf).
 
 | Phương pháp | F1 Quora | ROC-AUC Quora | F1 FAQ | ROC-AUC FAQ |
 |---|---|---|---|---|
@@ -96,7 +97,7 @@ Kết quả trên tập test (ngưỡng chọn theo F1 cao nhất trên validati
 | **MaLSTM** | **0,778** | **0,901** | **0,583** | **0,695** |
 
 Trên FAQ tiếng Việt, ba baseline gần mức ngẫu nhiên do dữ liệu nhỏ, cách chia theo ý định và Word2Vec tự huấn
-luyện trên khoảng 1.400 câu; xem phần thảo luận trong báo cáo.
+luyện trên khoảng 1.400 câu; xem phần thảo luận trong báo cáo lần chạy 1.
 
 - `results/summary.csv`: Accuracy, Precision, Recall, F1, ROC-AUC trên test, kèm ngưỡng và F1 trên val.
 - Notebook 04 in 5 FP và 5 FN cho mỗi phương pháp/bộ dữ liệu, kèm một câu nhận xét tự động dựa trên độ trùng
@@ -108,6 +109,30 @@ from src.predict import predict
 predict("How can I learn Python?", "What is the best way to learn Python?", method="malstm", lang="en")
 # -> (score, label)
 ```
+
+## Thí nghiệm bổ sung (notebook 06)
+
+`notebooks/06_experiments.ipynb` chạy lại cả 4 phương pháp trên FAQ tiếng Việt với ba thiết lập và so sánh với kết quả gốc:
+`freeze` (đóng băng embedding của MaLSTM), `phow2v` (dùng vector tiếng Việt tiền huấn luyện PhoW2V thay cho Word2Vec tự
+huấn luyện) và `phow2v_freeze` (cả hai). Notebook không sửa `config.yaml` và không ghi đè kết quả gốc: mỗi thí nghiệm lưu ở
+`models/experiments/<tên>/` và `results/experiments/<tên>/`, bảng so sánh ở `results/experiments/comparison_vi_faq.csv`.
+
+1. Chạy `run_all.ipynb` (hoặc notebook 01) trước để có dữ liệu đã xử lý.
+2. Để dùng PhoW2V: tải bản *word-level* (ví dụ `word2vec_vi_words_100dims`) từ GitHub `datquocnguyen/PhoW2V`, giải nén vào
+   `data/raw/`; notebook tự tìm file. Không có file thì hai thí nghiệm PhoW2V được bỏ qua. PhoW2V chỉ dùng cho nghiên cứu
+   và học tập, không được phân phối lại.
+3. Tùy chọn: đặt `RUN_QUORA_FREEZE = True` để train lại MaLSTM trên Quora với embedding đóng băng (CPU mất vài giờ).
+
+Kết quả trên test của FAQ tiếng Việt (ROC-AUC; TF-IDF giữ nguyên 0,557 ở mọi thiết lập):
+
+| Phương pháp | Gốc | freeze | phow2v | phow2v + freeze |
+|---|---|---|---|---|
+| W2V mean | 0,487 | 0,487 | **0,561** | 0,561 |
+| W2V TF-IDF | 0,510 | 0,510 | **0,584** | 0,584 |
+| MaLSTM | 0,695 | 0,689 | **0,725** | 0,704 |
+
+PhoW2V (phủ 97,8% số lần xuất hiện từ) cải thiện rõ hai phương pháp Word2Vec và đưa MaLSTM lên AUC 0,725; đóng băng embedding giảm overfit (val loss thấp hơn) nhưng không cải thiện kết quả test.
+Báo cáo lần chạy 2: [`reports/bao_cao_lan_chay_2_phow2v_freeze.pdf`](reports/bao_cao_lan_chay_2_phow2v_freeze.pdf).
 
 ## Vì sao MaLSTM dùng chung trọng số?
 

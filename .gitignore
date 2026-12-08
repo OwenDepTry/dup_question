@@ -19,6 +19,7 @@ models/*
 !models/.gitkeep
 results/scores/
 results/errors/
+results/experiments/*/scores/
 
 # Bí mật
 kaggle.json

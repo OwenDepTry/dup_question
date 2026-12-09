@@ -64,6 +64,7 @@ malstm:
   bidirectional: false
   pooling: last                          # last | max | mean
   dropout: 0.0                           # dropout trên embedding
+  accent_fallback: false                 # từ không dấu không có trong Word2Vec mượn vector của dạng có dấu (lần chạy 4)
 
 evaluate:
   n_error_examples: 5

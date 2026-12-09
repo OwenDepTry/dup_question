@@ -7,6 +7,7 @@ Tùy chọn trong config (mục malstm), mặc định giữ đúng MaLSTM gốc
   bidirectional: false              dùng BiLSTM
   pooling: last | max | mean        cách lấy vector câu từ các hidden state (mặc định last)
   dropout: 0.0                      dropout trên embedding
+  accent_fallback: false            từ không dấu không có trong Word2Vec mượn vector của dạng có dấu
 """
 from __future__ import annotations
 
@@ -107,7 +108,8 @@ def train_malstm(cfg: dict, dataset: str, kv) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     vocab.save(out_dir / "malstm_vocab.json")
 
-    emb, coverage = build_embedding_matrix(vocab, kv, mcfg["oov_init_std"], seed)
+    emb, coverage = build_embedding_matrix(vocab, kv, mcfg["oov_init_std"], seed,
+                                           accent_fallback=mcfg.get("accent_fallback", False))
     print(f"[{dataset}] vocab = {len(vocab)}, có trong Word2Vec = {coverage:.1%}, thiết bị = {device}")
 
     max_len = mcfg["max_len"]

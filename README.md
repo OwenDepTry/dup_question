@@ -48,6 +48,7 @@ dup_question/
     ├── 05_predict_demo.ipynb
     ├── 06_experiments.ipynb   # thí nghiệm bổ sung: đóng băng embedding, PhoW2V
     ├── 07_experiments_run3.ipynb  # lần chạy 3: nhiều seed, checkpoint theo AUC, không dấu, pooling
+    ├── 08_experiments_run4.ipynb  # lần chạy 4: learning rate, dropout, ánh xạ không dấu, chia lại ý định
     └── run_all.ipynb        # chạy 01 → 05 trong một kernel
 ```
 
@@ -168,6 +169,35 @@ Kết quả trên test của FAQ (trung bình ± độ lệch chuẩn qua 3 seed
 Max pooling tăng AUC khoảng 0,08 so với `base` ở cả 3 seed; dữ liệu không dấu chỉ giúp trên các câu không dấu;
 chọn checkpoint theo val AUC không có ích. Báo cáo lần chạy 3:
 [`reports/bao_cao_lan_chay_3_pooling_khong_dau.pdf`](reports/bao_cao_lan_chay_3_pooling_khong_dau.pdf).
+
+## Lần chạy 4 (notebook 08)
+
+`notebooks/08_experiments_run4.ipynb` có hai phần:
+
+- **Phần A**: tinh chỉnh cấu hình `combined` của lần 3 trên cách chia gốc, 3 seed mô hình. Các biến thể là learning rate
+  0,0003, dropout 0,3, cả hai, BiLSTM, và `accent_map`. Với `accent_map`, từ không dấu không có trong PhoW2V mượn vector
+  của dạng có dấu, ưu tiên dạng có dấu gặp trong tập train (ví dụ `khong` → `không`; tùy chọn `malstm.accent_fallback`).
+- **Phần B**: chia lại ý định train/val/test với 3 seed chia khác nhau (dữ liệu ghi ở `data/processed/r4_split<seed>/`).
+  Mỗi cách chia chạy TF-IDF, W2V TF-IDF, MaLSTM `base`, `combined` và cấu hình tốt nhất của phần A. Cấu hình tốt nhất
+  được chọn theo val AUC trung bình, không nhìn test.
+
+Kết quả ghi ở `results/experiments_r4/`: `tune_per_seed.csv`, `tune_mean_std.csv`, `tune_paired_vs_combined.csv` và
+`splits_results.csv`.
+
+Kết quả chính (AUC test):
+
+| | Cách chia gốc (3 seed) | 4 cách chia ý định (seed 42) |
+|---|---|---|
+| MaLSTM `base` | 0,711 ± 0,016 | 0,728 ± 0,010 |
+| MaLSTM `combined` | 0,814 ± 0,009 | **0,801 ± 0,033** |
+| MaLSTM `bilstm_combined` | **0,823 ± 0,018** | – |
+| MaLSTM `lr3e-4` (val AUC cao nhất) | 0,802 ± 0,003 | 0,801 ± 0,017 |
+| TF-IDF / W2V TF-IDF | 0,557 / 0,584 | 0,565 / 0,593 |
+
+Learning rate nhỏ hơn, dropout và ánh xạ từ không dấu không cải thiện được `combined`. Mức tăng của `combined` so với
+`base` giữ được ở cả 3 cách chia mới. Dao động do cách chia ý định (độ lệch chuẩn khoảng 0,04) lớn hơn nhiều dao động do
+seed (khoảng 0,01). Báo cáo lần chạy 4:
+[`reports/bao_cao_lan_chay_4_tinh_chinh_chia_lai.pdf`](reports/bao_cao_lan_chay_4_tinh_chinh_chia_lai.pdf).
 
 ## Vì sao MaLSTM dùng chung trọng số?
 

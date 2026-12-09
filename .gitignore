@@ -21,6 +21,7 @@ results/scores/
 results/errors/
 results/experiments/*/scores/
 results/experiments_r3/*/*/scores/
+results/experiments_r4/**/scores/
 
 # Bí mật
 kaggle.json

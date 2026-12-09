@@ -6,22 +6,44 @@ import torch
 from torch import nn
 from torch.nn.utils.rnn import pack_padded_sequence, pad_packed_sequence
 
-from src.preprocessing import PAD_IDX, UNK_IDX, Vocab
+from src.preprocessing import PAD_IDX, UNK_IDX, Vocab, strip_accents
 
 POOLINGS = ("last", "max", "mean")
 
 
-def build_embedding_matrix(vocab: Vocab, kv, oov_std: float, seed: int) -> tuple[np.ndarray, float]:
+_ACCENT_MAP_CACHE: dict[int, dict[str, str]] = {}
+
+
+def _kv_accent_map(kv) -> dict[str, str]:
+    """Dạng bỏ dấu -> từ có dấu đứng trước nhất trong Word2Vec (file word2vec thường xếp theo tần suất giảm dần)."""
+    key = id(kv)
+    if key not in _ACCENT_MAP_CACHE:
+        amap: dict[str, str] = {}
+        for word in kv.index_to_key:
+            amap.setdefault(strip_accents(word), word)
+        _ACCENT_MAP_CACHE[key] = amap
+    return _ACCENT_MAP_CACHE[key]
+
+
+def build_embedding_matrix(vocab: Vocab, kv, oov_std: float, seed: int,
+                           accent_fallback: bool = False) -> tuple[np.ndarray, float]:
     """Ma trận embedding [len(vocab), dim] khởi tạo từ Word2Vec.
 
     <pad> và <unk> = vector 0; từ không có trong Word2Vec = ngẫu nhiên N(0, oov_std) với seed cố định.
-    Trả về (ma trận, tỉ lệ từ có trong Word2Vec).
+    accent_fallback=True: từ không dấu không có trong Word2Vec mượn vector của dạng có dấu tương ứng, ưu tiên dạng
+    có dấu xuất hiện nhiều nhất trong chính vocabulary (tức tập train), sau đó đến dạng đứng trước nhất trong Word2Vec.
+    Trả về (ma trận, tỉ lệ từ có vector từ Word2Vec, kể cả vector mượn).
     """
     rng = np.random.default_rng(seed)
     dim = kv.vector_size
     matrix = rng.normal(0.0, oov_std, size=(len(vocab), dim)).astype(np.float32)
     matrix[PAD_IDX] = 0.0
     matrix[UNK_IDX] = 0.0
+    in_vocab_map: dict[str, str] = {}
+    if accent_fallback:  # vocab.itos xếp theo tần suất giảm dần -> giữ dạng có dấu gặp đầu tiên
+        for word in vocab.itos[2:]:
+            if word in kv.key_to_index and strip_accents(word) != word:
+                in_vocab_map.setdefault(strip_accents(word), word)
     hits = 0
     for idx, word in enumerate(vocab.itos):
         if idx in (PAD_IDX, UNK_IDX):
@@ -29,6 +51,11 @@ def build_embedding_matrix(vocab: Vocab, kv, oov_std: float, seed: int) -> tuple
         if word in kv.key_to_index:
             matrix[idx] = kv[word]
             hits += 1
+        elif accent_fallback and strip_accents(word) == word:
+            target = in_vocab_map.get(word) or _kv_accent_map(kv).get(word)
+            if target is not None:
+                matrix[idx] = kv[target]
+                hits += 1
     coverage = hits / max(1, len(vocab) - 2)
     return matrix, coverage
 

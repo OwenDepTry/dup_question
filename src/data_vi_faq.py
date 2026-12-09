@@ -84,6 +84,38 @@ def split_intents(df: pd.DataFrame, val_ratio: float, test_ratio: float,
     return {"train": set(tr_m + tr_s), "val": set(va_m + va_s), "test": set(te_m + te_s)}
 
 
+def split_intents_cv(df: pd.DataFrame, n_folds: int, fold: int, val_ratio: float,
+                     seed: int) -> dict[str, set[str]]:
+    """Kiểm định chéo theo ý định: chia ý định thành n_folds phần, fold `fold` làm test.
+
+    Trong các ý định còn lại, round(tổng số ý định × val_ratio) ý định làm val, phần còn lại làm train.
+    Ý định có >= 2 câu và ý định 1 câu được chia riêng (như split_intents). Với cùng seed, các fold rời nhau
+    và hợp lại thành toàn bộ ý định.
+    """
+    if not 0 <= fold < n_folds:
+        raise ValueError(f"fold phải trong [0, {n_folds - 1}]")
+    rng = np.random.default_rng(seed)
+    sizes = df.groupby("intent").size()
+    groups = {"train": set(), "val": set(), "test": set()}
+    for arr in (np.array(sorted(sizes[sizes >= 2].index)), np.array(sorted(sizes[sizes < 2].index))):
+        if len(arr) == 0:
+            continue
+        arr = arr.copy()
+        rng.shuffle(arr)
+        folds = np.array_split(arr, n_folds)
+        test = list(folds[fold])
+        rest = np.concatenate([folds[k] for k in range(n_folds) if k != fold])
+        rest = rest.copy()
+        np.random.default_rng(seed + 1 + fold).shuffle(rest)
+        n_val = int(round(len(arr) * val_ratio))
+        groups["test"] |= set(test)
+        groups["val"] |= set(rest[:n_val])
+        groups["train"] |= set(rest[n_val:])
+    if not groups["train"] or not groups["val"] or not groups["test"]:
+        raise ValueError("Quá ít ý định để chia theo fold.")
+    return groups
+
+
 def _positive_pairs(intents: np.ndarray, max_per_intent: int | None,
                     rng: np.random.Generator) -> list[tuple[int, int]]:
     """Mọi cặp câu cùng ý định; lấy mẫu ngẫu nhiên nếu vượt max_per_intent."""
@@ -174,15 +206,22 @@ def build_pairs(split_df: pd.DataFrame, X, vcfg: dict, rng: np.random.Generator,
     return out.sample(frac=1.0, random_state=int(rng.integers(0, 2**31 - 1))).reset_index(drop=True)
 
 
-def prepare_vi_faq(cfg: dict) -> dict[str, pd.DataFrame]:
-    """Toàn bộ pipeline FAQ; ghi CSV ra data/processed và trả về dict các tập cặp."""
+def prepare_vi_faq(cfg: dict, cv_fold: int | None = None) -> dict[str, pd.DataFrame]:
+    """Toàn bộ pipeline FAQ; ghi CSV ra data/processed và trả về dict các tập cặp.
+
+    cv_fold=None: chia ngẫu nhiên theo val_ratio/test_ratio như mặc định.
+    cv_fold=k: kiểm định chéo theo ý định (vi_faq.cv_folds phần), fold k làm test.
+    """
     seed = cfg["seed"]
     vcfg = cfg["vi_faq"]
     set_seed(seed)
     rng = np.random.default_rng(seed)
 
     df = load_faq(get_path(cfg, "vi_faq_file"), vcfg["question_col"], vcfg["intent_col"])
-    groups = split_intents(df, vcfg["val_ratio"], vcfg["test_ratio"], seed)
+    if cv_fold is None:
+        groups = split_intents(df, vcfg["val_ratio"], vcfg["test_ratio"], seed)
+    else:
+        groups = split_intents_cv(df, vcfg.get("cv_folds", 5), cv_fold, vcfg["val_ratio"], seed)
     parts = {s: df[df["intent"].isin(groups[s])].reset_index(drop=True) for s in SPLITS}
 
     # TF-IDF để tìm hard negative: CHỈ fit trên câu hỏi của tập train

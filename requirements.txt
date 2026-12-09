@@ -1,11 +1,13 @@
-torch>=2.1
-numpy>=1.24
-pandas>=2.0
-scikit-learn>=1.3
-gensim>=4.4.0
-pyyaml>=6.0
-pyvi>=0.1.1
-underthesea>=6.8
-openpyxl>=3.1
-tqdm>=4.66
-kaggle>=1.6
+# Khoảng phiên bản đã chạy được (Windows + Python 3.10–3.13, Colab, Linux).
+# Để tái lập chính xác một lần chạy, lưu phiên bản thật bằng:  python -m pip freeze > requirements-lock.txt
+torch>=2.1,<3
+numpy>=1.24,<3
+pandas>=2.0,<4
+scikit-learn>=1.3,<2
+gensim>=4.4.0,<5          # 4.4.0 trở lên mới hỗ trợ numpy 2
+pyyaml>=6.0,<7
+pyvi>=0.1.1,<0.2
+underthesea>=6.8,<10      # chỉ dùng khi không có pyvi
+openpyxl>=3.1,<4
+tqdm>=4.66,<5
+kaggle>=1.6               # chỉ dùng để tải dữ liệu Quora

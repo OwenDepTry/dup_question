@@ -1,7 +1,9 @@
 # Phát hiện câu hỏi trùng lặp: TF-IDF · Word2Vec · Siamese LSTM (MaLSTM)
 
-Cho hai câu hỏi, dự đoán chúng có cùng ý định không (nhãn 0/1). Có 4 phương pháp chạy trên 2 bộ dữ liệu
-(Quora Question Pairs tiếng Anh và FAQ tiếng Việt):
+[![tests](https://github.com/OwenDepTry/dup_question/actions/workflows/tests.yml/badge.svg)](https://github.com/OwenDepTry/dup_question/actions/workflows/tests.yml)
+
+Cho hai câu hỏi, dự đoán chúng có cùng ý định không (nhãn 0/1). Dự án so sánh 4 phương pháp trên 2 bộ dữ liệu:
+Quora Question Pairs (tiếng Anh) và một bộ FAQ tiếng Việt tự xây dựng.
 
 | Mã | Phương pháp |
 |---|---|
@@ -10,64 +12,67 @@ Cho hai câu hỏi, dự đoán chúng có cùng ý định không (nhãn 0/1). 
 | `w2v_tfidf` | Trung bình Word2Vec có trọng số TF-IDF + cosine |
 | `malstm` | Siamese LSTM, similarity = exp(-‖h1 − h2‖₁) |
 
+## Kết quả tốt nhất hiện tại
+
+ROC-AUC và F1 trên tập test; ngưỡng chọn theo F1 cao nhất trên val.
+
+| Bộ dữ liệu | Phương pháp | ROC-AUC | F1 | Cách đánh giá | Nguồn |
+|---|---|---|---|---|---|
+| Quora | TF-IDF | 0,696 | 0,621 | test 10%, 1 lần chạy | lần 1 |
+| Quora | W2V TF-IDF | 0,728 | 0,625 | test 10%, 1 lần chạy | lần 1 |
+| Quora | **MaLSTM** | **0,901** | **0,778** | test 10%, 1 lần chạy | lần 1 |
+| FAQ tiếng Việt | TF-IDF | 0,530 ± 0,020 | 0,500 | kiểm định chéo 5 fold theo ý định | lần 5 |
+| FAQ tiếng Việt | W2V TF-IDF (PhoW2V) | 0,590 ± 0,012 | 0,489 | kiểm định chéo 5 fold theo ý định | lần 5 |
+| FAQ tiếng Việt | MaLSTM `base` (PhoW2V) | 0,697 ± 0,024 | 0,568 | kiểm định chéo 5 fold theo ý định | lần 5 |
+| FAQ tiếng Việt | **MaLSTM `combined`** | **0,765 ± 0,033** | **0,604** | kiểm định chéo 5 fold theo ý định | lần 5 |
+| FAQ tiếng Việt | MaLSTM `bilstm_combined` | 0,762 ± 0,024 | 0,603 | kiểm định chéo 5 fold theo ý định | lần 5 |
+
+`combined` = MaLSTM + PhoW2V + max pooling + thêm bản không dấu của mỗi cặp train + chọn checkpoint theo val AUC.
+Kết quả FAQ là trung bình ± độ lệch chuẩn qua 5 fold: mỗi fold lấy 24 ý định làm test, 84 làm train, nên mọi ý định
+đều được dùng làm test đúng một lần. `combined` cao hơn `base` ở cả 5 fold (+0,068 AUC); BiLSTM không tốt hơn
+LSTM một chiều nhưng chậm gấp khoảng 2,5 lần. Chi tiết ở `results/experiments_cv/`.
+
+## Bắt đầu nhanh
+
+**Máy cá nhân** (Python 3.10+):
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate            # Windows; Linux/macOS: source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+Sau đó đặt dữ liệu (xem mục Dữ liệu) và mở `notebooks/run_all.ipynb` (chạy 01 → 05) bằng Jupyter hoặc VS Code.
+
+**Google Colab**: upload `dup_question.zip` vào `/content` (notebook tự giải nén), chọn *Runtime → T4 GPU*, mở
+`notebooks/run_all.ipynb` → *Run all*. Cell đầu tiên tự cài thư viện. Muốn chạy nhanh trên Quora, đặt
+`quora.sample_size: 50000` trong `config.yaml`.
+
+**Test** (không cần tải dữ liệu hay vector):
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q tests
+```
+
+GitHub Actions chạy bộ test này mỗi lần push.
+
 ## Dữ liệu
 
-- **Quora Question Pairs** (tiếng Anh): **không kèm trong repo** vì luật cuộc thi Kaggle không cho phân phối lại.
-  Tải `train.csv` từ trang cuộc thi *Quora Question Pairs* trên Kaggle (cần đăng nhập và chấp nhận luật cuộc thi)
-  rồi đặt vào `data/raw/train.csv`.
+- **Quora Question Pairs**: **không kèm trong repo** vì luật cuộc thi Kaggle không cho phân phối lại. Tải `train.csv`
+  từ cuộc thi *Quora Question Pairs* trên Kaggle rồi đặt vào `data/raw/train.csv`. Nếu đã có `~/.kaggle/kaggle.json`
+  và đã chấp nhận luật cuộc thi, notebook 01 tự tải.
 - **FAQ tiếng Việt**: có sẵn ở `data/raw/faq_vi.csv`, gồm 1.800 câu hỏi thuộc 120 ý định trong 6 lĩnh vực
-  (giáo dục đại học, ngân hàng, viễn thông, thương mại điện tử, dịch vụ công, y tế), mỗi ý định 15 cách hỏi.
-  Câu hỏi được tạo bằng mô hình ngôn ngữ lớn, nên đây là dữ liệu tổng hợp, không phải câu hỏi thật của người dùng.
-  Các cột: `id`, `question`, `intent`, `domain`, `has_diacritics` (project dùng `question` và `intent`).
+  (giáo dục đại học, ngân hàng, viễn thông, thương mại điện tử, dịch vụ công, y tế), mỗi ý định 15 cách hỏi,
+  13,3% câu viết không dấu. Câu hỏi được tạo bằng mô hình ngôn ngữ lớn, nên đây là dữ liệu tổng hợp, không phải câu
+  hỏi thật của người dùng. Các cột: `id`, `question`, `intent`, `domain`, `has_diacritics`.
+- **PhoW2V** (tùy chọn, nên dùng cho FAQ): tải bản *word-level* (ví dụ `word2vec_vi_words_100dims`) từ GitHub
+  `datquocnguyen/PhoW2V`, giải nén vào `data/raw/`; notebook 06–09 tự tìm file. PhoW2V chỉ dùng cho nghiên cứu và học
+  tập, không được phân phối lại.
 
-## Cấu trúc
+### Dùng bộ FAQ khác
 
-```
-dup_question/
-├── config.yaml              # mọi siêu tham số và đường dẫn
-├── requirements.txt
-├── data/raw/                # đặt train.csv (Quora) và file FAQ vào đây
-├── data/processed/          # các tập train/val/test do notebook 01 sinh ra
-├── models/                  # tfidf.pkl, w2v_*.pkl, w2v_vi.kv, malstm_best.pt, thresholds.json
-├── results/                 # summary.csv, scores/, errors/
-├── src/                     # thư viện (notebook import từ đây)
-│   ├── preprocessing.py     # config, seed, tokenizer EN/VI, vocab, padding
-│   ├── data_quora.py        # tải, làm sạch, chia stratified 80/10/10
-│   ├── data_vi_faq.py       # cặp dương / âm ngẫu nhiên / hard negative, chia theo ý định
-│   ├── tfidf_model.py
-│   ├── w2v_model.py
-│   ├── malstm.py            # nn.Module
-│   ├── train_malstm.py
-│   ├── evaluate.py          # ngưỡng, metric, bảng tổng hợp, phân tích lỗi
-│   └── predict.py           # predict(q1, q2, method, lang) -> (score, label)
-└── notebooks/
-    ├── 01_prepare_data.ipynb
-    ├── 02_tfidf_word2vec.ipynb
-    ├── 03_train_malstm.ipynb
-    ├── 04_evaluate.ipynb
-    ├── 05_predict_demo.ipynb
-    ├── 06_experiments.ipynb   # thí nghiệm bổ sung: đóng băng embedding, PhoW2V
-    ├── 07_experiments_run3.ipynb  # lần chạy 3: nhiều seed, checkpoint theo AUC, không dấu, pooling
-    ├── 08_experiments_run4.ipynb  # lần chạy 4: learning rate, dropout, ánh xạ không dấu, chia lại ý định
-    └── run_all.ipynb        # chạy 01 → 05 trong một kernel
-```
-
-## Chạy trên Google Colab
-
-1. Upload `dup_question.zip` vào `/content`. Notebook tự giải nén ra `/content/dup_question`.
-   Nếu muốn lưu kết quả lâu dài, giải nén vào Google Drive rồi mở notebook từ đó.
-2. Đặt dữ liệu:
-   - `data/raw/train.csv`: tải từ Kaggle *Quora Question Pairs*. Nếu đã có `~/.kaggle/kaggle.json` và đã chấp nhận luật cuộc thi, notebook 01 sẽ tự tải.
-   - File FAQ: sửa `paths.vi_faq_file`, `vi_faq.question_col` và `vi_faq.intent_col` trong `config.yaml`.
-3. *Runtime → Change runtime type → T4 GPU* (CPU vẫn chạy được, chỉ chậm hơn).
-4. Mở `notebooks/run_all.ipynb` → *Run all*. Cell đầu tiên tự `pip install -r requirements.txt`.
-
-Muốn chạy nhanh trên Quora, đặt `quora.sample_size: 50000` trong `config.yaml`.
-Chạy trên máy cá nhân: `pip install -r requirements.txt`, rồi mở notebook bằng Jupyter từ thư mục project.
-
-## Định dạng FAQ tiếng Việt
-
-File `.csv` (UTF-8) hoặc `.xlsx`, mỗi dòng là một câu hỏi, có một cột câu hỏi và một cột nhóm ý định:
+Sửa `paths.vi_faq_file`, `vi_faq.question_col` và `vi_faq.intent_col` trong `config.yaml`. File `.csv` (UTF-8) hoặc `.xlsx`, mỗi dòng là một câu hỏi, có một cột câu hỏi và một cột nhóm ý định:
 
 ```
 question,intent
@@ -80,6 +85,57 @@ Cần ít nhất 3 ý định có từ 2 câu trở lên. Các ý định đư�
 xuất hiện ở hai tập. Hard negative là cặp câu khác ý định nhưng có cosine TF-IDF cao; TF-IDF dùng để tìm
 chỉ được fit trên tập train.
 
+## Cấu trúc
+
+```
+dup_question/
+├── config.yaml                 # mọi siêu tham số và đường dẫn
+├── requirements.txt            # thư viện (khoảng phiên bản đã chạy được); requirements-dev.txt thêm pytest
+├── data/raw/                   # faq_vi.csv; đặt train.csv (Quora) và PhoW2V vào đây
+├── data/processed/             # các tập train/val/test do notebook sinh ra
+├── models/                     # mô hình đã huấn luyện (không đưa lên git)
+├── results/                    # summary.csv và kết quả các lần thí nghiệm
+├── reports/                    # báo cáo PDF của từng lần chạy
+├── src/
+│   ├── preprocessing.py        # config, seed, tokenizer EN/VI, bỏ dấu, vocab, padding
+│   ├── data_quora.py           # tải, làm sạch, chia stratified 80/10/10
+│   ├── data_vi_faq.py          # cặp dương / âm ngẫu nhiên / hard negative; chia theo ý định, kiểm định chéo
+│   ├── tfidf_model.py
+│   ├── w2v_model.py
+│   ├── malstm.py               # nn.Module: LSTM/BiLSTM, pooling last/max/mean, ma trận embedding
+│   ├── train_malstm.py         # huấn luyện, early stopping, checkpoint
+│   ├── evaluate.py             # ngưỡng, metric, bảng tổng hợp, phân tích lỗi
+│   ├── experiments.py          # hàm dùng chung cho notebook thí nghiệm (từ notebook 09)
+│   └── predict.py              # predict(q1, q2, method, lang) -> (score, label)
+├── tests/                      # pytest: tiền xử lý, chia dữ liệu, MaLSTM, metric
+└── notebooks/
+    ├── 01_prepare_data.ipynb … 05_predict_demo.ipynb, run_all.ipynb   # quy trình chính (lần chạy 1)
+    ├── 06_experiments.ipynb        # lần 2: PhoW2V, đóng băng embedding
+    ├── 07_experiments_run3.ipynb   # lần 3: nhiều seed, max pooling, BiLSTM, dữ liệu không dấu
+    ├── 08_experiments_run4.ipynb   # lần 4: learning rate, dropout, ánh xạ không dấu, chia lại ý định
+    └── 09_cross_validation.ipynb   # kiểm định chéo 5 fold theo ý định
+```
+
+Notebook 06–08 được giữ nguyên kèm output như bản ghi của từng lần chạy. Thí nghiệm mới nên dùng `src/experiments.py`
+như notebook 09.
+
+## Tùy chọn của MaLSTM
+
+Trong mục `malstm` của `config.yaml`. Giá trị mặc định cho đúng MaLSTM gốc (kết quả lần chạy 1).
+
+| Tùy chọn | Mặc định | Ý nghĩa |
+|---|---|---|
+| `hidden_size`, `max_len` | 50, 30 | số chiều LSTM, độ dài câu tối đa |
+| `freeze_embedding` | `false` | đóng băng embedding |
+| `select_by` | `val_loss` | chọn checkpoint và early stopping theo `val_loss` hoặc `val_auc` |
+| `augment_no_accent` | `false` | thêm một bản không dấu của mỗi cặp train |
+| `bidirectional` | `false` | LSTM hai chiều |
+| `pooling` | `last` | vector câu: hidden state cuối, `max` hoặc `mean` qua các vị trí |
+| `dropout` | `0.0` | dropout trên embedding |
+| `accent_fallback` | `false` | từ không dấu không có trong Word2Vec mượn vector của dạng có dấu |
+
+Cấu hình đã đặt tên sẵn (dùng trong notebook 09): `src.experiments.MALSTM_PRESETS`.
+
 ## Quy tắc chống rò rỉ dữ liệu
 
 - TF-IDF, IDF (cho `w2v_tfidf`), vocabulary của MaLSTM và Word2Vec tiếng Việt chỉ học từ tập **train**.
@@ -87,24 +143,24 @@ chỉ được fit trên tập train.
 - Từ OOV với Word2Vec bị bỏ qua; câu không còn từ nào thì dùng vector 0 (cosine = 0).
   Với MaLSTM, từ ngoài vocab được ánh xạ thành `<unk>`.
 
-## Kết quả
+## Lịch sử thí nghiệm
 
-Kết quả trên tập test (ngưỡng chọn theo F1 cao nhất trên validation). Báo cáo lần chạy 1 (kết quả gốc): [`reports/bao_cao_lan_chay_1_ket_qua_goc.pdf`](reports/bao_cao_lan_chay_1_ket_qua_goc.pdf).
-
-| Phương pháp | F1 Quora | ROC-AUC Quora | F1 FAQ | ROC-AUC FAQ |
+| Lần | Notebook | Nội dung | Kết luận chính | Báo cáo |
 |---|---|---|---|---|
-| TF-IDF | 0,621 | 0,696 | 0,500 | 0,557 |
-| W2V mean | 0,627 | 0,724 | 0,500 | 0,487 |
-| W2V TF-IDF | 0,625 | 0,728 | 0,499 | 0,510 |
-| **MaLSTM** | **0,778** | **0,901** | **0,583** | **0,695** |
+| 1 | 01–05, `run_all` | 4 phương pháp × 2 bộ dữ liệu | MaLSTM tốt nhất trên cả hai; trên FAQ các baseline gần mức ngẫu nhiên | [PDF](reports/bao_cao_lan_chay_1_ket_qua_goc.pdf) |
+| 2 | 06 | PhoW2V, đóng băng embedding | PhoW2V giúp mọi phương pháp Word2Vec; đóng băng không giúp | [PDF](reports/bao_cao_lan_chay_2_phow2v_freeze.pdf) |
+| 3 | 07 | 3 seed; checkpoint theo AUC, max pooling, BiLSTM, dữ liệu không dấu | Max pooling +0,08 AUC; `combined` đạt 0,814 | [PDF](reports/bao_cao_lan_chay_3_pooling_khong_dau.pdf) |
+| 4 | 08 | lr, dropout, ánh xạ không dấu; chia lại ý định | Tinh chỉnh không vượt nhiễu; `combined` giữ +0,07 so với `base` trên các cách chia mới | [PDF](reports/bao_cao_lan_chay_4_tinh_chinh_chia_lai.pdf) |
+| 5 | 09 | kiểm định chéo 5 fold theo ý định | `combined` hơn `base` ở cả 5 fold (0,765 so với 0,697); BiLSTM không giúp | [PDF](reports/bao_cao_lan_chay_5_kiem_dinh_cheo.pdf) |
 
-Trên FAQ tiếng Việt, ba baseline gần mức ngẫu nhiên do dữ liệu nhỏ, cách chia theo ý định và Word2Vec tự huấn
-luyện trên khoảng 1.400 câu; xem phần thảo luận trong báo cáo lần chạy 1.
+**Đính chính lần chạy 2.** Báo cáo lần 2 ghi PhoW2V tăng AUC của MaLSTM trên FAQ từ 0,695 lên 0,725 (+0,030), đo bằng
+một seed. Lần 3 cho thấy seed 42 là seed thuận lợi nhất trong ba seed (0,693–0,725, trung bình 0,711), nên mức tăng
+thực tế nhiều khả năng chỉ khoảng 0,016. Kết luận về hướng (PhoW2V tốt hơn) không đổi.
 
-- `results/summary.csv`: Accuracy, Precision, Recall, F1, ROC-AUC trên test, kèm ngưỡng và F1 trên val.
-- Notebook 04 in 5 FP và 5 FN cho mỗi phương pháp/bộ dữ liệu, kèm một câu nhận xét tự động dựa trên độ trùng
-  từ của toàn bộ lỗi. Toàn bộ lỗi lưu ở `results/errors/`.
-- Dự đoán cặp mới:
+Kết quả chi tiết của từng lần nằm trong `results/` (`summary.csv`, `experiments/`, `experiments_r3/`,
+`experiments_r4/`, `experiments_cv/`) và trong báo cáo PDF.
+
+## Dự đoán cặp câu mới
 
 ```python
 from src.predict import predict
@@ -112,92 +168,7 @@ predict("How can I learn Python?", "What is the best way to learn Python?", meth
 # -> (score, label)
 ```
 
-## Thí nghiệm bổ sung (notebook 06)
-
-`notebooks/06_experiments.ipynb` chạy lại cả 4 phương pháp trên FAQ tiếng Việt với ba thiết lập và so sánh với kết quả gốc:
-`freeze` (đóng băng embedding của MaLSTM), `phow2v` (dùng vector tiếng Việt tiền huấn luyện PhoW2V thay cho Word2Vec tự
-huấn luyện) và `phow2v_freeze` (cả hai). Notebook không sửa `config.yaml` và không ghi đè kết quả gốc: mỗi thí nghiệm lưu ở
-`models/experiments/<tên>/` và `results/experiments/<tên>/`, bảng so sánh ở `results/experiments/comparison_vi_faq.csv`.
-
-1. Chạy `run_all.ipynb` (hoặc notebook 01) trước để có dữ liệu đã xử lý.
-2. Để dùng PhoW2V: tải bản *word-level* (ví dụ `word2vec_vi_words_100dims`) từ GitHub `datquocnguyen/PhoW2V`, giải nén vào
-   `data/raw/`; notebook tự tìm file. Không có file thì hai thí nghiệm PhoW2V được bỏ qua. PhoW2V chỉ dùng cho nghiên cứu
-   và học tập, không được phân phối lại.
-3. Tùy chọn: đặt `RUN_QUORA_FREEZE = True` để train lại MaLSTM trên Quora với embedding đóng băng (CPU mất vài giờ).
-
-Kết quả trên test của FAQ tiếng Việt (ROC-AUC; TF-IDF giữ nguyên 0,557 ở mọi thiết lập):
-
-| Phương pháp | Gốc | freeze | phow2v | phow2v + freeze |
-|---|---|---|---|---|
-| W2V mean | 0,487 | 0,487 | **0,561** | 0,561 |
-| W2V TF-IDF | 0,510 | 0,510 | **0,584** | 0,584 |
-| MaLSTM | 0,695 | 0,689 | **0,725** | 0,704 |
-
-PhoW2V (phủ 97,8% số lần xuất hiện từ) cải thiện rõ hai phương pháp Word2Vec và đưa MaLSTM lên AUC 0,725; đóng băng embedding giảm overfit (val loss thấp hơn) nhưng không cải thiện kết quả test.
-Báo cáo lần chạy 2: [`reports/bao_cao_lan_chay_2_phow2v_freeze.pdf`](reports/bao_cao_lan_chay_2_phow2v_freeze.pdf).
-
-## Lần chạy 3 (notebook 07)
-
-`notebooks/07_experiments_run3.ipynb` chỉ huấn luyện lại MaLSTM trên FAQ tiếng Việt (dùng PhoW2V nếu có) với 6 cấu hình,
-mỗi cấu hình chạy nhiều seed (mặc định 42, 7, 2024):
-
-| Cấu hình | Thay đổi so với `base` |
-|---|---|
-| `base` | không có (giống `phow2v` của lần chạy 2) |
-| `auc_ckpt` | chọn checkpoint và early stopping theo val AUC thay cho val loss |
-| `no_accent` | `auc_ckpt` + thêm một bản không dấu cho mỗi cặp train |
-| `max_pool` | `auc_ckpt` + vector câu lấy bằng max pooling qua các hidden state |
-| `bilstm_max` | `max_pool` + LSTM hai chiều |
-| `combined` | `auc_ckpt` + không dấu + max pooling |
-
-Các tùy chọn tương ứng nằm trong mục `malstm` của `config.yaml` (`select_by`, `augment_no_accent`, `bidirectional`,
-`pooling`, `dropout`); giá trị mặc định giữ đúng MaLSTM gốc, nên kết quả các lần chạy trước không đổi.
-Notebook báo trung bình ± độ lệch chuẩn qua các seed, hiệu số so với `base` theo từng seed và AUC trên tập con test có
-câu hỏi không dấu. Kết quả ghi ở `results/experiments_r3/` (`per_seed.csv`, `summary_mean_std.csv`, `paired_vs_base.csv`).
-
-Kết quả trên test của FAQ (trung bình ± độ lệch chuẩn qua 3 seed):
-
-| Cấu hình | ROC-AUC | F1 | AUC cặp có câu không dấu |
-|---|---|---|---|
-| `base` | 0,711 ± 0,016 | 0,571 ± 0,012 | 0,684 ± 0,018 |
-| `auc_ckpt` | 0,701 ± 0,007 | 0,572 ± 0,006 | 0,661 ± 0,025 |
-| `no_accent` | 0,713 ± 0,022 | 0,577 ± 0,016 | 0,710 ± 0,026 |
-| `max_pool` | 0,795 ± 0,014 | 0,621 ± 0,014 | 0,650 ± 0,024 |
-| `bilstm_max` | 0,810 ± 0,013 | 0,631 ± 0,009 | 0,674 ± 0,034 |
-| `combined` | **0,814 ± 0,009** | **0,632 ± 0,026** | 0,710 ± 0,014 |
-
-Max pooling tăng AUC khoảng 0,08 so với `base` ở cả 3 seed; dữ liệu không dấu chỉ giúp trên các câu không dấu;
-chọn checkpoint theo val AUC không có ích. Báo cáo lần chạy 3:
-[`reports/bao_cao_lan_chay_3_pooling_khong_dau.pdf`](reports/bao_cao_lan_chay_3_pooling_khong_dau.pdf).
-
-## Lần chạy 4 (notebook 08)
-
-`notebooks/08_experiments_run4.ipynb` có hai phần:
-
-- **Phần A**: tinh chỉnh cấu hình `combined` của lần 3 trên cách chia gốc, 3 seed mô hình. Các biến thể là learning rate
-  0,0003, dropout 0,3, cả hai, BiLSTM, và `accent_map`. Với `accent_map`, từ không dấu không có trong PhoW2V mượn vector
-  của dạng có dấu, ưu tiên dạng có dấu gặp trong tập train (ví dụ `khong` → `không`; tùy chọn `malstm.accent_fallback`).
-- **Phần B**: chia lại ý định train/val/test với 3 seed chia khác nhau (dữ liệu ghi ở `data/processed/r4_split<seed>/`).
-  Mỗi cách chia chạy TF-IDF, W2V TF-IDF, MaLSTM `base`, `combined` và cấu hình tốt nhất của phần A. Cấu hình tốt nhất
-  được chọn theo val AUC trung bình, không nhìn test.
-
-Kết quả ghi ở `results/experiments_r4/`: `tune_per_seed.csv`, `tune_mean_std.csv`, `tune_paired_vs_combined.csv` và
-`splits_results.csv`.
-
-Kết quả chính (AUC test):
-
-| | Cách chia gốc (3 seed) | 4 cách chia ý định (seed 42) |
-|---|---|---|
-| MaLSTM `base` | 0,711 ± 0,016 | 0,728 ± 0,010 |
-| MaLSTM `combined` | 0,814 ± 0,009 | **0,801 ± 0,033** |
-| MaLSTM `bilstm_combined` | **0,823 ± 0,018** | – |
-| MaLSTM `lr3e-4` (val AUC cao nhất) | 0,802 ± 0,003 | 0,801 ± 0,017 |
-| TF-IDF / W2V TF-IDF | 0,557 / 0,584 | 0,565 / 0,593 |
-
-Learning rate nhỏ hơn, dropout và ánh xạ từ không dấu không cải thiện được `combined`. Mức tăng của `combined` so với
-`base` giữ được ở cả 3 cách chia mới. Dao động do cách chia ý định (độ lệch chuẩn khoảng 0,04) lớn hơn nhiều dao động do
-seed (khoảng 0,01). Báo cáo lần chạy 4:
-[`reports/bao_cao_lan_chay_4_tinh_chinh_chia_lai.pdf`](reports/bao_cao_lan_chay_4_tinh_chinh_chia_lai.pdf).
+Notebook 04 in 5 FP và 5 FN cho mỗi phương pháp/bộ dữ liệu; toàn bộ lỗi lưu ở `results/errors/`.
 
 ## Vì sao MaLSTM dùng chung trọng số?
 
@@ -224,3 +195,11 @@ lẫn độ lớn của hidden state.
 - `gensim>=4.4.0` là bắt buộc vì bản 4.3.x không chạy với numpy 2 mà Colab đang dùng.
 - Khi chạy trên GPU, LSTM của cuDNN có thể làm điểm số chênh nhau rất nhỏ giữa các lần chạy dù đã cố định seed.
   Trên CPU, kết quả giống hệt nhau.
+- Thời gian tham khảo trên CPU laptop: notebook 07 khoảng 40 phút, notebook 08 khoảng 30 phút, notebook 09 khoảng
+  1 giờ 15 phút. GPU của Colab nhanh hơn nhiều.
+- Để tái lập chính xác một lần chạy, lưu phiên bản thư viện thật bằng `python -m pip freeze > requirements-lock.txt`.
+
+## Giấy phép
+
+Mã nguồn theo giấy phép MIT; `data/raw/faq_vi.csv` theo CC BY 4.0. Xem [`LICENSE`](LICENSE). Dữ liệu Quora và PhoW2V
+không nằm trong repo và tuân theo điều khoản riêng của nguồn.

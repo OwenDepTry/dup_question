@@ -3,7 +3,7 @@ import pytest
 import torch
 from gensim.models import KeyedVectors
 
-from src.evaluate import compute_metrics, find_best_threshold
+from src.evaluate import compute_metrics, find_best_threshold, threshold_for_precision
 from src.malstm import MaLSTM, build_embedding_matrix
 from src.preprocessing import Vocab
 
@@ -77,3 +77,14 @@ def test_threshold_and_metrics():
     m = compute_metrics(y, s, thr)
     assert m["f1"] == pytest.approx(f1)
     assert 0.5 < m["roc_auc"] <= 1.0
+
+
+def test_threshold_for_precision():
+    y = np.array([0, 1, 0, 1, 1, 0, 1])
+    s = np.array([0.1, 0.2, 0.3, 0.6, 0.7, 0.75, 0.9])
+    thr, p, r = threshold_for_precision(y, s, 0.75)
+    pred = s >= thr
+    assert p >= 0.75 and (y[pred] == 1).mean() == pytest.approx(p)
+    assert r == pytest.approx(pred[y == 1].mean())
+    f1_thr, _ = find_best_threshold(y, s)
+    assert thr >= f1_thr  # đòi precision cao hơn -> ngưỡng không thấp hơn

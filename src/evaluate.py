@@ -59,6 +59,19 @@ def find_best_threshold(y_true, scores) -> tuple[float, float]:
     return float(thresholds[best]), float(f1[best])
 
 
+def threshold_for_precision(y_true, scores, target: float) -> tuple[float, float, float]:
+    """Ngưỡng thấp nhất đạt precision >= target (giữ được nhiều recall nhất). Trả về (ngưỡng, precision, recall).
+
+    Không ngưỡng nào đạt target thì trả về ngưỡng có precision cao nhất.
+    """
+    y_true, scores = np.asarray(y_true), np.asarray(scores)
+    precision, recall, thresholds = precision_recall_curve(y_true, scores)
+    p, r = precision[:-1], recall[:-1]
+    ok = np.flatnonzero(p >= target)
+    i = int(ok[0]) if len(ok) else int(np.argmax(p))
+    return float(thresholds[i]), float(p[i]), float(r[i])
+
+
 def compute_metrics(y_true, scores, threshold: float) -> dict[str, float]:
     """Accuracy, Precision, Recall, F1 (theo ngưỡng) và ROC-AUC (theo điểm)."""
     y_true, scores = np.asarray(y_true), np.asarray(scores)

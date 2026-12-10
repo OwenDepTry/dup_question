@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/OwenDepTry/dup_question/actions/workflows/tests.yml/badge.svg)](https://github.com/OwenDepTry/dup_question/actions/workflows/tests.yml)
 
+> **Trạng thái: đã hoàn thành (v1.0, 12/2026).** Xem mục [Tổng kết dự án](#tổng-kết-dự-án).
+
 Cho hai câu hỏi, dự đoán chúng có cùng ý định không (nhãn 0/1). Dự án so sánh 4 phương pháp trên 2 bộ dữ liệu:
 Quora Question Pairs (tiếng Anh) và một bộ FAQ tiếng Việt tự xây dựng.
 
@@ -81,7 +83,9 @@ GitHub Actions chạy bộ test này mỗi lần push.
   và đã chấp nhận luật cuộc thi, notebook 01 tự tải.
 - **FAQ tiếng Việt**: có sẵn ở `data/raw/faq_vi.csv`, gồm 1.800 câu hỏi thuộc 120 ý định trong 6 lĩnh vực
   (giáo dục đại học, ngân hàng, viễn thông, thương mại điện tử, dịch vụ công, y tế), mỗi ý định 15 cách hỏi,
-  13,3% câu viết không dấu. Câu hỏi được tạo bằng mô hình ngôn ngữ lớn, nên đây là dữ liệu tổng hợp, không phải câu
+  13,3% câu viết không dấu. Bộ dữ liệu cũng có trên Hugging Face:
+  [OwenDepTry/vi-faq-intents](https://huggingface.co/datasets/OwenDepTry/vi-faq-intents), với cách chia giống
+  repo này và cột `cv_fold` cho kiểm định chéo theo ý định. Câu hỏi được tạo bằng mô hình ngôn ngữ lớn, nên đây là dữ liệu tổng hợp, không phải câu
   hỏi thật của người dùng. Các cột: `id`, `question`, `intent`, `domain`, `has_diacritics`.
 - **PhoW2V** (tùy chọn, nên dùng cho FAQ): tải bản *word-level* (ví dụ `word2vec_vi_words_100dims`) từ GitHub
   `datquocnguyen/PhoW2V`, giải nén vào `data/raw/`; notebook 06–09 tự tìm file. PhoW2V chỉ dùng cho nghiên cứu và học
@@ -212,6 +216,9 @@ python -m pip install -r requirements-demo.txt
 python app.py        # mở http://127.0.0.1:7860; thêm --share để có link công khai tạm thời
 ```
 
+Chế độ "So sánh hai câu" dùng ngưỡng đạt precision 0,8 trên val (đổi bằng `--precision`), vì ngưỡng tối ưu F1 quá
+thấp cho ứng dụng: nhiều cặp khác ý định bị coi là trùng.
+
 Notebook 04 in 5 FP và 5 FN cho mỗi phương pháp/bộ dữ liệu; toàn bộ lỗi lưu ở `results/errors/`.
 
 ## Vì sao MaLSTM dùng chung trọng số?
@@ -242,6 +249,36 @@ lẫn độ lớn của hidden state.
 - Thời gian tham khảo trên CPU laptop: notebook 07 khoảng 40 phút, notebook 08 khoảng 30 phút, notebook 09 khoảng
   1 giờ 15 phút, notebook 10 khoảng 30 phút, notebook 11 khoảng 12 phút. GPU của Colab nhanh hơn nhiều.
 - Để tái lập chính xác một lần chạy, lưu phiên bản thư viện thật bằng `python -m pip freeze > requirements-lock.txt`.
+
+## Tổng kết dự án
+
+**Kết quả chính** (FAQ tiếng Việt, đánh giá trên ý định chưa gặp khi train):
+
+1. **MaLSTM vượt rõ các phương pháp dựa trên vector từ** trên cả hai bộ dữ liệu: Quora AUC 0,901 so với 0,728;
+   FAQ (5 fold) 0,765 so với 0,590.
+2. **Hai cải tiến thật sự có tác dụng trên FAQ:** max pooling thay cho hidden state cuối, và thêm bản không dấu của
+   mỗi cặp train (cấu hình `combined`). Hai cải tiến này cộng thêm khoảng +0,07 AUC, cao hơn `base` ở mọi fold và mọi
+   cách chia; riêng các câu không dấu tăng khoảng +0,09.
+3. **Tinh chỉnh thêm không vượt mức nhiễu:** PhoW2V (khoảng +0,016), đóng băng embedding, chọn checkpoint theo AUC,
+   learning rate, dropout, BiLSTM, ánh xạ từ không dấu.
+4. **Dữ liệu là nút thắt:** đường cong học chưa bão hòa ở 84 ý định train; mỗi lần gấp đôi số ý định, AUC tăng khoảng 0,04.
+5. **Bài học về đánh giá:**
+   - Kết quả dao động theo việc ý định nào nằm ở tập test nhiều hơn theo seed, nên cần kiểm định chéo theo ý định.
+   - Tập val 12 ý định chỉ phân biệt được khác biệt lớn.
+   - AUC trên cặp không thay được đánh giá tìm kiếm, và bộ cặp có hard negative chọn bằng TF-IDF thì bất lợi cho TF-IDF.
+
+**Hạn chế:**
+- Bộ FAQ là dữ liệu tổng hợp, quy mô nhỏ (120 ý định).
+- Quora chỉ chạy một lần với cấu hình gốc.
+- Không dùng mô hình tiền huấn luyện kiểu BERT, theo yêu cầu đề bài.
+
+**Nếu phát triển tiếp**, theo thứ tự nên làm:
+
+1. Thu thập câu hỏi thật hoặc thêm ý định. Đây là hướng có bằng chứng rõ nhất (lần chạy 6).
+2. Thử ESIM (so sánh chéo giữa hai câu), đánh giá bằng kiểm định chéo 5 fold.
+3. Đánh giá tìm kiếm trong kiểm định chéo (900 truy vấn thay vì 180), thử kết hợp TF-IDF với MaLSTM khi xếp hạng.
+4. Chạy `combined` (không cần bản không dấu) trên Quora bằng GPU.
+5. Nếu được phép, dùng PhoBERT làm mốc tham chiếu.
 
 ## Giấy phép
 

@@ -32,6 +32,23 @@ Kết quả FAQ là trung bình ± độ lệch chuẩn qua 5 fold: mỗi fold l
 đều được dùng làm test đúng một lần. `combined` cao hơn `base` ở cả 5 fold (+0,068 AUC); BiLSTM không tốt hơn
 LSTM một chiều nhưng chậm gấp khoảng 2,5 lần. Chi tiết ở `results/experiments_cv/`.
 
+### Tìm câu FAQ gần nhất
+
+Mỗi câu của 12 ý định test (chưa gặp khi train) lần lượt làm truy vấn; kho gồm toàn bộ 1.800 câu hỏi trừ chính nó
+(lần chạy 7, cách chia gốc, 180 truy vấn).
+
+| Phương pháp | Recall@1 | Recall@5 | Recall@10 | MRR |
+|---|---|---|---|---|
+| TF-IDF | 0,344 | 0,606 | 0,750 | 0,470 |
+| W2V TF-IDF (PhoW2V) | 0,328 | 0,600 | 0,706 | 0,450 |
+| MaLSTM `base` | 0,072 | 0,239 | 0,383 | 0,173 |
+| **MaLSTM `combined`** | **0,483** | **0,694** | **0,778** | **0,581** |
+
+Lưu ý khi đọc AUC trên cặp: một phần ba cặp âm là hard negative được chọn bằng độ tương đồng TF-IDF, nên bộ cặp
+đánh giá thấp TF-IDF; và AUC trên cặp cao không bảo đảm tìm kiếm tốt (MaLSTM `base`). So sánh giữa các cấu hình MaLSTM
+không bị ảnh hưởng. Đường cong học (lần chạy 6) cho thấy MaLSTM chưa bão hòa ở 84 ý định train, nên thêm ý định cho
+bộ FAQ nhiều khả năng tiếp tục cải thiện kết quả.
+
 ## Bắt đầu nhanh
 
 **Máy cá nhân** (Python 3.10+):
@@ -90,7 +107,8 @@ chỉ được fit trên tập train.
 ```
 dup_question/
 ├── config.yaml                 # mọi siêu tham số và đường dẫn
-├── requirements.txt            # thư viện (khoảng phiên bản đã chạy được); requirements-dev.txt thêm pytest
+├── requirements.txt            # thư viện (khoảng phiên bản đã chạy được)
+├── requirements-dev.txt        # + pytest;  requirements-demo.txt: + gradio cho app.py
 ├── data/raw/                   # faq_vi.csv; đặt train.csv (Quora) và PhoW2V vào đây
 ├── data/processed/             # các tập train/val/test do notebook sinh ra
 ├── models/                     # mô hình đã huấn luyện (không đưa lên git)
@@ -106,14 +124,18 @@ dup_question/
 │   ├── train_malstm.py         # huấn luyện, early stopping, checkpoint
 │   ├── evaluate.py             # ngưỡng, metric, bảng tổng hợp, phân tích lỗi
 │   ├── experiments.py          # hàm dùng chung cho notebook thí nghiệm (từ notebook 09)
-│   └── predict.py              # predict(q1, q2, method, lang) -> (score, label)
+│   ├── retrieval.py            # tìm câu FAQ gần nhất; Recall@k, MRR
+│   └── predict.py              # predict(q1, q2, method, lang, models_dir) -> (score, label)
+├── app.py                      # giao diện web (Gradio) cho mô hình chính thức
 ├── tests/                      # pytest: tiền xử lý, chia dữ liệu, MaLSTM, metric
 └── notebooks/
     ├── 01_prepare_data.ipynb … 05_predict_demo.ipynb, run_all.ipynb   # quy trình chính (lần chạy 1)
     ├── 06_experiments.ipynb        # lần 2: PhoW2V, đóng băng embedding
     ├── 07_experiments_run3.ipynb   # lần 3: nhiều seed, max pooling, BiLSTM, dữ liệu không dấu
     ├── 08_experiments_run4.ipynb   # lần 4: learning rate, dropout, ánh xạ không dấu, chia lại ý định
-    └── 09_cross_validation.ipynb   # kiểm định chéo 5 fold theo ý định
+    ├── 09_cross_validation.ipynb   # kiểm định chéo 5 fold theo ý định
+    ├── 10_learning_curve.ipynb     # đường cong học theo số ý định train
+    └── 11_final_model_retrieval.ipynb  # mô hình chính thức, tìm câu FAQ gần nhất
 ```
 
 Notebook 06–08 được giữ nguyên kèm output như bản ghi của từng lần chạy. Thí nghiệm mới nên dùng `src/experiments.py`
@@ -152,20 +174,42 @@ Cấu hình đã đặt tên sẵn (dùng trong notebook 09): `src.experiments.M
 | 3 | 07 | 3 seed; checkpoint theo AUC, max pooling, BiLSTM, dữ liệu không dấu | Max pooling +0,08 AUC; `combined` đạt 0,814 | [PDF](reports/bao_cao_lan_chay_3_pooling_khong_dau.pdf) |
 | 4 | 08 | lr, dropout, ánh xạ không dấu; chia lại ý định | Tinh chỉnh không vượt nhiễu; `combined` giữ +0,07 so với `base` trên các cách chia mới | [PDF](reports/bao_cao_lan_chay_4_tinh_chinh_chia_lai.pdf) |
 | 5 | 09 | kiểm định chéo 5 fold theo ý định | `combined` hơn `base` ở cả 5 fold (0,765 so với 0,697); BiLSTM không giúp | [PDF](reports/bao_cao_lan_chay_5_kiem_dinh_cheo.pdf) |
+| 6 | 10 | đường cong học: 24/48/72/84 ý định train trong 5 fold | MaLSTM chưa bão hòa: mỗi lần gấp đôi số ý định, AUC tăng khoảng 0,04 | [PDF](reports/bao_cao_lan_chay_6_duong_cong_hoc.pdf) |
+| 7 | 11 | mô hình chính thức; tìm câu FAQ gần nhất (Recall@k, MRR) | `combined` tìm tốt nhất (MRR 0,581); `base` tìm kém dù AUC trên cặp cao | [PDF](reports/bao_cao_lan_chay_7_mo_hinh_chinh_thuc_tim_kiem.pdf) |
 
 **Đính chính lần chạy 2.** Báo cáo lần 2 ghi PhoW2V tăng AUC của MaLSTM trên FAQ từ 0,695 lên 0,725 (+0,030), đo bằng
 một seed. Lần 3 cho thấy seed 42 là seed thuận lợi nhất trong ba seed (0,693–0,725, trung bình 0,711), nên mức tăng
 thực tế nhiều khả năng chỉ khoảng 0,016. Kết luận về hướng (PhoW2V tốt hơn) không đổi.
 
 Kết quả chi tiết của từng lần nằm trong `results/` (`summary.csv`, `experiments/`, `experiments_r3/`,
-`experiments_r4/`, `experiments_cv/`) và trong báo cáo PDF.
+`experiments_r4/`, `experiments_cv/`, `experiments_lc/`, `final/`) và trong báo cáo PDF.
 
-## Dự đoán cặp câu mới
+## Dùng mô hình
+
+**Một cặp câu:**
 
 ```python
 from src.predict import predict
 predict("How can I learn Python?", "What is the best way to learn Python?", method="malstm", lang="en")
+# FAQ tiếng Việt với mô hình chính thức (sau khi chạy notebook 11):
+predict("Làm sao để đổi mật khẩu?", "Tôi quên mật khẩu thì làm thế nào?", method="malstm", lang="vi",
+        models_dir="models/final/combined")
 # -> (score, label)
+```
+
+**Tìm câu FAQ gần nhất:**
+
+```python
+from src.retrieval import FAQRetriever
+retriever = FAQRetriever.from_malstm(model, vocab, tokenize, max_len).index(questions, intents)
+retriever.search("lam sao de doi mat khau", k=3)   # [{'question', 'intent', 'score', 'index'}, ...]
+```
+
+Notebook 11 có ví dụ đầy đủ. **Giao diện web** (sau khi chạy notebook 11):
+
+```bash
+python -m pip install -r requirements-demo.txt
+python app.py        # mở http://127.0.0.1:7860; thêm --share để có link công khai tạm thời
 ```
 
 Notebook 04 in 5 FP và 5 FN cho mỗi phương pháp/bộ dữ liệu; toàn bộ lỗi lưu ở `results/errors/`.
@@ -196,7 +240,7 @@ lẫn độ lớn của hidden state.
 - Khi chạy trên GPU, LSTM của cuDNN có thể làm điểm số chênh nhau rất nhỏ giữa các lần chạy dù đã cố định seed.
   Trên CPU, kết quả giống hệt nhau.
 - Thời gian tham khảo trên CPU laptop: notebook 07 khoảng 40 phút, notebook 08 khoảng 30 phút, notebook 09 khoảng
-  1 giờ 15 phút. GPU của Colab nhanh hơn nhiều.
+  1 giờ 15 phút, notebook 10 khoảng 30 phút, notebook 11 khoảng 12 phút. GPU của Colab nhanh hơn nhiều.
 - Để tái lập chính xác một lần chạy, lưu phiên bản thư viện thật bằng `python -m pip freeze > requirements-lock.txt`.
 
 ## Giấy phép

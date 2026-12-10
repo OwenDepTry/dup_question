@@ -23,6 +23,8 @@ results/experiments/*/scores/
 results/experiments_r3/*/*/scores/
 results/experiments_r4/**/scores/
 results/experiments_cv/**/scores/
+results/experiments_lc/**/scores/
+results/final/**/scores/
 
 # Bí mật
 kaggle.json

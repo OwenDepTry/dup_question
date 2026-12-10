@@ -252,3 +252,37 @@ def prepare_vi_faq(cfg: dict, cv_fold: int | None = None) -> dict[str, pd.DataFr
     assert not (groups["train"] & groups["val"]) and not (groups["train"] & groups["test"]) \
         and not (groups["val"] & groups["test"])
     return results
+
+
+def subsample_train_intents(src_cfg: dict, dst_cfg: dict, n_intents: int, seed: int) -> pd.DataFrame:
+    """Đường cong học: giữ nguyên val/test của src_cfg, train chỉ lấy n_intents ý định đầu tiên sau khi xáo.
+
+    Thứ tự xáo cố định theo seed nên các tập con lồng nhau (24 ý định nằm trong 48, 48 nằm trong 72...).
+    Cặp train được sinh lại trên tập con (hard negative tìm bằng TF-IDF fit trên chính tập con), ghi vào
+    processed_dir của dst_cfg; val/test được chép nguyên từ src_cfg.
+    """
+    src_paths, dst_paths = split_paths(src_cfg, "vi_faq"), split_paths(dst_cfg, "vi_faq")
+    src_dir, dst_dir = src_paths["train"].parent, dst_paths["train"].parent
+    questions = pd.read_csv(src_dir / "vi_faq_questions_train.csv")
+    intents = np.array(sorted(questions["intent"].unique()))
+    if not 2 <= n_intents <= len(intents):
+        raise ValueError(f"n_intents phải trong [2, {len(intents)}]")
+    np.random.default_rng(seed).shuffle(intents)
+    keep = set(intents[:n_intents])
+    part = questions[questions["intent"].isin(keep)].reset_index(drop=True)
+
+    tokenize = get_tokenizer("vi", src_cfg)
+    texts = [" ".join(tokenize(q)) for q in part["question"]]
+    vectorizer = TfidfVectorizer(tokenizer=str.split, lowercase=False, token_pattern=None,
+                                 ngram_range=tuple(src_cfg["tfidf"]["ngram_range"]), sublinear_tf=True)
+    X = vectorizer.fit_transform(texts)
+    pairs = build_pairs(part, X, src_cfg["vi_faq"], np.random.default_rng(seed), "train")
+
+    dst_dir.mkdir(parents=True, exist_ok=True)
+    pairs.to_csv(dst_paths["train"], index=False)
+    part.to_csv(dst_dir / "vi_faq_questions_train.csv", index=False)
+    for s in ("val", "test"):
+        pd.read_csv(src_paths[s]).to_csv(dst_paths[s], index=False)
+        pd.read_csv(src_dir / f"vi_faq_questions_{s}.csv").to_csv(dst_dir / f"vi_faq_questions_{s}.csv", index=False)
+    return pairs
+
